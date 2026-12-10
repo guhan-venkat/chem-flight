@@ -38,8 +38,14 @@
       // A key made only of digits is a sig-fig answer: the decimal point and trailing zeros are the whole point, so keep them.
       const numLike = t => /^[-+−–\d.,eE×x*^() ]+$/.test(t) && /\d/.test(t);
       const normNum = t => String(t).trim().toLowerCase().replace(/[−–]/g, "-").replace(/[\s,]/g, "").replace(/[x×*]10\^?\(?(-?\d+)\)?/, "e$1").replace(/e\+/, "e").replace(/^\+/, "");
-      const ok = a.dataset.text.split("|").some(t => numLike(t) ? normNum(t) === normNum(raw) : norm(t) === norm(raw));
-      return { ok, msg: ok ? "" : "Not a match. Check spelling, charges and subscripts, or open the solution." };
+      const keys = a.dataset.text.split("|");
+      const ok = keys.some(t => numLike(t) ? normNum(t) === normNum(raw) : norm(t) === norm(raw));
+      // A formula is accepted whatever the capitals (phone keyboards), but CO and Co are different things, so say so.
+      const isFormula = t => /^(\d*[A-Z][a-z]?\d*|[()\[\]·.^+\-−\s]|\d)+(\((aq|s|l|g)\))?$/.test(t) && /[A-Z]/.test(t) && !/^[A-Z][a-z]+$/.test(t);
+      const strip = t => String(t).replace(/[−–]/g, "-").replace(/[\s_·.]/g, "");
+      let caps = "";
+      if (ok) { const hit = keys.filter(t => !numLike(t) && norm(t) === norm(raw)); if (hit.length && hit.every(isFormula) && !hit.some(t => strip(t) === strip(raw))) caps = hit[0]; }
+      return { ok, caps, msg: ok ? "" : "Not a match. Check spelling, charges and subscripts, or open the solution." };
     }
     const ans = a.dataset.ans;
     if (/^[A-F]$/.test(ans)) return { ok: raw.trim().toUpperCase() === ans, msg: "Not that one. Think about which idea each choice is testing." };
@@ -102,7 +108,7 @@
       why.style.display = (s.wrongs || (s.done && v !== 2 && v !== undefined)) ? "" : "none";
       $$("[data-why]", why).forEach(b => b.setAttribute("aria-pressed", String(s.why) === b.dataset.why));
       $(".star", head).setAttribute("aria-pressed", !!s.star);
-      if (s.done && auto) { fb.style.display = ""; fb.innerHTML = '<span class="verdict ' + (s.right ? "right" : "wrong") + '">' + (s.right ? (s.wrongs ? "Correct after " + s.wrongs + (s.wrongs === 1 ? " miss" : " misses") : "Correct, first try") : "Solution shown") + '</span>' + (s.right ? '<span class="note">Now compare your setup with the solution below, line by line. Same route?</span>' : ""); }
+      if (s.done && auto) { fb.style.display = ""; fb.innerHTML = '<span class="verdict ' + (s.right ? "right" : "wrong") + '">' + (s.right ? (s.wrongs ? "Correct after " + s.wrongs + (s.wrongs === 1 ? " miss" : " misses") : "Correct, first try") : "Solution shown") + '</span>' + (s.right && s.caps ? '<span class="note"><b>Capitals matter on paper:</b> write ' + s.caps.replace(/</g, "&lt;") + ', exactly like that. Each capital starts a new element (Co is cobalt, CO is carbon plus oxygen).</span>' : "") + (s.right ? '<span class="note">Now compare your setup with the solution below, line by line. Same route?</span>' : ""); }
       else if (s.msg) { fb.style.display = ""; fb.innerHTML = '<span class="verdict wrong">' + s.msg + '</span>'; }
       else fb.style.display = "none";
       summary();
@@ -113,7 +119,7 @@
     const chk = $("[data-check]", row);
     if (chk) chk.onclick = () => {
       const raw = cur(); if (!raw.trim()) return; const r = judge(a, raw), s = S();
-      if (r.ok) set({ raw, done: true, right: true, msg: "" });
+      if (r.ok) set({ raw, done: true, right: true, msg: "", caps: r.caps || "" });
       else if (r.bad) set({ raw, msg: r.msg });
       else set({ raw, msg: r.msg, wrongs: (s.lastWrong === raw ? s.wrongs || 1 : (s.wrongs || 0) + 1), lastWrong: raw });
     };

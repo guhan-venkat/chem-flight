@@ -133,7 +133,7 @@ details.try>div{margin-top:8px;display:grid;gap:6px;font-size:15px}
 code,.k{font-family:var(--f-math);font-size:.93em;background:var(--paper);border:1px solid var(--rule);border-radius:3px;padding:0 4px;white-space:nowrap}
 ul.tight{margin:0;padding-left:20px;display:grid;gap:4px}
 .qtopic{font-family:var(--f-math);font-size:12px;color:var(--muted)}
-h2{scroll-margin-top:96px}
+h2{scroll-margin-top:16px}
 
 /* ---------- per-topic practice ---------- */
 .topicq{border:2px solid var(--ink);border-radius:6px;padding:14px;display:grid;gap:12px;background:var(--paper)}
@@ -238,7 +238,7 @@ table.t{font-size:13.5px} table.t td.l,table.t th.l{text-align:left}
 .pset{border:2px solid var(--ink);border-radius:6px;padding:12px 10px;display:grid;gap:12px;background:var(--paper);margin-inline:calc(8px - clamp(16px,4vw,40px))}
 .pset>.psh{display:grid;gap:2px}.pset>.psh b{font-family:var(--f-display);font-size:18px}.pset>.psh span{font-size:14px;color:var(--muted)}
 .pset.cold{border-style:dashed;border-color:var(--amber)}
-article.p{border:1px solid var(--rule);border-radius:6px;padding:12px 12px;display:grid;gap:10px;background:var(--card);scroll-margin-top:60px}
+article.p{border:1px solid var(--rule);border-radius:6px;padding:12px 12px;display:grid;gap:10px;background:var(--card);scroll-margin-top:8px}
 article.p.right{border-color:var(--good)} article.p.wrong{border-color:var(--red)} article.p.part{border-color:var(--amber)}
 .ph{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
 .ph .n{font-family:var(--f-display);font-weight:700;font-size:17px}
@@ -300,7 +300,9 @@ body.calcon .wrap{padding-bottom:420px}
 @media print{.topbar,.calc,.sheetov,.prow,.selfrow,.whyrow,.star,.summary,.offl,.pager{display:none!important} body{background:#fff} .sheet{border:0;padding:0} article.p,.ex,.type{break-inside:avoid}}
 /* nothing may widen the page: grid children shrink, wide things scroll inside themselves */
 .sheet,.sheet *{min-width:0}
-html,body{overflow-x:hidden;max-width:100%}
+/* overflow-x:hidden on BOTH html and body turns body into a scroll box and kills position:sticky on the top bar. Clip does not. */
+html{overflow-x:hidden;max-width:100%;scroll-padding-top:64px} body{max-width:100%;overflow-x:clip}
+.topbar{padding-top:max(6px,env(safe-area-inset-top));padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}
 .ex .q,.pq p,.sol p{overflow-wrap:anywhere}
 .tw,.eq{max-width:100%}
 /* mixed sets and mock exams: the topic label would give away the method, so it shows only after the solution */

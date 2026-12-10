@@ -134,20 +134,20 @@
       </div>
     </article>
 
-    <article class="p" id="9mix-07" data-ans="-24.8" data-unit="kJ" data-topic="ΔH°f · products − reactants" data-src="new">
-      <div class="pq"><p>In a blast furnace, carbon monoxide strips the oxygen from iron ore:</p>
-        <div class="eq">Fe<sub>2</sub>O<sub>3</sub>(s) + 3 CO(g) → 2 Fe(s) + 3 CO<sub>2</sub>(g)</div>
+    <article class="p" id="9mix-07" data-ans="-236.16" data-unit="kJ" data-tol="1" data-topic="ΔH°f · products − reactants" data-src="new">
+      <div class="pq"><p>Ammonium nitrate fertilizer can detonate when it is heated strongly in a confined space:</p>
+        <div class="eq">2 NH<sub>4</sub>NO<sub>3</sub>(s) → 2 N<sub>2</sub>(g) + O<sub>2</sub>(g) + 4 H<sub>2</sub>O(g)</div>
         <p>Calculate ΔH° for the reaction as written.</p></div>
-      <div class="given"><b>Look-up data:</b> ΔH°<sub>f</sub> in kJ/mol: Fe<sub>2</sub>O<sub>3</sub>(s) −824.2; CO(g) −110.52; CO<sub>2</sub>(g) −393.51.</div>
-      <details class="hint"><summary>Hint</summary><div>No ΔH°<sub>f</sub> is listed for Fe(s). Why not, and what value does it get?</div></details>
+      <div class="given"><b>Look-up data:</b> ΔH°<sub>f</sub> in kJ/mol: NH<sub>4</sub>NO<sub>3</sub>(s) −365.56; H<sub>2</sub>O(l) −285.83; H<sub>2</sub>O(g) −241.82.</div>
+      <details class="hint"><summary>Hint</summary><div>No ΔH°<sub>f</sub> is listed for N<sub>2</sub>(g) or O<sub>2</sub>(g). Why not, and what value do they get? Then check which water value matches the state symbol in the equation.</div></details>
       <div class="sol">
         <ol class="wk"><li>ΔH° = Σ n ΔH°<sub>f</sub>(products) − Σ n ΔH°<sub>f</sub>(reactants).<span class="y">A table of formation enthalpies was given, and nothing else.</span></li>
-        <li>Products: 2(0) + 3(−393.51) = −1180.53 kJ.<span class="y">Fe(s) is an element in its standard state, so its ΔH°<sub>f</sub> is 0.</span></li>
-        <li>Reactants: 1(−824.2) + 3(−110.52) = −824.2 − 331.56 = −1155.76 kJ.</li>
-        <li>ΔH° = −1180.53 − (−1155.76) = −24.77 → −24.8 kJ.<span class="y">−824.2 is known only to the tenths place, so the answer is too.</span></li></ol>
-        <div class="eq">ΔH° = [2(0) + 3(−393.51)] − [(−824.2) + 3(−110.52)] = −24.8 kJ</div>
-        <span class="ans">Answer: ΔH° = −24.8 kJ</span>
-        <span class="chk">Check: a small difference between two large numbers, so every coefficient and sign matters. If your answer is +24.8 you did reactants minus products.</span>
+        <li>Products: 2(0) + 1(0) + 4(−241.82) = −967.28 kJ.<span class="y">N<sub>2</sub>(g) and O<sub>2</sub>(g) are elements in their standard states, so their ΔH°<sub>f</sub> is 0. The equation says H<sub>2</sub>O(g), so the gas value is the one to use.</span></li>
+        <li>Reactants: 2(−365.56) = −731.12 kJ.</li>
+        <li>ΔH° = −967.28 − (−731.12) = −236.16 kJ.<span class="y">Both table values are known to the hundredths place. The coefficients 4 and 2 are exact counts, so they do not limit the sig figs.</span></li></ol>
+        <div class="eq">ΔH° = [2(0) + 0 + 4(−241.82)] − [2(−365.56)] = −236.16 kJ</div>
+        <span class="ans">Answer: ΔH° = −236.16 kJ</span>
+        <span class="chk">Check: negative, as it must be for an explosion. That is −118.08 kJ for each mole of NH<sub>4</sub>NO<sub>3</sub>. If you got −412.20 you used the value for liquid water. If you got +236.16 you did reactants minus products.</span>
         <span class="chk">If this one went wrong: reread <a href="9d.html">9D · ΔH°f, Hess's law, bond energies</a>.</span>
       </div>
     </article>
@@ -182,19 +182,19 @@
       </div>
     </article>
 
-    <article class="p" id="9mix-09" data-ans="-104" data-unit="kJ" data-topic="bond energies · broken − formed" data-src="new">
-      <div class="pq"><p>Methane reacts with chlorine in sunlight:</p>
-        <div class="eq">CH<sub>4</sub>(g) + Cl<sub>2</sub>(g) → CH<sub>3</sub>Cl(g) + HCl(g)</div>
-        <p>In CH<sub>3</sub>Cl the carbon is bonded to three H atoms and one Cl atom. Estimate ΔH for the reaction.</p></div>
-      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: C–H 415; Cl–Cl 243; C–Cl 330; H–Cl 432.</div>
-      <details class="hint"><summary>Hint</summary><div>List every bond in the reactants (these are broken) and every bond in the products (these are formed), with how many of each.</div></details>
+    <article class="p" id="9mix-09" data-ans="49" data-unit="kJ" data-topic="bond energies · broken − formed" data-src="new">
+      <div class="pq"><p>Chemists want to turn the methane in natural gas into larger molecules. The simplest such step joins two methane molecules:</p>
+        <div class="eq">2 CH<sub>4</sub>(g) → C<sub>2</sub>H<sub>6</sub>(g) + H<sub>2</sub>(g)</div>
+        <p>Ethane is H<sub>3</sub>C–CH<sub>3</sub>: each carbon is bonded to three H atoms and to the other carbon. Estimate ΔH for the reaction.</p></div>
+      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: C–H 415; C–C 345; C=C 611; H–H 436.</div>
+      <details class="hint"><summary>Hint</summary><div>List every bond in the reactants (these are broken) and every bond in the products (these are formed), with how many of each. The coefficient 2 doubles the bonds of methane.</div></details>
       <div class="sol">
-        <ol class="wk"><li>Bonds broken (all reactant bonds): 4 C–H in CH<sub>4</sub> and 1 Cl–Cl. Σ = 4(415) + 243 = 1903 kJ.<span class="y">Breaking a bond always costs energy, so this sum counts as positive.</span></li>
-        <li>Bonds formed (all product bonds): 3 C–H and 1 C–Cl in CH<sub>3</sub>Cl, and 1 H–Cl. Σ = 3(415) + 330 + 432 = 2007 kJ.<span class="y">Forming a bond always releases energy, so this sum is subtracted.</span></li>
-        <li>ΔH ≈ Σ D(broken) − Σ D(formed) = 1903 − 2007 = −104 kJ.</li></ol>
-        <div class="eq">ΔH ≈ [4(415) + 243] − [3(415) + 330 + 432] = −104 kJ</div>
-        <span class="ans">Answer: ΔH ≈ −104 kJ</span>
-        <span class="chk">Check: three C–H bonds are in both lists and cancel. What really changes: break 1 C–H and 1 Cl–Cl (658 kJ), form 1 C–Cl and 1 H–Cl (762 kJ), and 658 − 762 = −104 kJ. Exothermic because the new bonds are stronger than the ones that were broken. If you got +104 you did formed minus broken.</span>
+        <ol class="wk"><li>Bonds broken (all reactant bonds): each CH<sub>4</sub> has 4 C–H, so 2 CH<sub>4</sub> have 8 C–H. Σ = 8(415) = 3320 kJ.<span class="y">Breaking a bond always costs energy, so this sum counts as positive.</span></li>
+        <li>Bonds formed (all product bonds): 6 C–H and 1 C–C in C<sub>2</sub>H<sub>6</sub>, and 1 H–H. Σ = 6(415) + 345 + 436 = 3271 kJ.<span class="y">Forming a bond always releases energy, so this sum is subtracted. Every bond in ethane is single, so C=C 611 is not used.</span></li>
+        <li>ΔH ≈ Σ D(broken) − Σ D(formed) = 3320 − 3271 = +49 kJ.</li></ol>
+        <div class="eq">ΔH ≈ [8(415)] − [6(415) + 345 + 436] = +49 kJ</div>
+        <span class="ans">Answer: ΔH ≈ +49 kJ</span>
+        <span class="chk">Check: six C–H bonds are in both lists and cancel. What really changes: break 2 C–H (830 kJ), form 1 C–C and 1 H–H (781 kJ), and 830 − 781 = +49 kJ. Endothermic because the two new bonds are weaker in total than the two that were broken. If you got −49 you did formed minus broken. If you got −1611 you counted the bonds of only one CH<sub>4</sub>.</span>
         <span class="chk">If this one went wrong: reread <a href="9d.html">9D · ΔH°f, Hess's law, bond energies</a>.</span>
       </div>
     </article>
@@ -431,19 +431,19 @@
       </div>
     </article>
 
-    <article class="p" id="9mix-22" data-ans="463" data-unit="kJ/mol" data-topic="bond energies · unknown bond" data-src="new">
-      <div class="pq"><p>For the reaction</p>
-        <div class="eq">2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(g) &nbsp; ΔH = −483.6 kJ</div>
-        <p>use the bond energies below to calculate the O–H bond energy in water.</p></div>
-      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: H–H 436; O=O 498.</div>
-      <details class="hint"><summary>Hint</summary><div>Write ΔH = Σ D(broken) − Σ D(formed) with x for the O–H bond energy. How many O–H bonds are there in two water molecules?</div></details>
+    <article class="p" id="9mix-22" data-ans="155" data-unit="kJ/mol" data-topic="bond energies · unknown bond" data-src="new">
+      <div class="pq"><p>Fluorine takes the hydrogen away from hydrogen chloride:</p>
+        <div class="eq">2 HCl(g) + F<sub>2</sub>(g) → 2 HF(g) + Cl<sub>2</sub>(g) &nbsp; ΔH = −362.0 kJ</div>
+        <p>Use the bond energies below to calculate the F–F bond energy.</p></div>
+      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: H–Cl 432; H–F 569; Cl–Cl 243.</div>
+      <details class="hint"><summary>Hint</summary><div>Write ΔH = Σ D(broken) − Σ D(formed) with x for the F–F bond energy. Is the F–F bond broken or formed in this reaction?</div></details>
       <div class="sol">
-        <ol class="wk"><li>Bonds broken: 2 H–H and 1 O=O. Σ = 2(436) + 498 = 1370 kJ.</li>
-        <li>Bonds formed: each H–O–H has 2 O–H bonds, so 2 H<sub>2</sub>O have 4. Σ = 4x.</li>
-        <li>ΔH = broken − formed: −483.6 = 1370 − 4x, so 4x = 1370 + 483.6 = 1853.6 and x = 463.4 → 463 kJ/mol.<span class="y">The bond energies are whole numbers, so the answer is good to the ones place.</span></li></ol>
-        <div class="eq">−483.6 = [2(436) + 498] − 4x &nbsp; → &nbsp; x = <span class="fr"><span>1370 + 483.6</span><span>4</span></span> = 463 kJ/mol</div>
-        <span class="ans">Answer: D(O–H) ≈ 463 kJ/mol</span>
-        <span class="chk">Check: your teacher's bond table lists O–H as 464 kJ/mol and her methane figure uses 463. This is where such numbers come from. If you got 927 you counted 2 O–H bonds instead of 4. If you got 222 you lost the minus sign on ΔH.</span>
+        <ol class="wk"><li>Bonds broken: 2 H–Cl and 1 F–F. Σ = 2(432) + x = 864 + x.<span class="y">F<sub>2</sub> is a reactant, so its bond belongs on the broken side.</span></li>
+        <li>Bonds formed: 2 H–F and 1 Cl–Cl. Σ = 2(569) + 243 = 1381 kJ.</li>
+        <li>ΔH = broken − formed: −362.0 = (864 + x) − 1381, so x = 1381 − 864 − 362.0 = 155.0 → 155 kJ/mol.<span class="y">The bond energies are whole numbers, so the answer is good to the ones place.</span></li></ol>
+        <div class="eq">−362.0 = [2(432) + x] − [2(569) + 243] &nbsp; → &nbsp; x = 1381 − 864 − 362.0 = 155 kJ/mol</div>
+        <span class="ans">Answer: D(F–F) ≈ 155 kJ/mol</span>
+        <span class="chk">Check: your teacher's bond table lists F–F as 160 kJ/mol, so 155 is the right size. It is one of the weakest single bonds in the table. If you got 879 you lost the minus sign on ΔH. If you got 18 you left out the coefficient 2 on HCl and on HF.</span>
         <span class="chk">If this one went wrong: reread <a href="9d.html">9D · ΔH°f, Hess's law, bond energies</a>.</span>
       </div>
     </article>
@@ -511,44 +511,49 @@
 
     <article class="p" id="9mix-26" data-topic="linked · bonds vs ΔH°f" data-src="new">
       <div class="pq"><p><span class="pts">Free response · 9 points</span></p>
-        <p>Industrial ethanol is made by adding water to ethylene:</p>
-        <div class="eq">C<sub>2</sub>H<sub>4</sub>(g) + H<sub>2</sub>O(g) → C<sub>2</sub>H<sub>5</sub>OH(g)</div>
-        <p>(a) Draw the structure of each molecule. List the bonds broken and the bonds formed, with how many of each.</p>
+        <p>Hydrogen peroxide vapor decomposes to steam and oxygen:</p>
+        <div class="eq">2 H<sub>2</sub>O<sub>2</sub>(g) → 2 H<sub>2</sub>O(g) + O<sub>2</sub>(g)</div>
+        <p>(a) Draw the Lewis structure of each molecule. List the bonds broken and the bonds formed, with how many of each.</p>
         <p>(b) Estimate ΔH from bond energies.</p>
         <p>(c) Calculate ΔH° from the enthalpies of formation.</p>
         <p>(d) The two answers differ. Which one is more trustworthy, and why are they different?</p></div>
-      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: C–H 415; C–C 345; C=C 611; C–O 350; C=O 741; O–H 464; H–H 436. ΔH°<sub>f</sub> in kJ/mol: C<sub>2</sub>H<sub>4</sub>(g) 52.4; H<sub>2</sub>O(g) −241.82; C<sub>2</sub>H<sub>5</sub>OH(g) −234.8.</div>
-      <details class="hint"><summary>Hint</summary><div>Ethylene is H<sub>2</sub>C=CH<sub>2</sub>. Ethanol is CH<sub>3</sub>–CH<sub>2</sub>–O–H, and every bond in it is single.</div></details>
+      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: H–H 436; O–H 464; O–O 140; O=O 498. ΔH°<sub>f</sub> in kJ/mol: H<sub>2</sub>O<sub>2</sub>(g) −136.3; H<sub>2</sub>O(g) −241.82.</div>
+      <details class="hint"><summary>Hint</summary><div>Hydrogen peroxide is H–O–O–H. O<sub>2</sub> has 12 valence electrons: decide whether its bond is single or double before you pick a bond energy.</div></details>
       <div class="sol">
-        <p><b>(a)</b></p>
-        <div class="fig"><svg viewBox="0 0 340 222" role="img" aria-label="Structures: ethylene with a carbon to carbon double bond and four C–H bonds, plus water H–O–H, giving ethanol with five C–H, one C–C, one C–O and one O–H bond">
-          <text x="60" y="59.5" text-anchor="middle" class="t-b">C</text><text x="112" y="59.5" text-anchor="middle" class="t-b">C</text>
-          <line x1="69" y1="52" x2="103" y2="52" class="s-ink"/><line x1="69" y1="58" x2="103" y2="58" class="s-ink"/>
-          <text x="34" y="33.5" text-anchor="middle">H</text><text x="34" y="85.5" text-anchor="middle">H</text><text x="138" y="33.5" text-anchor="middle">H</text><text x="138" y="85.5" text-anchor="middle">H</text>
-          <line x1="53" y1="48" x2="41" y2="36" class="s-ink"/><line x1="53" y1="62" x2="41" y2="74" class="s-ink"/><line x1="119" y1="48" x2="131" y2="36" class="s-ink"/><line x1="119" y1="62" x2="131" y2="74" class="s-ink"/>
-          <text x="168" y="59.5" text-anchor="middle">+</text>
-          <text x="198" y="59.5" text-anchor="middle">H</text><text x="232" y="59.5" text-anchor="middle" class="t-b">O</text><text x="266" y="59.5" text-anchor="middle">H</text>
-          <line x1="206" y1="55" x2="223" y2="55" class="s-ink"/><line x1="241" y1="55" x2="258" y2="55" class="s-ink"/>
-          <text x="305" y="59.5" text-anchor="middle">→</text>
-          <text x="170" y="112" text-anchor="middle" class="t-blue t-b">break: 4 C–H, 1 C=C, 2 O–H</text>
-          <text x="60" y="164.5" text-anchor="middle">H</text><text x="94" y="164.5" text-anchor="middle" class="t-b">C</text><text x="146" y="164.5" text-anchor="middle" class="t-b">C</text><text x="198" y="164.5" text-anchor="middle" class="t-b">O</text><text x="232" y="164.5" text-anchor="middle">H</text>
-          <line x1="68" y1="160" x2="85" y2="160" class="s-ink"/><line x1="103" y1="160" x2="137" y2="160" class="s-ink"/><line x1="155" y1="160" x2="189" y2="160" class="s-ink"/><line x1="207" y1="160" x2="224" y2="160" class="s-ink"/>
-          <text x="94" y="134.5" text-anchor="middle">H</text><text x="94" y="194.5" text-anchor="middle">H</text><text x="146" y="134.5" text-anchor="middle">H</text><text x="146" y="194.5" text-anchor="middle">H</text>
-          <line x1="94" y1="151" x2="94" y2="139" class="s-ink"/><line x1="94" y1="169" x2="94" y2="181" class="s-ink"/><line x1="146" y1="151" x2="146" y2="139" class="s-ink"/><line x1="146" y1="169" x2="146" y2="181" class="s-ink"/>
-          <text x="170" y="216" text-anchor="middle" class="t-amber t-b">form: 5 C–H, 1 C–C, 1 C–O, 1 O–H</text>
-        </svg><div class="cap">Top row: the reactants, whose bonds are all broken. Bottom row: ethanol, whose bonds are all formed. Lone pairs on oxygen are left off because they do not change the bond count.</div></div>
+        <p><b>(a)</b> H<sub>2</sub>O<sub>2</sub> has 2(1) + 2(6) = 14 valence electrons: H–O–O–H with two lone pairs on each O, every bond single. H<sub>2</sub>O has 8: H–O–H with two lone pairs on O. O<sub>2</sub> has 12: only a double bond, with two lone pairs on each O, gives both atoms an octet.</p>
+        <div class="fig"><svg viewBox="0 0 340 212" role="img" aria-label="Lewis structures: two H–O–O–H molecules, all single bonds, two lone pairs on each oxygen, giving two H–O–H molecules and one O=O molecule with a double bond">
+          <text x="62" y="49.5" text-anchor="middle">2</text>
+          <text x="92" y="49.5" text-anchor="middle">H</text><text x="126" y="49.5" text-anchor="middle" class="t-b">O</text><text x="178" y="49.5" text-anchor="middle" class="t-b">O</text><text x="212" y="49.5" text-anchor="middle">H</text>
+          <line x1="100" y1="45" x2="117" y2="45" class="s-ink"/><line x1="135" y1="45" x2="169" y2="45" class="s-ink"/><line x1="187" y1="45" x2="204" y2="45" class="s-ink"/>
+          <circle cx="122" cy="30" r="1.7" class="dot"/><circle cx="130" cy="30" r="1.7" class="dot"/><circle cx="122" cy="60" r="1.7" class="dot"/><circle cx="130" cy="60" r="1.7" class="dot"/>
+          <circle cx="174" cy="30" r="1.7" class="dot"/><circle cx="182" cy="30" r="1.7" class="dot"/><circle cx="174" cy="60" r="1.7" class="dot"/><circle cx="182" cy="60" r="1.7" class="dot"/>
+          <text x="262" y="49.5" text-anchor="middle">→</text>
+          <text x="170" y="92" text-anchor="middle" class="t-blue t-b">break: 4 O–H, 2 O–O</text>
+          <text x="38" y="149.5" text-anchor="middle">2</text>
+          <text x="64" y="149.5" text-anchor="middle">H</text><text x="98" y="149.5" text-anchor="middle" class="t-b">O</text><text x="132" y="149.5" text-anchor="middle">H</text>
+          <line x1="72" y1="145" x2="89" y2="145" class="s-ink"/><line x1="107" y1="145" x2="124" y2="145" class="s-ink"/>
+          <circle cx="94" cy="130" r="1.7" class="dot"/><circle cx="102" cy="130" r="1.7" class="dot"/><circle cx="94" cy="160" r="1.7" class="dot"/><circle cx="102" cy="160" r="1.7" class="dot"/>
+          <text x="172" y="149.5" text-anchor="middle">+</text>
+          <text x="218" y="149.5" text-anchor="middle" class="t-b">O</text><text x="270" y="149.5" text-anchor="middle" class="t-b">O</text>
+          <line x1="227" y1="142" x2="261" y2="142" class="s-ink"/><line x1="227" y1="148" x2="261" y2="148" class="s-ink"/>
+          <circle cx="214" cy="130" r="1.7" class="dot"/><circle cx="222" cy="130" r="1.7" class="dot"/><circle cx="214" cy="160" r="1.7" class="dot"/><circle cx="222" cy="160" r="1.7" class="dot"/>
+          <circle cx="266" cy="130" r="1.7" class="dot"/><circle cx="274" cy="130" r="1.7" class="dot"/><circle cx="266" cy="160" r="1.7" class="dot"/><circle cx="274" cy="160" r="1.7" class="dot"/>
+          <text x="170" y="204" text-anchor="middle" class="t-amber t-b">form: 4 O–H, 1 O=O</text>
+        </svg><div class="cap">Top: hydrogen peroxide, taken twice, whose bonds are all broken. Bottom: the products, whose bonds are all formed. The dots are lone pairs.</div></div>
+        <p>Bonds broken: each H<sub>2</sub>O<sub>2</sub> has 2 O–H and 1 O–O, so 2 H<sub>2</sub>O<sub>2</sub> have 4 O–H and 2 O–O. Bonds formed: 4 O–H in 2 H<sub>2</sub>O, and 1 O=O.</p>
         <p><b>(b)</b></p>
-        <div class="eq">Σ D(broken) = 4(415) + 611 + 2(464) = 3199 kJ<br>Σ D(formed) = 5(415) + 345 + 350 + 464 = 3234 kJ<br>ΔH ≈ 3199 − 3234 = −35 kJ</div>
-        <p><b>(c)</b></p>
-        <div class="eq">ΔH° = [−234.8] − [52.4 + (−241.82)] = −234.8 − (−189.42) = −45.4 kJ</div>
-        <p><b>(d)</b> The ΔH°<sub>f</sub> result, −45.4 kJ, is the trustworthy one. Each ΔH°<sub>f</sub> is a measured value for that exact substance. A bond energy in the table is an average taken over many different molecules, so "C–H 415" or "C–O 350" is not exactly the energy of that bond in ethylene or in ethanol. That is why your teacher's slide says ΔH is "approximately equal" to broken minus formed. Here the estimate is off by about 10 kJ: right sign and right rough size, but about 23% smaller in size than the ΔH°<sub>f</sub> value.</p>
+        <div class="eq">Σ D(broken) = 4(464) + 2(140) = 2136 kJ<br>Σ D(formed) = 4(464) + 498 = 2354 kJ<br>ΔH ≈ 2136 − 2354 = −218 kJ</div>
+        <p><b>(c)</b> O<sub>2</sub>(g) is an element in its standard state, so its ΔH°<sub>f</sub> is 0.</p>
+        <div class="eq">ΔH° = [2(−241.82) + 0] − [2(−136.3)] = −483.64 − (−272.6) = −211.0 kJ</div>
+        <p>−136.3 is known only to the tenths place, so the answer is too.</p>
+        <p><b>(d)</b> The ΔH°<sub>f</sub> result, −211.0 kJ, is the trustworthy one. Each ΔH°<sub>f</sub> is a measured value for that exact substance. A bond energy in the table is an average taken over many different molecules, so "O–H 464" or "O–O 140" is not exactly the energy of that bond in hydrogen peroxide or in water. That is why your teacher's slide says ΔH is "approximately equal" to broken minus formed. Here the estimate is off by about 7 kJ, which is about 3% of the ΔH°<sub>f</sub> value: right sign and nearly the right size.</p>
         <div class="spot"><b class="lab">Point breakdown · 9 points</b><ul>
-          <li>(a) 1 point: correct structures (C=C double bond in ethylene, all single bonds in ethanol). 1 point: bonds broken with counts. 1 point: bonds formed with counts.</li>
-          <li>(b) 1 point: broken minus formed with each count times its bond energy. 1 point: −35 kJ with sign and unit.</li>
-          <li>(c) 1 point: products minus reactants, with the minus sign of water handled. 1 point: −45.4 kJ.</li>
+          <li>(a) 1 point: correct structures (all single bonds in H<sub>2</sub>O<sub>2</sub> and H<sub>2</sub>O, a double bond in O<sub>2</sub>). 1 point: bonds broken with counts. 1 point: bonds formed with counts.</li>
+          <li>(b) 1 point: broken minus formed with each count times its bond energy. 1 point: −218 kJ with sign and unit.</li>
+          <li>(c) 1 point: products minus reactants, with both coefficients of 2 used and O<sub>2</sub> as 0. 1 point: −211.0 kJ.</li>
           <li>(d) 1 point: the ΔH°<sub>f</sub> value is more reliable. 1 point: bond energies are averages over many molecules.</li></ul></div>
-        <span class="ans">Answer: (b) ΔH ≈ −35 kJ &nbsp; (c) ΔH° = −45.4 kJ &nbsp; (d) trust (c); bond energies are averages, so (b) is an estimate.</span>
-        <span class="chk">Check for (b): 4 C–H and 1 O–H appear on both sides. Net change: break C=C and one O–H (1075 kJ), form C–C, one C–H and C–O (1110 kJ): 1075 − 1110 = −35 kJ. Same answer.</span>
+        <span class="ans">Answer: (b) ΔH ≈ −218 kJ &nbsp; (c) ΔH° = −211.0 kJ &nbsp; (d) trust (c); bond energies are averages, so (b) is an estimate.</span>
+        <span class="chk">Check for (b): the 4 O–H bonds appear on both sides and cancel. Net change: break 2 O–O (280 kJ), form 1 O=O (498 kJ): 280 − 498 = −218 kJ. Same answer. If you got +140 you gave O<sub>2</sub> a single bond: count its 12 valence electrons again.</span>
         <span class="chk">If this one went wrong: reread <a href="9d.html">9D · ΔH°f, Hess's law, bond energies</a>.</span>
       </div>
     </article>
@@ -697,42 +702,46 @@
 
     <article class="p" id="9mix-35" data-topic="bond energies · structures" data-src="new">
       <div class="pq"><p><span class="pts">Free response · 8 points</span></p>
-        <p>Hydrogen cyanide can be converted to methylamine:</p>
-        <div class="eq">HCN(g) + 2 H<sub>2</sub>(g) → CH<sub>3</sub>NH<sub>2</sub>(g)</div>
-        <p>(a) Draw the Lewis structure of each molecule. List the bonds broken and the bonds formed, with how many of each.</p>
+        <p>Phosgene, COCl<sub>2</sub>, is a starting material for polycarbonate plastics. It is made from carbon monoxide and chlorine:</p>
+        <div class="eq">CO(g) + Cl<sub>2</sub>(g) → COCl<sub>2</sub>(g)</div>
+        <p>(a) Draw the Lewis structure of each molecule. Carbon is the central atom in COCl<sub>2</sub>. List the bonds broken and the bonds formed, with how many of each.</p>
         <p>(b) Estimate ΔH for the reaction from bond energies.</p>
-        <p>(c) A classmate writes, "The reaction is exothermic because breaking the C≡N triple bond releases 891 kJ." What is wrong with this, and what is the correct reason the reaction is exothermic?</p></div>
-      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: H–H 436; C–H 415; N–H 390; C–N 290; C=N 615; C≡N 891.</div>
-      <details class="hint"><summary>Hint</summary><div>Count valence electrons to settle the carbon to nitrogen bond in each molecule: HCN has 10, CH<sub>3</sub>NH<sub>2</sub> has 14.</div></details>
+        <p>(c) A classmate writes, "The reaction is exothermic because breaking the strong carbon to oxygen bond in CO releases a lot of energy." What is wrong with this, and what is the correct reason the reaction is exothermic?</p></div>
+      <div class="given"><b>Look-up data:</b> bond energies in kJ/mol: C–O 350; C=O 741; C≡O 1080; C–Cl 330; Cl–Cl 243.</div>
+      <details class="hint"><summary>Hint</summary><div>Count valence electrons to settle the carbon to oxygen bond in each molecule: CO has 10, COCl<sub>2</sub> has 24.</div></details>
       <div class="sol">
-        <p><b>(a)</b> HCN has 1 + 4 + 5 = 10 valence electrons: H–C≡N with one lone pair on N gives C and N their octets. CH<sub>3</sub>NH<sub>2</sub> has 4 + 5 + 5(1) = 14: carbon bonded to three H and to N, nitrogen bonded to two H with one lone pair, every bond single.</p>
-        <div class="fig"><svg viewBox="0 0 340 212" role="img" aria-label="Lewis structures: H–C≡N with a lone pair on N, plus two H–H, giving methylamine with three C–H bonds, one C–N bond, two N–H bonds and a lone pair on N">
-          <text x="40" y="49.5" text-anchor="middle">H</text><text x="74" y="49.5" text-anchor="middle" class="t-b">C</text><text x="126" y="49.5" text-anchor="middle" class="t-b">N</text>
-          <line x1="48" y1="45" x2="65" y2="45" class="s-ink"/>
-          <line x1="83" y1="39" x2="117" y2="39" class="s-ink"/><line x1="83" y1="45" x2="117" y2="45" class="s-ink"/><line x1="83" y1="51" x2="117" y2="51" class="s-ink"/>
-          <circle cx="139" cy="41" r="1.7" class="dot"/><circle cx="139" cy="49" r="1.7" class="dot"/>
-          <text x="166" y="49.5" text-anchor="middle">+</text>
-          <text x="190" y="49.5" text-anchor="middle">2</text><text x="212" y="49.5" text-anchor="middle">H</text><text x="246" y="49.5" text-anchor="middle">H</text>
-          <line x1="220" y1="45" x2="238" y2="45" class="s-ink"/>
-          <text x="295" y="49.5" text-anchor="middle">→</text>
-          <text x="170" y="88" text-anchor="middle" class="t-blue t-b">break: 1 C–H, 1 C≡N, 2 H–H</text>
-          <text x="80" y="149.5" text-anchor="middle">H</text><text x="114" y="149.5" text-anchor="middle" class="t-b">C</text><text x="166" y="149.5" text-anchor="middle" class="t-b">N</text><text x="200" y="149.5" text-anchor="middle">H</text>
-          <line x1="88" y1="145" x2="105" y2="145" class="s-ink"/><line x1="123" y1="145" x2="157" y2="145" class="s-ink"/><line x1="175" y1="145" x2="192" y2="145" class="s-ink"/>
-          <text x="114" y="119.5" text-anchor="middle">H</text><text x="114" y="179.5" text-anchor="middle">H</text><text x="166" y="179.5" text-anchor="middle">H</text>
-          <line x1="114" y1="136" x2="114" y2="124" class="s-ink"/><line x1="114" y1="154" x2="114" y2="166" class="s-ink"/><line x1="166" y1="154" x2="166" y2="166" class="s-ink"/>
-          <circle cx="162" cy="130" r="1.7" class="dot"/><circle cx="170" cy="130" r="1.7" class="dot"/>
-          <text x="170" y="206" text-anchor="middle" class="t-amber t-b">form: 3 C–H, 1 C–N, 2 N–H</text>
-        </svg><div class="cap">Top: the reactants. Bottom: methylamine. The dots are nitrogen's lone pair.</div></div>
-        <p>Bonds broken: 1 C–H, 1 C≡N, 2 H–H. Bonds formed: 3 C–H, 1 C–N, 2 N–H.</p>
+        <p><b>(a)</b> CO has 4 + 6 = 10 valence electrons: only a triple bond, with one lone pair on each atom, gives both atoms an octet. Cl<sub>2</sub> has 14: a single bond with three lone pairs on each Cl. COCl<sub>2</sub> has 4 + 6 + 2(7) = 24: carbon in the center, double-bonded to O and single-bonded to each Cl. O keeps two lone pairs, each Cl keeps three, and every atom has an octet.</p>
+        <div class="fig"><svg viewBox="0 0 340 232" role="img" aria-label="Lewis structures: carbon monoxide with a triple bond and one lone pair on each atom, plus Cl–Cl, giving phosgene with a carbon to oxygen double bond and two carbon to chlorine single bonds">
+          <text x="56" y="49.5" text-anchor="middle" class="t-b">C</text><text x="108" y="49.5" text-anchor="middle" class="t-b">O</text>
+          <line x1="65" y1="39" x2="99" y2="39" class="s-ink"/><line x1="65" y1="45" x2="99" y2="45" class="s-ink"/><line x1="65" y1="51" x2="99" y2="51" class="s-ink"/>
+          <circle cx="43" cy="41" r="1.7" class="dot"/><circle cx="43" cy="49" r="1.7" class="dot"/><circle cx="121" cy="41" r="1.7" class="dot"/><circle cx="121" cy="49" r="1.7" class="dot"/>
+          <text x="150" y="49.5" text-anchor="middle">+</text>
+          <text x="192" y="49.5" text-anchor="middle" class="t-b">Cl</text><text x="246" y="49.5" text-anchor="middle" class="t-b">Cl</text>
+          <line x1="204" y1="45" x2="234" y2="45" class="s-ink"/>
+          <circle cx="188" cy="30" r="1.7" class="dot"/><circle cx="196" cy="30" r="1.7" class="dot"/><circle cx="188" cy="60" r="1.7" class="dot"/><circle cx="196" cy="60" r="1.7" class="dot"/><circle cx="177" cy="41" r="1.7" class="dot"/><circle cx="177" cy="49" r="1.7" class="dot"/>
+          <circle cx="242" cy="30" r="1.7" class="dot"/><circle cx="250" cy="30" r="1.7" class="dot"/><circle cx="242" cy="60" r="1.7" class="dot"/><circle cx="250" cy="60" r="1.7" class="dot"/><circle cx="261" cy="41" r="1.7" class="dot"/><circle cx="261" cy="49" r="1.7" class="dot"/>
+          <text x="300" y="49.5" text-anchor="middle">→</text>
+          <text x="170" y="90" text-anchor="middle" class="t-blue t-b">break: 1 C≡O, 1 Cl–Cl</text>
+          <text x="170" y="120.5" text-anchor="middle" class="t-b">O</text><text x="170" y="166.5" text-anchor="middle" class="t-b">C</text>
+          <line x1="167" y1="126" x2="167" y2="152" class="s-ink"/><line x1="173" y1="126" x2="173" y2="152" class="s-ink"/>
+          <circle cx="156" cy="112" r="1.7" class="dot"/><circle cx="156" cy="120" r="1.7" class="dot"/><circle cx="184" cy="112" r="1.7" class="dot"/><circle cx="184" cy="120" r="1.7" class="dot"/>
+          <text x="118" y="194.5" text-anchor="middle" class="t-b">Cl</text><text x="222" y="194.5" text-anchor="middle" class="t-b">Cl</text>
+          <line x1="161" y1="167" x2="131" y2="184" class="s-ink"/><line x1="179" y1="167" x2="209" y2="184" class="s-ink"/>
+          <circle cx="103" cy="186" r="1.7" class="dot"/><circle cx="103" cy="194" r="1.7" class="dot"/><circle cx="114" cy="205" r="1.7" class="dot"/><circle cx="122" cy="205" r="1.7" class="dot"/><circle cx="108" cy="176" r="1.7" class="dot"/><circle cx="116" cy="174" r="1.7" class="dot"/>
+          <circle cx="237" cy="186" r="1.7" class="dot"/><circle cx="237" cy="194" r="1.7" class="dot"/><circle cx="218" cy="205" r="1.7" class="dot"/><circle cx="226" cy="205" r="1.7" class="dot"/><circle cx="224" cy="174" r="1.7" class="dot"/><circle cx="232" cy="176" r="1.7" class="dot"/>
+          <text x="170" y="226" text-anchor="middle" class="t-amber t-b">form: 1 C=O, 2 C–Cl</text>
+        </svg><div class="cap">Top: the reactants. Bottom: phosgene. The dots are lone pairs. They do not change the bond count, but they show that every atom has an octet.</div></div>
+        <p>Bonds broken: 1 C≡O, 1 Cl–Cl. Bonds formed: 1 C=O, 2 C–Cl.</p>
         <p><b>(b)</b></p>
-        <div class="eq">Σ D(broken) = 415 + 891 + 2(436) = 2178 kJ<br>Σ D(formed) = 3(415) + 290 + 2(390) = 2315 kJ<br>ΔH ≈ 2178 − 2315 = −137 kJ</div>
-        <p><b>(c)</b> Breaking any bond absorbs energy. It never releases it: breaking the C≡N bond costs 891 kJ per mole. The reaction is exothermic because the bonds formed in the product release more energy in total (2315 kJ) than was spent breaking the bonds of the reactants (2178 kJ). The net is 137 kJ released.</p>
+        <div class="eq">Σ D(broken) = 1080 + 243 = 1323 kJ<br>Σ D(formed) = 741 + 2(330) = 1401 kJ<br>ΔH ≈ 1323 − 1401 = −78 kJ</div>
+        <p>In the real molecule the carbon and oxygen never come fully apart. You may still count the whole C≡O bond as broken and a new C=O bond as formed, because H is a state function: only the bonds you start with and the bonds you end with matter.</p>
+        <p><b>(c)</b> Breaking any bond absorbs energy. It never releases it: breaking the C≡O bond costs 1080 kJ per mole, and breaking Cl–Cl costs another 243 kJ. The reaction is exothermic because the bonds formed in the product release more energy in total (1401 kJ) than was spent breaking the bonds of the reactants (1323 kJ). The net is 78 kJ released.</p>
         <div class="spot"><b class="lab">Point breakdown · 8 points</b><ul>
-          <li>(a) 1 point: structures correct (triple bond in HCN, all single bonds in CH<sub>3</sub>NH<sub>2</sub>). 1 point: bonds broken with counts. 1 point: bonds formed with counts.</li>
-          <li>(b) 1 point: ΔH = Σ D(broken) − Σ D(formed) written. 1 point: both sums right. 1 point: −137 kJ with sign and unit.</li>
+          <li>(a) 1 point: structures correct (triple bond in CO, one C=O double bond and two C–Cl single bonds in COCl<sub>2</sub>). 1 point: bonds broken with counts. 1 point: bonds formed with counts.</li>
+          <li>(b) 1 point: ΔH = Σ D(broken) − Σ D(formed) written. 1 point: both sums right. 1 point: −78 kJ with sign and unit.</li>
           <li>(c) 1 point: bond breaking absorbs energy. 1 point: exothermic because forming the product bonds releases more than breaking the reactant bonds costs.</li></ul></div>
-        <span class="ans">Answer: (b) ΔH ≈ −137 kJ &nbsp; (c) breaking bonds always costs energy; the reaction is exothermic because 2315 kJ released on forming is more than 2178 kJ absorbed on breaking.</span>
-        <span class="chk">Check: if you used C=N (615) or C–N (290) for HCN, the structure step is where it went wrong: count the 10 valence electrons again.</span>
+        <span class="ans">Answer: (b) ΔH ≈ −78 kJ &nbsp; (c) breaking bonds always costs energy; the reaction is exothermic because 1401 kJ released on forming is more than 1323 kJ absorbed on breaking.</span>
+        <span class="chk">Check: if you got −417 kJ you used C=O (741) for CO. If you got +313 kJ you used C–O (350) for the carbon to oxygen bond in COCl<sub>2</sub>. Either way the structure step is where it went wrong: count the valence electrons again.</span>
         <span class="chk">If this one went wrong: reread <a href="9d.html">9D · ΔH°f, Hess's law, bond energies</a>.</span>
       </div>
     </article>
@@ -851,22 +860,22 @@
       </div>
     </article>
 
-    <article class="p" id="9mix-41" data-ans="-818.3" data-unit="kJ" data-tol="1" data-topic="Hess's law · 3 equations" data-src="new">
-      <div class="pq"><p>A rocket engine mixes liquid hydrazine with liquid hydrogen peroxide:</p>
-        <div class="eq">N<sub>2</sub>H<sub>4</sub>(l) + 2 H<sub>2</sub>O<sub>2</sub>(l) → N<sub>2</sub>(g) + 4 H<sub>2</sub>O(l)</div>
-        <p>Calculate ΔH for this reaction from</p>
-        <div class="eq">(1) N<sub>2</sub>H<sub>4</sub>(l) + O<sub>2</sub>(g) → N<sub>2</sub>(g) + 2 H<sub>2</sub>O(l) &nbsp; ΔH = −622.3 kJ<br>(2) H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l) &nbsp; ΔH = −285.8 kJ<br>(3) H<sub>2</sub>(g) + O<sub>2</sub>(g) → H<sub>2</sub>O<sub>2</sub>(l) &nbsp; ΔH = −187.8 kJ</div></div>
-      <details class="hint"><summary>Hint 1</summary><div>N<sub>2</sub>H<sub>4</sub> and H<sub>2</sub>O<sub>2</sub> each appear in only one given equation. Fix those two first, then see what is left over.</div></details>
-      <details class="hint"><summary>Hint 2</summary><div>After using (1) and (3) you have 2 H<sub>2</sub> on the right that the target does not contain, and you are 2 H<sub>2</sub>O short. Which equation fixes both?</div></details>
+    <article class="p" id="9mix-41" data-ans="22.6" data-unit="kJ" data-tol="1" data-topic="Hess's law · 3 equations" data-src="new">
+      <div class="pq"><p>Dinitrogen pentoxide cannot be made by combining nitrogen and oxygen directly, so the enthalpy change of</p>
+        <div class="eq">2 N<sub>2</sub>(g) + 5 O<sub>2</sub>(g) → 2 N<sub>2</sub>O<sub>5</sub>(g)</div>
+        <p>has to be worked out from reactions that can be measured. Calculate ΔH for this reaction from</p>
+        <div class="eq">(1) 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l) &nbsp; ΔH = −571.6 kJ<br>(2) N<sub>2</sub>O<sub>5</sub>(g) + H<sub>2</sub>O(l) → 2 HNO<sub>3</sub>(l) &nbsp; ΔH = −73.7 kJ<br>(3) N<sub>2</sub>(g) + 3 O<sub>2</sub>(g) + H<sub>2</sub>(g) → 2 HNO<sub>3</sub>(l) &nbsp; ΔH = −348.2 kJ</div></div>
+      <details class="hint"><summary>Hint 1</summary><div>N<sub>2</sub>O<sub>5</sub> and N<sub>2</sub> each appear in only one given equation. Fix those two first, then see what is left over.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>After using (2) and (3) you have 2 H<sub>2</sub> on the left and 2 H<sub>2</sub>O on the right that the target does not contain. Which equation removes both?</div></details>
       <div class="sol">
-        <ol class="wk"><li>N<sub>2</sub>H<sub>4</sub>: 1 on the left in the target and in (1). Keep (1): ΔH = −622.3 kJ. It also supplies N<sub>2</sub> and 2 of the 4 H<sub>2</sub>O.</li>
-        <li>H<sub>2</sub>O<sub>2</sub>: 2 on the left in the target, but (3) has 1 on the right. Reverse and double (3): 2 H<sub>2</sub>O<sub>2</sub>(l) → 2 H<sub>2</sub>(g) + 2 O<sub>2</sub>(g), ΔH = −2(−187.8) = +375.6 kJ.</li>
-        <li>That leaves 2 H<sub>2</sub> on the right, which the target does not have, and the target still needs 2 more H<sub>2</sub>O. Double (2): 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = 2(−285.8) = −571.6 kJ.<span class="y">H<sub>2</sub> is not in the target, so whatever one step makes another step must use up.</span></li>
-        <li>Add. Left: N<sub>2</sub>H<sub>4</sub> + O<sub>2</sub> + 2 H<sub>2</sub>O<sub>2</sub> + 2 H<sub>2</sub> + O<sub>2</sub>. Right: N<sub>2</sub> + 2 H<sub>2</sub>O + 2 H<sub>2</sub> + 2 O<sub>2</sub> + 2 H<sub>2</sub>O. Cancel 2 H<sub>2</sub> and 2 O<sub>2</sub>: N<sub>2</sub>H<sub>4</sub> + 2 H<sub>2</sub>O<sub>2</sub> → N<sub>2</sub> + 4 H<sub>2</sub>O, the target.</li>
-        <li>ΔH = −622.3 + 375.6 + (−571.6) = −818.3 kJ.</li></ol>
-        <div class="eq">ΔH = (−622.3 kJ) − 2(−187.8 kJ) + 2(−285.8 kJ) = −818.3 kJ</div>
-        <span class="ans">Answer: ΔH = −818.3 kJ</span>
-        <span class="chk">Check: H<sub>2</sub> and O<sub>2</sub> are not in the target and both cancelled completely. Strongly exothermic, as a rocket propellant should be.</span>
+        <ol class="wk"><li>N<sub>2</sub>O<sub>5</sub>: 2 on the right in the target, but (2) has 1 on the left. Reverse and double (2): 4 HNO<sub>3</sub>(l) → 2 N<sub>2</sub>O<sub>5</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −2(−73.7) = +147.4 kJ.</li>
+        <li>N<sub>2</sub>: 2 on the left in the target, and (3) has 1 on the left. Double (3): 2 N<sub>2</sub>(g) + 6 O<sub>2</sub>(g) + 2 H<sub>2</sub>(g) → 4 HNO<sub>3</sub>(l), ΔH = 2(−348.2) = −696.4 kJ.<span class="y">The 4 HNO<sub>3</sub> made here are exactly the 4 HNO<sub>3</sub> that step 1 uses up.</span></li>
+        <li>That leaves 2 H<sub>2</sub> on the left and 2 H<sub>2</sub>O on the right, which the target does not have, and 6 O<sub>2</sub> where the target has 5. Reverse (1): 2 H<sub>2</sub>O(l) → 2 H<sub>2</sub>(g) + O<sub>2</sub>(g), ΔH = +571.6 kJ.<span class="y">H<sub>2</sub>, H<sub>2</sub>O and HNO<sub>3</sub> are not in the target, so whatever one step makes another step must use up.</span></li>
+        <li>Add. Left: 4 HNO<sub>3</sub> + 2 N<sub>2</sub> + 6 O<sub>2</sub> + 2 H<sub>2</sub> + 2 H<sub>2</sub>O. Right: 2 N<sub>2</sub>O<sub>5</sub> + 2 H<sub>2</sub>O + 4 HNO<sub>3</sub> + 2 H<sub>2</sub> + O<sub>2</sub>. Cancel 4 HNO<sub>3</sub>, 2 H<sub>2</sub>O, 2 H<sub>2</sub> and 1 O<sub>2</sub>: 2 N<sub>2</sub> + 5 O<sub>2</sub> → 2 N<sub>2</sub>O<sub>5</sub>, the target.</li>
+        <li>ΔH = +147.4 + (−696.4) + 571.6 = +22.6 kJ.</li></ol>
+        <div class="eq">ΔH = −2(−73.7 kJ) + 2(−348.2 kJ) − (−571.6 kJ) = +22.6 kJ</div>
+        <span class="ans">Answer: ΔH = +22.6 kJ</span>
+        <span class="chk">Check: H<sub>2</sub>, H<sub>2</sub>O and HNO<sub>3</sub> are not in the target and all three cancelled completely. The target makes 2 mol of N<sub>2</sub>O<sub>5</sub> from its elements, so ΔH°<sub>f</sub> of N<sub>2</sub>O<sub>5</sub>(g) is half of this, +11.3 kJ/mol. If you got −1120.6 you did not reverse (1).</span>
         <span class="chk">If this one went wrong: reread <a href="9d.html">9D · ΔH°f, Hess's law, bond energies</a>.</span>
       </div>
     </article>
