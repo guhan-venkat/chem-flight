@@ -31,10 +31,14 @@
     if (/^-?\d*\.?\d+\/-?\d*\.?\d+$/.test(s)) { const p = s.split("/").map(Number); return p[1] ? p[0] / p[1] : NaN; }
     return /^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(s) ? Number(s) : NaN;
   }
-  const norm = s => String(s).toLowerCase().replace(/[−–]/g, "-").replace(/[\s_·.]/g, "").replace(/[()]/g, m => m);
+  // Text compare ignores case, spaces and stray dots (hydrate dots, a sentence period) but keeps a real decimal point (6.40 is not 640).
+  const norm = s => String(s).toLowerCase().replace(/[−–]/g, "-").replace(/(^|[^a-z\d])(\d+)\.(?=\d)/g, "$1$2\u0001").replace(/[\s_·.]/g, "").replace(/\u0001/g, ".");
   function judge(a, raw) { // returns {ok, msg}
     if (a.dataset.text !== undefined) {
-      const ok = a.dataset.text.split("|").some(t => norm(t) === norm(raw));
+      // A key made only of digits is a sig-fig answer: the decimal point and trailing zeros are the whole point, so keep them.
+      const numLike = t => /^[-+−–\d.,eE×x*^() ]+$/.test(t) && /\d/.test(t);
+      const normNum = t => String(t).trim().toLowerCase().replace(/[−–]/g, "-").replace(/[\s,]/g, "").replace(/[x×*]10\^?\(?(-?\d+)\)?/, "e$1").replace(/e\+/, "e").replace(/^\+/, "");
+      const ok = a.dataset.text.split("|").some(t => numLike(t) ? normNum(t) === normNum(raw) : norm(t) === norm(raw));
       return { ok, msg: ok ? "" : "Not a match. Check spelling, charges and subscripts, or open the solution." };
     }
     const ans = a.dataset.ans;
