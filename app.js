@@ -264,6 +264,27 @@
     const ok = n >= total; foot.className = "offl" + (ok ? " ok" : ""); foot.textContent = (ok ? "Saved for offline: " + n + " of " + total + " files. Safe to fly." : "Saving for offline: " + n + " of " + total + " files… keep this page open.") + (v ? " Version " + v + "." : "");
     const big = $("#offlinestatus"); if (big) { big.className = ok ? "rule" : "trap"; big.textContent = foot.textContent; }
   }
+  /* ---------- print mode (?print=1): used to build the PDF backup. Solutions move to the end of the page. ---------- */
+  if (/[?&]print=1/.test(location.search)) {
+    document.body.classList.add("printing");
+    $$("details").forEach(d => { if (!d.closest("article.p")) d.open = true; });
+    if (probs.length) {
+      const back = h("section", "solback", '<h2 id="solutions">Hints and solutions</h2><p class="note">Work each problem on paper before you look. Numbers match the Q numbers above.</p>');
+      probs.forEach((a, i) => {
+        const box = h("div", "solitem"); box.id = "s-" + a.id;
+        const key = a.dataset.text !== undefined ? a.dataset.text.split("|")[0] : a.dataset.ans !== undefined ? a.dataset.ans.split("|")[0] + (a.dataset.unit && !/^[A-F]$/.test(a.dataset.ans) ? " " + a.dataset.unit : "") : "";
+        box.appendChild(h("div", "solhead", '<b>Q' + (i + 1) + '</b> <span class="tp">' + (a.dataset.topic || "") + '</span>' + (key ? ' <span class="key">Answer: ' + key.replace(/</g, "&lt;") + '</span>' : "")));
+        $$("details.hint", a).forEach((d, k) => { const hb = h("div", "hintp", "<b>Hint " + (k + 1) + ".</b> "); [...d.childNodes].forEach(n => { if (!(n.tagName === "SUMMARY")) hb.appendChild(n); }); box.appendChild(hb); d.style.display = "none"; });
+        const sol = $(".sol", a); if (sol) { sol.style.display = "grid"; box.appendChild(sol); }
+        back.appendChild(box);
+        const ph = $(".ph", a); if (ph) ph.appendChild(h("span", "tosol", "solution at the end"));
+      });
+      const anchor = $("#results");
+      if (anchor && anchor.parentNode === main) main.insertBefore(back, anchor); else main.appendChild(back);
+    }
+    return;
+  }
+
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.addEventListener("message", e => { if (e.data && e.data.type === "cache") showOff(e.data.n, e.data.total, e.data.v); });
     const hadCtl = !!navigator.serviceWorker.controller; let reloaded = false;

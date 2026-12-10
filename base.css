@@ -307,3 +307,19 @@ html,body{overflow-x:hidden;max-width:100%}
 body[data-mixed] article.p:not(.revealed) .ph .tp{display:none}
 .pts{font-family:var(--f-math);font-size:12px;border:1px solid var(--rule);border-radius:999px;padding:1px 8px;color:var(--muted)}
 .topbar button[data-back]{font-weight:700}
+
+/* PDF backup (?print=1) */
+body.printing .topbar,body.printing .prow,body.printing .selfrow,body.printing .whyrow,body.printing .star,body.printing .summary,body.printing .offl,body.printing .pager,body.printing #results,body.printing nav.toc,body.printing .result{display:none!important}
+body.printing{background:#fff}
+body.printing .wrap{padding:0;max-width:none}
+body.printing .sheet{border:0;padding:0;box-shadow:none;max-width:none}
+body.printing[data-mixed] article.p .ph .tp{display:none!important}
+body.printing .tosol{font-size:11px;color:var(--muted);margin-left:auto}
+body.printing .solback{display:grid;gap:14px;break-before:page}
+body.printing .solitem{display:grid;gap:8px;border-top:1px solid var(--rule);padding-top:10px}
+body.printing .solhead .key{font-family:var(--f-math);font-weight:700;margin-left:8px}
+body.printing .solhead .tp{font-family:var(--f-math);font-size:12px;color:var(--muted)}
+body.printing .hintp{font-size:14px;color:var(--muted)}
+body.printing .sol{display:grid!important;border:0;padding:0;background:none}
+@page{size:6in 10.5in;margin:0.35in 0.32in}
+@media print{article.p,.ex,.type{break-inside:auto} figure,svg,img,.eq,tr{break-inside:avoid} h2,h3{break-after:avoid}}
