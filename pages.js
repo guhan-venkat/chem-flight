@@ -28,4 +28,4 @@ window.PAGES = [
   ["data.html", "Data sheet"]
 ];
 
-window.NOTREADY=["mock2.html"];
+window.NOTREADY=[];
