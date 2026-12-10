@@ -1,1 +1,976 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Mixed set 1 · calculations</title><link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="mix1"><div class="wrap"><main class="sheet"><span class="eyebrow">Not ready yet</span><h1>Mixed set 1 · calculations</h1><div class="trap">This page is still being written and checked. It will appear here in a later version; reload the home page on Wi-Fi to get it.</div></main></div><script src="pages.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Mixed set 1 · calculations</title>
+<link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="mix1" data-mixed>
+<div class="wrap"><main class="sheet">
+  <span class="eyebrow">Chapters 1, 2, 6, 7, 8 · mixed practice</span>
+  <h1>Mixed set 1 · calculations</h1>
+  <p class="lede">Fifty calculation problems from Chapters 1, 2, 6, 7 and 8, shuffled so that no two neighbours use the same method. Nothing tells you which chapter a problem belongs to, because the final will not tell you either.</p>
+  <nav class="toc"><a href="#before">Before each problem</a><a href="#set-a">Set A</a><a href="#set-b">Set B</a><a href="#set-c">Set C</a><a href="#set-d">Set D</a><a href="#results">Results</a></nav>
+
+  <div class="going"><b class="lab">Why this page is shuffled</b>
+    <p>In the lesson pages every problem sat under its own heading, so the heading chose the method for you. On a cumulative exam, choosing the method is the first step of every problem, and it is the step nobody practices. Here a molarity problem sits next to a gas problem next to an isotope problem, and several look alike on purpose: percent by mass next to percent yield, dilution next to titration, a gas that changes conditions next to a gas at one set of conditions. Deciding which is which is the work.</p></div>
+
+  <div class="steps2" id="before"><b class="lab">Before each problem</b><ol>
+    <li><b>Find the question.</b> Read to the last sentence and write "Wanted:" with its unit (g, mL, M, atm, molecules, a formula).</li>
+    <li><b>List what is given, with units and with the substance each number belongs to.</b> "0.150 M" is not enough. "0.150 mol CuSO<sub>4</sub> per L of solution" is.</li>
+    <li><b>Name the road before you touch the calculator.</b> Say it in words: unit conversion, mole map, empirical formula, molarity, dilution, stoichiometry, limiting reactant, titration, one gas changing conditions, one gas at one set of conditions (PV = nRT), gas mixture, effusion. If two roads are needed, say which one comes first and what it hands to the second.</li>
+    <li><b>Write the whole setup as one line of fractions</b> and cancel the units on paper. The units that survive must be the units you wrote in step 1. If they are not, the setup is wrong, and no arithmetic will rescue it.</li>
+    <li><b>Calculate once, at the end.</b> Keep every digit in the calculator, round only the final answer by the sig-fig rules, then ask whether the size is believable.</li></ol></div>
+
+  <details class="hint"><summary>Stuck choosing a road? Open this only after you have tried for a minute</summary><div>
+    <div class="tw"><table class="t">
+      <tr><th class="l">What the problem hands you</th><th class="l">Road</th></tr>
+      <tr><td class="l">One quantity and a different unit wanted (maybe squared or cubed), or a density</td><td class="l">Dimensional analysis. Density is a conversion factor between g and mL.</td></tr>
+      <tr><td class="l">Isotope masses with abundances, or an average mass</td><td class="l">Weighted average, forwards or with x and 1 − x.</td></tr>
+      <tr><td class="l">Grams, moles, molecules or atoms of ONE substance</td><td class="l">Mole map: molar mass, Avogadro's number, subscripts.</td></tr>
+      <tr><td class="l">Percents of elements, or grams of each element</td><td class="l">Empirical formula: grams → moles → divide by the smallest. Molar mass given too → molecular formula.</td></tr>
+      <tr><td class="l">Grams of CO<sub>2</sub> and H<sub>2</sub>O from burning a sample</td><td class="l">Combustion analysis, then the empirical formula road.</td></tr>
+      <tr><td class="l">Moles (or grams) of solute and a volume of solution</td><td class="l">Molarity: mol ÷ L. Ions: multiply by the subscript.</td></tr>
+      <tr><td class="l">One solute, water added, two volumes</td><td class="l">Dilution: M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>.</td></tr>
+      <tr><td class="l">Percent by mass or volume together with a density</td><td class="l">Pick a sample (1 L or 100 g) and convert both parts.</td></tr>
+      <tr><td class="l">An equation and an amount of ONE reactant or product</td><td class="l">Stoichiometry: to moles, mole ratio, out of moles.</td></tr>
+      <tr><td class="l">An equation and amounts of TWO reactants</td><td class="l">Limiting reactant: run both, keep the smaller.</td></tr>
+      <tr><td class="l">An actual amount and a calculated amount of product</td><td class="l">Percent yield.</td></tr>
+      <tr><td class="l">Two solutions reacting to an endpoint</td><td class="l">Titration: moles of the known one, mole ratio, then the unknown. Not M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>.</td></tr>
+      <tr><td class="l">One gas sample, conditions change (a "before" and an "after")</td><td class="l">Combined gas law, cancelling whatever stays constant. Kelvin.</td></tr>
+      <tr><td class="l">One gas, one set of conditions; three of P, V, n, T</td><td class="l">PV = nRT. Density or molar mass: M = dRT/P.</td></tr>
+      <tr><td class="l">An equation and a gas volume with its P and T</td><td class="l">PV = nRT at the gas end, stoichiometry in the middle.</td></tr>
+      <tr><td class="l">Several gases in one container, or "collected over water"</td><td class="l">Dalton: pressures add, P<sub>A</sub> = χ<sub>A</sub>P<sub>tot</sub>.</td></tr>
+      <tr><td class="l">Rates or times through a pinhole</td><td class="l">Graham's law. Heavier is slower.</td></tr>
+    </table></div></div></details>
+
+  <div class="spot"><b class="lab">How this page works</b>
+    <ul class="tight">
+      <li>Each problem's method label is hidden until you open its solution. Guess the label first, then see whether you were right.</li>
+      <li>Every number you need is in the dashed box under the question, the way the exam's data sheet supplies it. Atomic numbers are in the Table button.</li>
+      <li>Twelve problems are multi-part free response with points, like the exam. Work them fully on paper, then grade yourself against the point breakdown. Points go to setup, units and sig figs, so an unsupported right answer does not earn full credit.</li>
+      <li>The answer box accepts a small rounding range, so it cannot grade your sig figs. Compare your rounding with the solution every time.</li>
+      <li>Each solution ends with the lesson to reread if that problem went wrong.</li>
+    </ul></div>
+
+  <h2 id="set-a">Set A</h2>
+  <div class="pset"><div class="psh"><b>Set A · problems 1 to 13</b><span>Paper out. For each one: wanted, given, road, setup, then calculate. Three of these are free response with points.</span></div>
+
+    <article class="p" id="mix1-01" data-ans="0.441" data-unit="kg" data-topic="dimensional analysis · squared units" data-src="new">
+      <div class="pq"><p>An anti-reflective coating is sprayed onto glass at 2.45 mg per square centimeter. How many kilograms of coating does it take to cover 18.0 m<sup>2</sup> of glass?</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>The coating rate is a conversion factor between area and mass, but it is written per cm<sup>2</sup>. Get the area into cm<sup>2</sup> first.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>1 m = 100 cm, so 1 m<sup>2</sup> = (100 cm)<sup>2</sup> = 10<sup>4</sup> cm<sup>2</sup>. Square the whole factor, the number and the unit.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Given: 18.0 m<sup>2</sup> and 2.45 mg/cm<sup>2</sup>. Wanted: kg. Road: m<sup>2</sup> → cm<sup>2</sup> → mg → g → kg.<span class="y">The rate "2.45 mg per 1 cm<sup>2</sup>" links area to mass, so the area has to be in cm<sup>2</sup> before the rate can be used.</span></li>
+        <li>Convert the area: 18.0 m<sup>2</sup> × (100 cm / 1 m)<sup>2</sup> = 1.80 × 10<sup>5</sup> cm<sup>2</sup>.<span class="y">An area has two length dimensions, so the length factor is used twice. 100<sup>2</sup> = 10<sup>4</sup>, not 100.</span></li>
+        <li>Use the rate, then the prefixes: 1.80 × 10<sup>5</sup> cm<sup>2</sup> × 2.45 mg/cm<sup>2</sup> = 4.41 × 10<sup>5</sup> mg = 441 g = 0.441 kg.</li></ol>
+        <div class="eq">18.0 <span class="x">m<sup>2</sup></span> × <span class="fr"><span>(100 <span class="x">cm</span>)<sup>2</sup></span><span>(1 <span class="x">m</span>)<sup>2</sup></span></span> × <span class="fr"><span>2.45 <span class="x">mg</span></span><span>1 <span class="x">cm<sup>2</sup></span></span></span> × <span class="fr"><span>1 <span class="x">g</span></span><span>1000 <span class="x">mg</span></span></span> × <span class="fr"><span>1 kg</span><span>1000 <span class="x">g</span></span></span> = 0.441 kg</div>
+        <span class="ans">Answer: 0.441 kg</span>
+        <span class="chk">Check: 2.45 mg on each cm<sup>2</sup> is 24.5 g on each m<sup>2</sup>, and 18 of those is a bit under half a kilogram. Three sig figs in both measurements, and every prefix conversion is exact. If you got 4.41 × 10<sup>−3</sup> kg you used 100 once instead of 100<sup>2</sup>.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-02" data-topic="molarity · preparing a solution from a hydrate · ions · dilution" data-src="new">
+      <div class="pq"><p>You need 500.0 mL of 0.0800 M sodium carbonate solution. The only sodium carbonate on the shelf is washing soda, the decahydrate Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O.</p>
+        <p>(a) <span class="pts">4 pts</span> What mass of the hydrate do you weigh out? Describe how you make the solution.</p>
+        <p>(b) <span class="pts">2 pts</span> What is the molarity of Na<sup>+</sup> ions in this solution?</p>
+        <p>(c) <span class="pts">3 pts</span> You pipet 25.00 mL of the solution into a 250.0 mL volumetric flask and add water to the mark. What is the Na<sub>2</sub>CO<sub>3</sub> concentration in the new flask?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O = 286.15 g/mol; Na<sub>2</sub>CO<sub>3</sub> alone = 105.99 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Each formula unit of the hydrate carries exactly one Na<sub>2</sub>CO<sub>3</sub> into the solution. Its water of hydration just joins the solvent. Which molar mass goes with the solid that is actually on the balance?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>In (c) only water is added, so the moles of Na<sub>2</sub>CO<sub>3</sub> in the pipet are the moles in the new flask.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Road: volume and molarity give moles of Na<sub>2</sub>CO<sub>3</sub>. The solid you weigh is the hydrate, so moles turn into grams with the hydrate's molar mass.<span class="y">Molarity is moles of solute per liter of solution, so M × L = mol. One mole of hydrate releases one mole of Na<sub>2</sub>CO<sub>3</sub>, and you are weighing hydrate.</span></p>
+        <div class="eq">500.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.0800 <span class="x">mol Na<sub>2</sub>CO<sub>3</sub></span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 <span class="x">mol hydrate</span></span><span>1 <span class="x">mol Na<sub>2</sub>CO<sub>3</sub></span></span></span> × <span class="fr"><span>286.15 g hydrate</span><span>1 <span class="x">mol hydrate</span></span></span> = 11.4 g</div>
+        <p>That is 0.0400 mol, and the calculator shows 11.446 g. The molarity has three sig figs, so 11.4 g. To make it: weigh 11.4 g of the hydrate, transfer it to a 500 mL volumetric flask, dissolve it in less than 500 mL of distilled water, then add water to the mark and mix.<span class="y">"To the mark" makes the total volume of solution 500.0 mL. Adding the solid to 500 mL of water would give more than 500 mL of solution and a molarity that is too low.</span></p>
+        <p><b>(b)</b> Na<sub>2</sub>CO<sub>3</sub>(aq) → 2 Na<sup>+</sup>(aq) + CO<sub>3</sub><sup>2−</sup>(aq). Each mole of Na<sub>2</sub>CO<sub>3</sub> gives 2 mol of Na<sup>+</sup>.</p>
+        <div class="eq"><span class="fr"><span>0.0800 <span class="x">mol Na<sub>2</sub>CO<sub>3</sub></span></span><span>1 L</span></span> × <span class="fr"><span>2 mol Na<sup>+</sup></span><span>1 <span class="x">mol Na<sub>2</sub>CO<sub>3</sub></span></span></span> = 0.160 M Na<sup>+</sup></div>
+        <p><b>(c)</b> Road: dilution. Moles of solute before = moles after, so M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>.</p>
+        <div class="eq">M<sub>2</sub> = <span class="fr"><span>M<sub>1</sub>V<sub>1</sub></span><span>V<sub>2</sub></span></span> = <span class="fr"><span>0.0800 M × 25.00 <span class="x">mL</span></span><span>250.0 <span class="x">mL</span></span></span> = 0.00800 M</div>
+        <span class="ans">Answers: (a) 11.4 g of Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O, made up to the mark in a 500 mL volumetric flask. (b) 0.160 M Na<sup>+</sup>. (c) 0.00800 M Na<sub>2</sub>CO<sub>3</sub>.</span>
+        <div class="spot"><b class="lab">Point breakdown · 9 pts</b><ul class="tight">
+          <li>(a) 4: moles from M × V with the volume in liters (1); the hydrate's molar mass, 286.15, not 105.99 (1); 11.4 g with unit and three sig figs (1); procedure names a volumetric flask and filling to the mark (1).</li>
+          <li>(b) 2: the 2 : 1 ion ratio shown (1); 0.160 M with unit (1).</li>
+          <li>(c) 3: dilution setup (1); both volumes in the same unit (1); 0.00800 M with all three sig figs written (1).</li></ul></div>
+        <span class="chk">Check: if you got 4.24 g in (a), you used the molar mass of anhydrous Na<sub>2</sub>CO<sub>3</sub>. That much hydrate holds only 0.0148 mol, and the solution would be 0.0296 M. In (c) the flask is ten times bigger than the pipet, so the concentration drops tenfold.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-03" data-ans="342" data-unit="L" data-topic="combined gas law · mixed pressure units" data-src="new">
+      <div class="pq"><p>A weather balloon holds 125 L of helium at 21 °C and 755 mmHg on the ground. It rises to an altitude where the pressure is 0.285 atm and the temperature is −42 °C. What is the volume of the balloon there, in liters?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 atm = 760 mmHg; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>It is the same gas sample under two sets of conditions, and no gas is added or lost. Which law relates P, V and T when n stays constant?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Before you substitute: both pressures in the same unit, and both temperatures in kelvin.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>List the two states. State 1: P<sub>1</sub> = 755 mmHg, V<sub>1</sub> = 125 L, T<sub>1</sub> = 21 °C. State 2: P<sub>2</sub> = 0.285 atm, T<sub>2</sub> = −42 °C, V<sub>2</sub> = ? Road: combined gas law, P<sub>1</sub>V<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>/T<sub>2</sub>.<span class="y">A "before" and an "after" for one fixed amount of gas is the signature of the combined law. PV = nRT would also work but needs two extra steps.</span></li>
+        <li>Fix the units. P<sub>1</sub> = 755 mmHg × (1 atm / 760 mmHg) = 0.9934 atm. T<sub>1</sub> = 21 + 273.15 = 294.15 K. T<sub>2</sub> = −42 + 273.15 = 231.15 K.<span class="y">The gas laws are proportionalities to absolute temperature. In °C the ratio would be −42/21 = −2, a negative volume.</span></li>
+        <li>Solve for V<sub>2</sub> and substitute.</li></ol>
+        <div class="eq">V<sub>2</sub> = V<sub>1</sub> × <span class="fr"><span>P<sub>1</sub></span><span>P<sub>2</sub></span></span> × <span class="fr"><span>T<sub>2</sub></span><span>T<sub>1</sub></span></span> = 125 L × <span class="fr"><span>0.9934 <span class="x">atm</span></span><span>0.285 <span class="x">atm</span></span></span> × <span class="fr"><span>231.15 <span class="x">K</span></span><span>294.15 <span class="x">K</span></span></span> = 342 L</div>
+        <span class="ans">Answer: 342 L</span>
+        <span class="chk">Check: the pressure falls to less than a third, which expands the gas by a factor of 3.49. The cooling shrinks it by a factor of 0.786. 125 × 3.49 × 0.786 ≈ 342. The answer should be bigger than 125 L, and it is.</span>
+        <span class="chk">If this one went wrong: reread <a href="8a.html">8A · Gas laws</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-04" data-ans="60.11" data-unit="% gallium-69" data-tol="0.5" data-topic="isotopes · solving for abundance" data-src="new">
+      <div class="pq"><p>Gallium has two stable isotopes: <sup>69</sup>Ga (68.9256 amu) and <sup>71</sup>Ga (70.9247 amu). The average atomic mass of gallium is 69.723 amu. What is the percent abundance of <sup>69</sup>Ga?</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>Let x be the fractional abundance of <sup>69</sup>Ga. There are only two isotopes and the fractions must add to 1, so <sup>71</sup>Ga is 1 − x.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Write the weighted average with x and 1 − x and set it equal to 69.723. One equation, one unknown.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: the weighted-average formula run backwards. Let x = fraction of <sup>69</sup>Ga, so 1 − x = fraction of <sup>71</sup>Ga.<span class="y">average mass = Σ (fraction × isotope mass). Two unknown fractions that add to 1 are really one unknown.</span></li>
+        <li>Set up: 68.9256x + 70.9247(1 − x) = 69.723.</li>
+        <li>Expand: 68.9256x + 70.9247 − 70.9247x = 69.723, so −1.9991x = −1.2017 and x = 0.6011.</li></ol>
+        <div class="eq">x = <span class="fr"><span>70.9247 − 69.723</span><span>70.9247 − 68.9256</span></span> = <span class="fr"><span>1.2017</span><span>1.9991</span></span> = 0.6011</div>
+        <span class="ans">Answer: 60.11% <sup>69</sup>Ga (and 39.89% <sup>71</sup>Ga)</span>
+        <span class="chk">Check: the average, 69.723, sits closer to 68.93 than to 70.92, so the lighter isotope must be more than half. Sig figs: 70.9247 − 69.723 is only good to three decimals (1.202, four sig figs), so the answer has four.</span>
+        <span class="chk">If this one went wrong: reread <a href="2.html">2 · Atoms, isotopes, the mole</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-05" data-topic="limiting reactant · excess left over · percent yield" data-src="new">
+      <div class="pq"><p>Aluminum burns in chlorine gas: 2 Al(s) + 3 Cl<sub>2</sub>(g) → 2 AlCl<sub>3</sub>(s). A reaction vessel holds 12.5 g of Al and 38.4 g of Cl<sub>2</sub>.</p>
+        <p>(a) <span class="pts">3 pts</span> Which reactant is limiting? Show the comparison.</p>
+        <p>(b) <span class="pts">2 pts</span> What is the theoretical yield of AlCl<sub>3</sub>, in grams?</p>
+        <p>(c) <span class="pts">3 pts</span> What mass of the excess reactant is left over?</p>
+        <p>(d) <span class="pts">2 pts</span> The chemist isolates 41.6 g of AlCl<sub>3</sub>. What is the percent yield?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses Al = 26.98 g/mol; Cl<sub>2</sub> = 70.90 g/mol; AlCl<sub>3</sub> = 133.33 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Run each reactant, separately, all the way to moles of AlCl<sub>3</sub>. The smaller result is the one that really happens.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>For the leftover: use the limiting reactant to find how many grams of the other reactant get used. Then subtract from what you started with.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Two reactant amounts are given, so this is a limiting-reactant problem. Send each one to moles of product.<span class="y">You cannot compare grams with grams or even moles with moles directly, because the equation uses them 2 : 3. Converting both to the same product puts them on one scale.</span></p>
+        <div class="eq">12.5 <span class="x">g Al</span> × <span class="fr"><span>1 <span class="x">mol Al</span></span><span>26.98 <span class="x">g Al</span></span></span> × <span class="fr"><span>2 mol AlCl<sub>3</sub></span><span>2 <span class="x">mol Al</span></span></span> = 0.4633 mol AlCl<sub>3</sub><br>38.4 <span class="x">g Cl<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol Cl<sub>2</sub></span></span><span>70.90 <span class="x">g Cl<sub>2</sub></span></span></span> × <span class="fr"><span>2 mol AlCl<sub>3</sub></span><span>3 <span class="x">mol Cl<sub>2</sub></span></span></span> = 0.3611 mol AlCl<sub>3</sub></div>
+        <p>Cl<sub>2</sub> gives the smaller amount, so Cl<sub>2</sub> is limiting and Al is in excess.</p>
+        <p><b>(b)</b> The theoretical yield comes from the limiting reactant.</p>
+        <div class="eq">0.3611 <span class="x">mol AlCl<sub>3</sub></span> × <span class="fr"><span>133.33 g</span><span>1 <span class="x">mol</span></span></span> = 48.1 g AlCl<sub>3</sub></div>
+        <p><b>(c)</b> Find the Al that the Cl<sub>2</sub> uses up, then subtract.<span class="y">The limiting reactant decides everything that happens, including how much of the other reactant is consumed.</span></p>
+        <div class="eq">38.4 <span class="x">g Cl<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol Cl<sub>2</sub></span></span><span>70.90 <span class="x">g Cl<sub>2</sub></span></span></span> × <span class="fr"><span>2 <span class="x">mol Al</span></span><span>3 <span class="x">mol Cl<sub>2</sub></span></span></span> × <span class="fr"><span>26.98 g Al</span><span>1 <span class="x">mol Al</span></span></span> = 9.74 g Al used<br>12.5 g − 9.74 g = 2.8 g Al left over</div>
+        <p>The subtraction is good to the tenths place, because 12.5 stops there.</p>
+        <p><b>(d)</b> Percent yield = actual ÷ theoretical × 100%.</p>
+        <div class="eq"><span class="fr"><span>41.6 <span class="x">g</span></span><span>48.14 <span class="x">g</span></span></span> × 100% = 86.4%</div>
+        <span class="ans">Answers: (a) Cl<sub>2</sub> is limiting. (b) 48.1 g AlCl<sub>3</sub>. (c) 2.8 g Al left over. (d) 86.4%.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 3: each reactant converted to product with its own mole ratio (2); Cl<sub>2</sub> named with the reason "smaller amount of product" (1).</li>
+          <li>(b) 2: started from the limiting reactant (1); 48.1 g with unit and three sig figs (1).</li>
+          <li>(c) 3: Al consumed calculated from the Cl<sub>2</sub>, not from the Al (1); subtraction from 12.5 g (1); rounded to the tenths place, 2.8 g (1).</li>
+          <li>(d) 2: actual over theoretical (1); 86.4% (1). Using the rounded 48.1 gives 86.5%, which shows why you carry the extra digit.</li></ul></div>
+        <span class="chk">Check: mass is conserved. In: 12.5 + 38.4 = 50.9 g. Out: 48.1 g of product + 2.8 g of unused Al = 50.9 g. Notice that Cl<sub>2</sub> was the larger mass and still ran out first.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-06" data-text="0.52|5.2e-1|5.2x10^-1|5.2×10^-1|5.2*10^-1" data-topic="significant figures · subtraction inside a fraction" data-src="new">
+      <div class="pq"><p>Do the calculation and report the result with the correct number of significant figures. Type it as a plain decimal with a leading zero, like 0.0123. This box checks your digits exactly.</p>
+        <div class="eq"><span class="fr"><span>(7.264 − 6.81) × 3.680</span><span>12.50 − 9.3</span></span></div></div>
+      <details class="hint"><summary>Hint 1</summary><div>Do the two subtractions first. Each one rounds by decimal places, and that decides how many sig figs each difference really has. Keep the extra digits on paper and underline the last significant one.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Top subtraction: 7.264 − 6.81 = 0.454. The number 6.81 stops at the hundredths place, so the difference is only good to hundredths: 0.45, two sig figs. Keep the 4 as a guard digit.<span class="y">Addition and subtraction round to the fewest decimal places. Two four- and three-sig-fig numbers have become a two-sig-fig number.</span></li>
+        <li>Bottom subtraction: 12.50 − 9.3 = 3.20. The number 9.3 stops at the tenths place, so the difference is 3.2, two sig figs.</li>
+        <li>Now multiply and divide with the unrounded values: 0.454 × 3.680 ÷ 3.20 = 0.5221.</li>
+        <li>Count sig figs for the multiplication and division: 0.45 has two, 3.680 has four, 3.2 has two. The result gets two.<span class="y">Multiplication and division round to the fewest sig figs.</span></li></ol>
+        <span class="ans">Answer: 0.52</span>
+        <span class="chk">Check: if you typed 0.522 you counted the sig figs of the original numbers and skipped the decimal-place step. The subtractions are where the precision was lost.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-07" data-ans="5.67" data-unit="g/L" data-topic="gas density from PV = nRT" data-src="new">
+      <div class="pq"><p>Sulfur hexafluoride, SF<sub>6</sub>, is the insulating gas in high-voltage switchgear. What is its density, in g/L, at 25 °C and 0.950 atm?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass SF<sub>6</sub> = 146.07 g/mol; R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Density is grams per liter. PV = nRT can give moles per liter: n/V = P/RT. What turns moles into grams?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Wanted: g/L for one gas at one set of conditions. Road: PV = nRT rearranged to n/V = P/RT, then multiply by the molar mass. That is d = PM/RT.<span class="y">P/RT is the moles of gas in each liter. Moles per liter times grams per mole is grams per liter.</span></li>
+        <li>T = 25 + 273.15 = 298.15 K.</li>
+        <li>Substitute and cancel.</li></ol>
+        <div class="eq">d = <span class="fr"><span>P·M</span><span>R·T</span></span> = <span class="fr"><span>0.950 <span class="x">atm</span> × 146.07 g/<span class="x">mol</span></span><span>0.08206 L·<span class="x">atm</span>/<span class="x">mol</span>·<span class="x">K</span> × 298.15 <span class="x">K</span></span></span> = 5.67 g/L</div>
+        <span class="ans">Answer: 5.67 g/L</span>
+        <span class="chk">Check: air (about 29 g/mol) is about 1.2 g/L under these conditions. An SF<sub>6</sub> molecule is five times heavier, and equal volumes hold equal numbers of molecules, so the gas should be about five times denser. It is.</span>
+        <span class="chk">If this one went wrong: reread <a href="8a.html">8A · Gas laws</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-08" data-text="K2Cr2O7" data-topic="empirical formula from percent composition · ratio ending in .5" data-src="new">
+      <div class="pq"><p>An orange crystalline compound is 26.58% K, 35.35% Cr and 38.07% O by mass. What is its empirical formula? Type it plainly, like K2CrO4.</p></div>
+      <div class="given"><b>Look-up data:</b> atomic masses K = 39.10, Cr = 52.00, O = 16.00 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Assume 100 g of compound, so each percent becomes that many grams. Then grams → moles for each element.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>After you divide by the smallest number of moles, one ratio comes out at 3.5. Do not round it to 3 or 4. What whole number clears a half?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Take 100 g: 26.58 g K, 35.35 g Cr, 38.07 g O.<span class="y">A formula counts atoms, and percents count grams. Moles are the bridge, and you need a definite sample to get moles.</span></li>
+        <li>Convert each to moles.</li></ol>
+        <div class="eq">26.58 <span class="x">g K</span> × <span class="fr"><span>1 mol K</span><span>39.10 <span class="x">g K</span></span></span> = 0.6798 mol K<br>35.35 <span class="x">g Cr</span> × <span class="fr"><span>1 mol Cr</span><span>52.00 <span class="x">g Cr</span></span></span> = 0.6798 mol Cr<br>38.07 <span class="x">g O</span> × <span class="fr"><span>1 mol O</span><span>16.00 <span class="x">g O</span></span></span> = 2.379 mol O</div>
+        <ol class="wk" start="3"><li>Divide by the smallest (0.6798): K 1.000, Cr 1.000, O 3.500.</li>
+        <li>3.500 is not a rounding error away from a whole number. Multiply everything by 2: K 2, Cr 2, O 7.<span class="y">Subscripts must be whole numbers. Ratios ending in .5 need × 2, in .33 or .67 need × 3, in .25 or .75 need × 4.</span></li></ol>
+        <span class="ans">Answer: K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></span>
+        <span class="chk">Check: the molar mass of K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> is 294.20 g/mol, and 2(39.10) ÷ 294.20 = 26.58% K, which matches the data.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-09" data-ans="0.06701" data-unit="M" data-tol="1" data-topic="titration · 1 : 2 mole ratio" data-src="new">
+      <div class="pq"><p>A 25.00 mL sample of sulfuric acid of unknown concentration is titrated with 0.1052 M NaOH. The indicator changes color after 31.85 mL of base has been added. What is the molarity of the sulfuric acid?</p></div>
+      <div class="given"><b>Look-up data:</b> H<sub>2</sub>SO<sub>4</sub>(aq) + 2 NaOH(aq) → Na<sub>2</sub>SO<sub>4</sub>(aq) + 2 H<sub>2</sub>O(l).</div>
+      <details class="hint"><summary>Hint 1</summary><div>Start from the solution you know everything about. The NaOH has a volume and a molarity, so it gives moles. The equation then gives moles of acid.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub> is the dilution relation. It has no place for the 1 : 2 ratio, so here it gives an answer that is twice too large.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: titration is solution stoichiometry. mL NaOH → mol NaOH → mol H<sub>2</sub>SO<sub>4</sub> → divide by liters of acid.</li>
+        <li>Moles of NaOH delivered: 0.03185 L × 0.1052 mol/L = 3.351 × 10<sup>−3</sup> mol.</li>
+        <li>Mole ratio: 3.351 × 10<sup>−3</sup> mol NaOH × (1 mol H<sub>2</sub>SO<sub>4</sub> / 2 mol NaOH) = 1.675 × 10<sup>−3</sup> mol H<sub>2</sub>SO<sub>4</sub>.<span class="y">Each H<sub>2</sub>SO<sub>4</sub> has two acidic hydrogens, so one acid molecule uses up two hydroxide ions. Fewer moles of acid than of base.</span></li>
+        <li>Molarity of the acid: 1.675 × 10<sup>−3</sup> mol ÷ 0.02500 L = 0.06701 M.</li></ol>
+        <div class="eq">31.85 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.1052 <span class="x">mol NaOH</span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 mol H<sub>2</sub>SO<sub>4</sub></span><span>2 <span class="x">mol NaOH</span></span></span> × <span class="fr"><span>1</span><span>0.02500 L acid</span></span> = 0.06701 mol/L</div>
+        <span class="ans">Answer: 0.06701 M H<sub>2</sub>SO<sub>4</sub></span>
+        <span class="chk">Check: every measurement has four sig figs, so the answer does too. If you got 0.1340 M, you left out the 2.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-10" data-ans="5.684e-22" data-unit="g" data-tol="1" data-topic="mole map · mass of one molecule" data-src="new">
+      <div class="pq"><p>What is the mass, in grams, of one molecule of sucrose (table sugar), C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>? Type scientific notation like 3.2e-22.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> = 342.30 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mole.</div>
+      <details class="hint"><summary>Hint 1</summary><div>One mole of sucrose has a mass of 342.30 g and contains 6.022 × 10<sup>23</sup> molecules. You want the grams that go with 1 molecule.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Start with what you have: 1 molecule. Road: molecules → moles → grams.<span class="y">Avogadro's number converts between a count and moles. Molar mass converts between moles and grams. One molecule is a count.</span></li></ol>
+        <div class="eq">1 <span class="x">molecule</span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>6.022 × 10<sup>23</sup> <span class="x">molecules</span></span></span> × <span class="fr"><span>342.30 g</span><span>1 <span class="x">mol</span></span></span> = 5.684 × 10<sup>−22</sup> g</div>
+        <span class="ans">Answer: 5.684 × 10<sup>−22</sup> g</span>
+        <span class="chk">Check: one molecule must have an absurdly small mass. If your exponent is positive (2 × 10<sup>26</sup>), you multiplied by Avogadro's number when you should have divided. Four sig figs, set by 6.022.</span>
+        <span class="chk">If this one went wrong: reread <a href="2.html">2 · Atoms, isotopes, the mole</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-11" data-ans="0.00500" data-unit="M" data-topic="dilution · two dilutions in a row" data-src="new">
+      <div class="pq"><p>A technician pipets 5.00 mL of a 2.50 M NaCl stock solution into a 100.0 mL volumetric flask and fills it to the mark (solution A). She then pipets 10.00 mL of solution A into a 250.0 mL volumetric flask and fills it to the mark (solution B). What is the molarity of NaCl in solution B?</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>Only water is added. The moles of NaCl in the pipet are the moles in the new flask: M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>. Use it once for each flask.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: dilution, twice. V<sub>1</sub> is the small volume you move, V<sub>2</sub> is the full flask.<span class="y">Adding water changes the volume but not the moles of solute, so M × V is the same before and after.</span></li>
+        <li>Solution A: M = 2.50 M × 5.00 mL ÷ 100.0 mL = 0.125 M.</li>
+        <li>Solution B: M = 0.125 M × 10.00 mL ÷ 250.0 mL = 0.00500 M.</li></ol>
+        <div class="eq">M<sub>B</sub> = 2.50 M × <span class="fr"><span>5.00 <span class="x">mL</span></span><span>100.0 <span class="x">mL</span></span></span> × <span class="fr"><span>10.00 <span class="x">mL</span></span><span>250.0 <span class="x">mL</span></span></span> = 5.00 × 10<sup>−3</sup> M</div>
+        <span class="ans">Answer: 0.00500 M (5.00 × 10<sup>−3</sup> M)</span>
+        <span class="chk">Check: the first step is a 20-fold dilution and the second is 25-fold, so 500-fold in all. 2.50 ÷ 500 = 0.00500. Three sig figs, so both zeros after the 5 must be written.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-12" data-ans="11.5" data-unit="atm" data-topic="Dalton's law · total pressure from two masses" data-src="new">
+      <div class="pq"><p>A 5.00 L scuba tank at 25 °C is filled with 6.40 g of helium and 24.0 g of oxygen, O<sub>2</sub>. What is the total pressure in the tank, in atm?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses He = 4.003 g/mol; O<sub>2</sub> = 32.00 g/mol; R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Pressure depends on how many moles of gas particles are present, not on what they are. Convert each mass to moles with its own molar mass, then add the moles. Do not add the grams.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Moles of each gas: He: 6.40 g × (1 mol / 4.003 g) = 1.599 mol. O<sub>2</sub>: 24.0 g × (1 mol / 32.00 g) = 0.750 mol. Total: 2.349 mol.<span class="y">Dalton's law: each gas acts as if it were alone, so the total pressure is set by the total moles. The two gases need different molar masses, which is why the grams cannot be added.</span></li>
+        <li>T = 25 + 273.15 = 298.15 K.</li>
+        <li>One mixture at one set of conditions: P = nRT/V with n = n<sub>tot</sub>.</li></ol>
+        <div class="eq">P<sub>tot</sub> = <span class="fr"><span>n<sub>tot</sub>RT</span><span>V</span></span> = <span class="fr"><span>2.349 <span class="x">mol</span> × 0.08206 <span class="x">L</span>·atm/<span class="x">mol</span>·<span class="x">K</span> × 298.15 <span class="x">K</span></span><span>5.00 <span class="x">L</span></span></span> = 11.5 atm</div>
+        <span class="ans">Answer: 11.5 atm</span>
+        <span class="chk">Check with partial pressures: He alone gives 7.82 atm and O<sub>2</sub> alone gives 3.67 atm, and they add to 11.49 atm. Helium is only 21% of the mass but 68% of the moles, so it supplies 68% of the pressure.</span>
+        <span class="chk">If this one went wrong: reread <a href="8b.html">8B · Gas mixtures, reactions, KMT</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-13" data-topic="density as a conversion factor · unit conversion · grams to atoms" data-src="new">
+      <div class="pq"><p>A roll of aluminum foil is 30.5 cm wide and 7.62 m long. The foil alone has a mass of 62.8 g. The density of aluminum is 2.70 g/cm<sup>3</sup>.</p>
+        <p>(a) <span class="pts">2 pts</span> What is the volume of aluminum in the roll, in cm<sup>3</sup>?</p>
+        <p>(b) <span class="pts">4 pts</span> How thick is the foil, in micrometers (µm)?</p>
+        <p>(c) <span class="pts">3 pts</span> How many aluminum atoms are in the roll?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 µm = 10<sup>−6</sup> m; molar mass Al = 26.98 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mole.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Unrolled, the foil is a very flat box: volume = length × width × thickness. You can get the volume from the mass.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Put the length and the width in cm before you divide, so that cm<sup>3</sup> ÷ cm<sup>2</sup> leaves cm.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Density links mass and volume. Turn it upside down so grams cancel.<span class="y">2.70 g/cm<sup>3</sup> means 2.70 g = 1 cm<sup>3</sup> for aluminum. Like any equality it can be written either way up.</span></p>
+        <div class="eq">62.8 <span class="x">g</span> × <span class="fr"><span>1 cm<sup>3</sup></span><span>2.70 <span class="x">g</span></span></span> = 23.3 cm<sup>3</sup></div>
+        <p><b>(b)</b> Volume = area × thickness, so thickness = volume ÷ area. Length in cm: 7.62 m × (100 cm / 1 m) = 762 cm. Area = 762 cm × 30.5 cm = 23 241 cm<sup>2</sup>.</p>
+        <div class="eq">thickness = <span class="fr"><span>23.26 cm<sup>3</sup></span><span>23 241 cm<sup>2</sup></span></span> = 1.001 × 10<sup>−3</sup> cm<br>1.001 × 10<sup>−3</sup> <span class="x">cm</span> × <span class="fr"><span>1 <span class="x">m</span></span><span>100 <span class="x">cm</span></span></span> × <span class="fr"><span>1 µm</span><span>10<sup>−6</sup> <span class="x">m</span></span></span> = 10.0 µm</div>
+        <p><b>(c)</b> A count of atoms from a mass of one element: mole map, grams → moles → atoms.</p>
+        <div class="eq">62.8 <span class="x">g Al</span> × <span class="fr"><span>1 <span class="x">mol Al</span></span><span>26.98 <span class="x">g Al</span></span></span> × <span class="fr"><span>6.022 × 10<sup>23</sup> atoms</span><span>1 <span class="x">mol Al</span></span></span> = 1.40 × 10<sup>24</sup> atoms</div>
+        <span class="ans">Answers: (a) 23.3 cm<sup>3</sup>. (b) 10.0 µm. (c) 1.40 × 10<sup>24</sup> Al atoms.</span>
+        <div class="spot"><b class="lab">Point breakdown · 9 pts</b><ul class="tight">
+          <li>(a) 2: density used as a conversion factor with grams cancelling (1); 23.3 cm<sup>3</sup> (1).</li>
+          <li>(b) 4: length converted to cm (1); thickness = volume ÷ area (1); cm → µm through meters (1); 10.0 µm with three sig figs (1).</li>
+          <li>(c) 3: grams → moles with 26.98 (1); moles → atoms with N<sub>A</sub> (1); 1.40 × 10<sup>24</sup> with unit (1).</li></ul></div>
+        <span class="chk">Check: household foil is between about 10 and 20 µm thick, so 10.0 µm is believable. The roll holds 2.33 mol of Al, a little more than two moles, so a little more than 2 × 6.022 × 10<sup>23</sup> atoms.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a> for density and units, or <a href="2.html">2 · Atoms, isotopes, the mole</a> for the atom count.</span>
+      </div>
+    </article>
+  </div>
+
+  <h2 id="set-b">Set B</h2>
+  <div class="pset"><div class="psh"><b>Set B · problems 14 to 25</b><span>Same routine. Name the road out loud before the first number goes into the calculator. Two of these are free response.</span></div>
+
+    <article class="p" id="mix1-14" data-ans="75.9" data-unit="mL" data-topic="solution stoichiometry · grams to volume of solution" data-src="new">
+      <div class="pq"><p>How many milliliters of 0.750 M hydrochloric acid are needed to react completely with 2.85 g of calcium carbonate?</p></div>
+      <div class="given"><b>Look-up data:</b> CaCO<sub>3</sub>(s) + 2 HCl(aq) → CaCl<sub>2</sub>(aq) + H<sub>2</sub>O(l) + CO<sub>2</sub>(g); molar mass CaCO<sub>3</sub> = 100.09 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Road: g CaCO<sub>3</sub> → mol CaCO<sub>3</sub> → mol HCl → L of HCl solution. Molarity is the conversion factor between moles and liters, and here it is used upside down.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>One reactant amount and an equation: stoichiometry. The answer is a volume of a solution, so the last step uses molarity.<span class="y">0.750 M means 0.750 mol HCl = 1 L of this solution. Written as 1 L / 0.750 mol it turns moles into liters.</span></li>
+        <li>2.85 g CaCO<sub>3</sub> is 0.02847 mol. The equation needs 2 HCl for each CaCO<sub>3</sub>: 0.05695 mol HCl.</li>
+        <li>0.05695 mol ÷ 0.750 mol/L = 0.0759 L = 75.9 mL.</li></ol>
+        <div class="eq">2.85 <span class="x">g CaCO<sub>3</sub></span> × <span class="fr"><span>1 <span class="x">mol CaCO<sub>3</sub></span></span><span>100.09 <span class="x">g CaCO<sub>3</sub></span></span></span> × <span class="fr"><span>2 <span class="x">mol HCl</span></span><span>1 <span class="x">mol CaCO<sub>3</sub></span></span></span> × <span class="fr"><span>1 <span class="x">L</span></span><span>0.750 <span class="x">mol HCl</span></span></span> × <span class="fr"><span>1000 mL</span><span>1 <span class="x">L</span></span></span> = 75.9 mL</div>
+        <span class="ans">Answer: 75.9 mL</span>
+        <span class="chk">Check backwards: 0.0759 L × 0.750 mol/L = 0.0569 mol HCl, which is twice the 0.0285 mol of CaCO<sub>3</sub>. If you got 38.0 mL you left out the 2.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-15" data-ans="-320.42" data-unit="°F" data-tol="0.5" data-topic="temperature conversion · K to °C to °F" data-src="new">
+      <div class="pq"><p>Liquid nitrogen boils at 77.36 K. What is this temperature in degrees Fahrenheit?</p></div>
+      <div class="given"><b>Look-up data:</b> T<sub>K</sub> = T<sub>°C</sub> + 273.15; T<sub>°C</sub> = <span class="fr"><span>5</span><span>9</span></span>(T<sub>°F</sub> − 32).</div>
+      <details class="hint"><summary>Hint 1</summary><div>Your sheet has no direct kelvin-to-Fahrenheit formula. Go through Celsius. The second formula is written for °C, so it has to be solved for T<sub>°F</sub> first.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Kelvin to Celsius: T<sub>°C</sub> = 77.36 − 273.15 = −195.79 °C.</li>
+        <li>Solve the given formula for T<sub>°F</sub>: multiply both sides by 9/5, then add 32. T<sub>°F</sub> = <span class="fr"><span>9</span><span>5</span></span> T<sub>°C</sub> + 32.<span class="y">Undo the operations in reverse order. The formula subtracts 32 first and multiplies by 5/9 second, so you divide by 5/9 first and add 32 second.</span></li>
+        <li>Substitute: <span class="fr"><span>9</span><span>5</span></span>(−195.79) + 32 = −352.42 + 32 = −320.42 °F.</li></ol>
+        <span class="ans">Answer: −320.42 °F</span>
+        <span class="chk">Check: very cold on every scale, and the sign is negative. Sig figs: 9/5 and 32 are exact, so the two decimal places from the subtraction carry through. If you got −294.82 you added 32 before multiplying by 9/5.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-16" data-ans="1.20e23" data-unit="molecules" data-topic="PV = nRT for n · moles to molecules" data-src="new">
+      <div class="pq"><p>How many O<sub>2</sub> molecules are in a 5.00 L flask of oxygen at 27 °C and 745 torr? Type scientific notation like 3.2e22.</p></div>
+      <div class="given"><b>Look-up data:</b> R = 0.08206 L·atm/mol·K; 1 atm = 760 torr; K = °C + 273.15; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mole.</div>
+      <details class="hint"><summary>Hint 1</summary><div>One gas at one set of conditions, with P, V and T known: PV = nRT gives moles. Then moles → molecules.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: PV = nRT for n, then Avogadro's number.<span class="y">There is no "before and after" here, only one state. That rules out the combined gas law and points to PV = nRT.</span></li>
+        <li>Units to match R: P = 745 torr × (1 atm / 760 torr) = 0.9803 atm. T = 27 + 273.15 = 300.15 K.</li>
+        <li>n = PV/RT = 0.1990 mol.</li>
+        <li>0.1990 mol × 6.022 × 10<sup>23</sup> molecules/mol = 1.20 × 10<sup>23</sup> molecules.</li></ol>
+        <div class="eq">n = <span class="fr"><span>PV</span><span>RT</span></span> = <span class="fr"><span>0.9803 <span class="x">atm</span> × 5.00 <span class="x">L</span></span><span>0.08206 <span class="x">L</span>·<span class="x">atm</span>/mol·<span class="x">K</span> × 300.15 <span class="x">K</span></span></span> = 0.1990 mol<br>0.1990 <span class="x">mol</span> × <span class="fr"><span>6.022 × 10<sup>23</sup> molecules</span><span>1 <span class="x">mol</span></span></span> = 1.20 × 10<sup>23</sup> molecules</div>
+        <span class="ans">Answer: 1.20 × 10<sup>23</sup> molecules</span>
+        <span class="chk">Check: near room temperature and 1 atm a mole of gas fills about 25 L. This flask is a fifth of that, so about a fifth of a mole and a fifth of 6.022 × 10<sup>23</sup>.</span>
+        <span class="chk">If this one went wrong: reread <a href="8a.html">8A · Gas laws</a> for PV = nRT, or <a href="2.html">2 · Atoms, isotopes, the mole</a> for moles to molecules.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-17" data-ans="9.36" data-unit="g" data-topic="molarity · grams of a hydrate for a solution" data-src="new">
+      <div class="pq"><p>How many grams of copper(II) sulfate pentahydrate, CuSO<sub>4</sub>·5H<sub>2</sub>O, are needed to prepare 250.0 mL of 0.150 M CuSO<sub>4</sub> solution?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass CuSO<sub>4</sub>·5H<sub>2</sub>O = 249.70 g/mol; CuSO<sub>4</sub> alone = 159.62 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Which solid goes on the balance? Each mole of it carries one mole of CuSO<sub>4</sub> into the solution.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: molarity. L × mol/L gives moles of CuSO<sub>4</sub> wanted. Then moles → grams of the solid you weigh.</li>
+        <li>0.2500 L × 0.150 mol/L = 0.0375 mol CuSO<sub>4</sub>, which needs 0.0375 mol of the hydrate.<span class="y">The five waters are part of every crystal you weigh, so they are part of its mass. Once dissolved they are just more solvent.</span></li>
+        <li>0.0375 mol × 249.70 g/mol = 9.36 g.</li></ol>
+        <div class="eq">250.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.150 <span class="x">mol CuSO<sub>4</sub></span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 <span class="x">mol hydrate</span></span><span>1 <span class="x">mol CuSO<sub>4</sub></span></span></span> × <span class="fr"><span>249.70 g</span><span>1 <span class="x">mol hydrate</span></span></span> = 9.36 g</div>
+        <span class="ans">Answer: 9.36 g of CuSO<sub>4</sub>·5H<sub>2</sub>O</span>
+        <span class="chk">Check: if you got 5.99 g you used the anhydrous molar mass. That mass of the blue hydrate would contain too little CuSO<sub>4</sub> and the solution would come out near 0.096 M.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-18" data-topic="isotope symbols · protons, neutrons, electrons in ions" data-src="new">
+      <div class="pq"><p>(a) <span class="pts">3 pts</span> How many protons, neutrons and electrons are in <sup>79</sup>Se<sup>2−</sup>?</p>
+        <p>(b) <span class="pts">3 pts</span> An ion has 24 protons, 28 neutrons and 21 electrons. Write its full symbol: mass number, atomic number, element and charge.</p>
+        <p>(c) <span class="pts">3 pts</span> An ion with a 2+ charge has 54 electrons and 81 neutrons. Identify the element, give its mass number and write the full symbol.</p></div>
+      <div class="given"><b>Look-up data:</b> atomic numbers are on the periodic table (Table button).</div>
+      <details class="hint"><summary>Hint 1</summary><div>Protons identify the element and never change when an ion forms. Only the electron count moves. Charge = protons − electrons.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Se is element 34, so 34 protons. Neutrons = A − Z = 79 − 34 = 45. The 2− charge means two more electrons than protons: 34 + 2 = 36 electrons.<span class="y">A negative ion has gained electrons. Each extra electron adds one unit of negative charge.</span></p>
+        <p><b>(b)</b> 24 protons is chromium. Mass number = protons + neutrons = 24 + 28 = 52. Charge = protons − electrons = 24 − 21 = +3. Symbol: <sup>52</sup><sub>24</sub>Cr<sup>3+</sup>.</p>
+        <p><b>(c)</b> A 2+ ion has two fewer electrons than protons, so protons = 54 + 2 = 56. Element 56 is barium. Mass number = 56 + 81 = 137. Symbol: <sup>137</sup><sub>56</sub>Ba<sup>2+</sup>.<span class="y">The element is named by its protons. The 54 electrons only tell you what the ion's electron cloud looks like.</span></p>
+        <span class="ans">Answers: (a) 34 p, 45 n, 36 e. (b) <sup>52</sup><sub>24</sub>Cr<sup>3+</sup>. (c) barium, A = 137, <sup>137</sup><sub>56</sub>Ba<sup>2+</sup>.</span>
+        <div class="spot"><b class="lab">Point breakdown · 9 pts</b><ul class="tight">
+          <li>(a) 3: one each for protons, neutrons, electrons.</li>
+          <li>(b) 3: element from the proton count (1); mass number 52 (1); charge written as 3+ (1).</li>
+          <li>(c) 3: 56 protons, so Ba (1); mass number 137 (1); full symbol with the charge (1).</li></ul></div>
+        <span class="chk">Check: the two classic slips are 32 electrons in (a), from subtracting for a negative ion, and "xenon" in (c), from reading 54 electrons as the atomic number.</span>
+        <span class="chk">If this one went wrong: reread <a href="2.html">2 · Atoms, isotopes, the mole</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-19" data-ans="64.1" data-unit="g/mol" data-topic="Graham's law · molar mass from effusion rates" data-src="new">
+      <div class="pq"><p>Under identical conditions, neon effuses through a pinhole at 22.1 mL/min and an unknown gas effuses at 12.4 mL/min. What is the molar mass of the unknown gas?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Ne = 20.18 g/mol; Graham's law: rate<sub>A</sub> / rate<sub>B</sub> = √(M<sub>B</sub> / M<sub>A</sub>).</div>
+      <details class="hint"><summary>Hint 1</summary><div>The unknown is the slower gas, so it is the heavier one. Your answer must be larger than 20.18 g/mol.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Write the ratio as rate of Ne over rate of X. Then the molar masses appear the other way up, X over Ne, under the root. Square both sides to remove the root.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: Graham's law, rates given. Write it so the unknown molar mass ends up on top: rate<sub>Ne</sub> / rate<sub>X</sub> = √(M<sub>X</sub> / M<sub>Ne</sub>).<span class="y">Rates and molar masses are inverted relative to each other, because at one temperature the lighter molecules move faster and reach the hole more often.</span></li>
+        <li>Rate ratio: 22.1 ÷ 12.4 = 1.782.</li>
+        <li>Square both sides: 1.782<sup>2</sup> = 3.176 = M<sub>X</sub> / 20.18.</li>
+        <li>M<sub>X</sub> = 3.176 × 20.18 g/mol = 64.1 g/mol.</li></ol>
+        <div class="eq">M<sub>X</sub> = M<sub>Ne</sub> × (<span class="fr"><span>rate<sub>Ne</sub></span><span>rate<sub>X</sub></span></span>)<sup>2</sup> = 20.18 g/mol × (<span class="fr"><span>22.1 <span class="x">mL/min</span></span><span>12.4 <span class="x">mL/min</span></span></span>)<sup>2</sup> = 64.1 g/mol</div>
+        <span class="ans">Answer: 64.1 g/mol</span>
+        <span class="chk">Check: larger than 20.18, as it must be for the slower gas. It matches SO<sub>2</sub> (64.07 g/mol). If you got 6.35 g/mol you had the ratio upside down, and if you got 36.0 you forgot to square.</span>
+        <span class="chk">If this one went wrong: reread <a href="8b.html">8B · Gas mixtures, reactions, KMT</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-20" data-ans="5.0" data-unit="g left over" data-tol="3" data-topic="limiting reactant · mass of excess left over" data-src="new">
+      <div class="pq"><p>Silicon carbide, an abrasive, is made by heating sand with carbon: SiO<sub>2</sub>(s) + 3 C(s) → SiC(s) + 2 CO(g). A furnace is loaded with 50.0 g of SiO<sub>2</sub> and 35.0 g of C. How many grams of the excess reactant are left when the reaction is complete?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses SiO<sub>2</sub> = 60.09 g/mol; C = 12.01 g/mol; SiC = 40.10 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>First decide which reactant runs out. Convert each one to moles of SiC it could make and compare.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Then use the limiting reactant to find the grams of the other reactant that get used. Left over = started − used.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Two reactant amounts: limiting reactant. Send each to product.</li></ol>
+        <div class="eq">50.0 <span class="x">g SiO<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol SiO<sub>2</sub></span></span><span>60.09 <span class="x">g SiO<sub>2</sub></span></span></span> × <span class="fr"><span>1 mol SiC</span><span>1 <span class="x">mol SiO<sub>2</sub></span></span></span> = 0.8321 mol SiC<br>35.0 <span class="x">g C</span> × <span class="fr"><span>1 <span class="x">mol C</span></span><span>12.01 <span class="x">g C</span></span></span> × <span class="fr"><span>1 mol SiC</span><span>3 <span class="x">mol C</span></span></span> = 0.9714 mol SiC</div>
+        <ol class="wk" start="2"><li>SiO<sub>2</sub> makes less product, so SiO<sub>2</sub> is limiting and carbon is in excess.<span class="y">The reaction stops when the SiO<sub>2</sub> is gone. Whatever carbon it has not used by then is the leftover.</span></li>
+        <li>Carbon used, starting from the limiting reactant:</li></ol>
+        <div class="eq">50.0 <span class="x">g SiO<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol SiO<sub>2</sub></span></span><span>60.09 <span class="x">g SiO<sub>2</sub></span></span></span> × <span class="fr"><span>3 <span class="x">mol C</span></span><span>1 <span class="x">mol SiO<sub>2</sub></span></span></span> × <span class="fr"><span>12.01 g C</span><span>1 <span class="x">mol C</span></span></span> = 29.98 g C used</div>
+        <ol class="wk" start="4"><li>Left over: 35.0 g − 29.98 g = 5.0 g C. The subtraction is good to the tenths place.</li></ol>
+        <span class="ans">Answer: 5.0 g of carbon left over</span>
+        <span class="chk">Check: there are 2.914 mol of C and only 0.8321 mol of SiO<sub>2</sub>, but carbon is needed 3 to 1. 3 × 0.8321 = 2.496 mol of C needed, less than the 2.914 mol on hand, so carbon is the one in excess.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-21" data-ans="9.16" data-unit="M" data-topic="percent by volume → molarity, with a density" data-src="new">
+      <div class="pq"><p>Rubbing alcohol is 70.0% isopropanol, C<sub>3</sub>H<sub>8</sub>O, by volume. Pure isopropanol has a density of 0.786 g/mL. What is the molarity of isopropanol in rubbing alcohol?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>3</sub>H<sub>8</sub>O = 60.09 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Percent by volume means 70.0 mL of isopropanol in every 100 mL of solution. Choose a convenient sample, such as exactly 100 mL of solution.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The density belongs to pure isopropanol. It converts the 70.0 mL of isopropanol to grams. It says nothing about the 100 mL of solution.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Wanted: mol isopropanol per L of solution. Given: mL isopropanol per mL of solution. Road: pick 100 mL of solution, convert the top to moles and the bottom to liters.<span class="y">A concentration is a ratio, so any sample size gives the same answer. 100 mL makes the percent into a number of mL.</span></li>
+        <li>In 100 mL (0.1000 L) of solution there are 70.0 mL of isopropanol: 70.0 mL × 0.786 g/mL = 55.02 g.</li>
+        <li>55.02 g × (1 mol / 60.09 g) = 0.9156 mol.</li>
+        <li>0.9156 mol ÷ 0.1000 L = 9.16 M.</li></ol>
+        <div class="eq"><span class="fr"><span>70.0 <span class="x">mL C<sub>3</sub>H<sub>8</sub>O</span></span><span>100 <span class="x">mL soln</span></span></span> × <span class="fr"><span>0.786 <span class="x">g</span></span><span>1 <span class="x">mL C<sub>3</sub>H<sub>8</sub>O</span></span></span> × <span class="fr"><span>1 mol</span><span>60.09 <span class="x">g</span></span></span> × <span class="fr"><span>1000 <span class="x">mL soln</span></span><span>1 L soln</span></span> = 9.16 mol/L</div>
+        <span class="ans">Answer: 9.16 M</span>
+        <span class="chk">Check: pure isopropanol works out to 13.1 mol per liter of itself, and 70.0% of that is 9.16. Two different "mL" appear in this problem, so label each one (mL isopropanol, mL solution) or they will cancel when they should not.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-22" data-ans="2.13" data-unit="kg" data-topic="dimensional analysis · cubed units and density" data-src="new">
+      <div class="pq"><p>A gold bar measures 4.50 in × 2.00 in × 0.750 in. The density of gold is 19.3 g/cm<sup>3</sup>. What is the mass of the bar in kilograms?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 in = 2.54 cm (exact).</div>
+      <details class="hint"><summary>Hint 1</summary><div>Find the volume in in<sup>3</sup>. To reach cm<sup>3</sup>, the inch-to-centimeter factor has to be cubed. Then density turns cm<sup>3</sup> into grams.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Volume: 4.50 in × 2.00 in × 0.750 in = 6.75 in<sup>3</sup>.</li>
+        <li>in<sup>3</sup> → cm<sup>3</sup>: 6.75 in<sup>3</sup> × (2.54 cm / 1 in)<sup>3</sup> = 6.75 × 16.387 cm<sup>3</sup> = 110.6 cm<sup>3</sup>.<span class="y">A volume has three length dimensions, so the length factor is used three times: 2.54<sup>3</sup> = 16.387.</span></li>
+        <li>cm<sup>3</sup> → g → kg: 110.6 cm<sup>3</sup> × 19.3 g/cm<sup>3</sup> = 2134.8 g = 2.13 kg.</li></ol>
+        <div class="eq">6.75 <span class="x">in<sup>3</sup></span> × <span class="fr"><span>(2.54 <span class="x">cm</span>)<sup>3</sup></span><span>(1 <span class="x">in</span>)<sup>3</sup></span></span> × <span class="fr"><span>19.3 <span class="x">g</span></span><span>1 <span class="x">cm<sup>3</sup></span></span></span> × <span class="fr"><span>1 kg</span><span>1000 <span class="x">g</span></span></span> = 2.13 kg</div>
+        <span class="ans">Answer: 2.13 kg</span>
+        <span class="chk">Check: a block smaller than a paperback book that weighs more than 2 kg sounds wrong, but gold is 19 times denser than water. If you got 0.331 kg you used 2.54 once instead of cubing it.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-23" data-topic="combustion analysis · C, H and O by difference · molecular formula · molecules" data-src="new">
+      <div class="pq"><p>A 1.250 g sample of a compound that contains only carbon, hydrogen and oxygen is burned completely in excess O<sub>2</sub>. The products are 2.498 g of CO<sub>2</sub> and 1.022 g of H<sub>2</sub>O. A separate experiment gives a molar mass of 88.10 g/mol.</p>
+        <p>(a) <span class="pts">6 pts</span> Determine the empirical formula.</p>
+        <p>(b) <span class="pts">2 pts</span> Determine the molecular formula.</p>
+        <p>(c) <span class="pts">2 pts</span> How many molecules were in the 1.250 g sample?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses CO<sub>2</sub> = 44.01 g/mol; H<sub>2</sub>O = 18.02 g/mol; C = 12.01, H = 1.008, O = 16.00 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mole.</div>
+      <details class="hint"><summary>Hint 1</summary><div>All the carbon in the sample ends up in CO<sub>2</sub> and all the hydrogen ends up in H<sub>2</sub>O. The oxygen in the products comes partly from the O<sub>2</sub> it burned in, so the products cannot tell you the oxygen in the compound.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Find grams of C and grams of H. Subtract both from the 1.250 g sample. What remains is the oxygen that was in the compound.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Carbon from CO<sub>2</sub>, hydrogen from H<sub>2</sub>O. Each water has two H atoms.</p>
+        <div class="eq">2.498 <span class="x">g CO<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol CO<sub>2</sub></span></span><span>44.01 <span class="x">g CO<sub>2</sub></span></span></span> × <span class="fr"><span>1 mol C</span><span>1 <span class="x">mol CO<sub>2</sub></span></span></span> = 0.05676 mol C<br>1.022 <span class="x">g H<sub>2</sub>O</span> × <span class="fr"><span>1 <span class="x">mol H<sub>2</sub>O</span></span><span>18.02 <span class="x">g H<sub>2</sub>O</span></span></span> × <span class="fr"><span>2 mol H</span><span>1 <span class="x">mol H<sub>2</sub>O</span></span></span> = 0.1134 mol H</div>
+        <p>Oxygen by difference needs masses: 0.05676 mol C × 12.01 g/mol = 0.6817 g C, and 0.1134 mol H × 1.008 g/mol = 0.1143 g H.<span class="y">Conservation of mass: the sample is only C, H and O, so whatever mass is not C or H is O. You subtract grams, never moles.</span></p>
+        <div class="eq">1.250 g − 0.6817 g − 0.1143 g = 0.4540 g O<br>0.4540 <span class="x">g O</span> × <span class="fr"><span>1 mol O</span><span>16.00 <span class="x">g O</span></span></span> = 0.02837 mol O</div>
+        <p>Divide by the smallest (0.02837): C 2.000, H 3.998, O 1. Empirical formula C<sub>2</sub>H<sub>4</sub>O.</p>
+        <p><b>(b)</b> Empirical formula mass: 2(12.01) + 4(1.008) + 16.00 = 44.05 g/mol. 88.10 ÷ 44.05 = 2.000, so double every subscript: C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>.</p>
+        <p><b>(c)</b> Grams → moles → molecules, with the molar mass of the real molecule.</p>
+        <div class="eq">1.250 <span class="x">g</span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>88.10 <span class="x">g</span></span></span> × <span class="fr"><span>6.022 × 10<sup>23</sup> molecules</span><span>1 <span class="x">mol</span></span></span> = 8.544 × 10<sup>21</sup> molecules</div>
+        <span class="ans">Answers: (a) C<sub>2</sub>H<sub>4</sub>O. (b) C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>. (c) 8.544 × 10<sup>21</sup> molecules.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 6: mol C from CO<sub>2</sub> (1); mol H from H<sub>2</sub>O with the factor of 2 (1); both converted to grams (1); O by difference in grams, then to moles (1); division by the smallest (1); C<sub>2</sub>H<sub>4</sub>O (1).</li>
+          <li>(b) 2: molar mass ÷ empirical mass = 2 shown (1); C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> (1).</li>
+          <li>(c) 2: setup with 88.10 g/mol and N<sub>A</sub> (1); 8.544 × 10<sup>21</sup> with four sig figs (1).</li></ul></div>
+        <span class="chk">Check: 0.6817 + 0.1143 + 0.4540 = 1.2500 g, the whole sample. If your H came out as 2 and you wrote C<sub>2</sub>H<sub>2</sub>O, you forgot that each H<sub>2</sub>O carries two H.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a> for combustion analysis, or <a href="6b.html">6B · Formulas and solutions</a> for empirical and molecular formulas.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-24" data-ans="189" data-unit="°C" data-topic="PV = nRT for T · answer in °C" data-src="new">
+      <div class="pq"><p>A 15.0 L steel tank holds 0.850 mol of nitrogen gas. At what temperature, in °C, will the pressure in the tank reach 2.15 atm?</p></div>
+      <div class="given"><b>Look-up data:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Only one state is described, and three of P, V, n and T are known. Solve PV = nRT for T. It comes out in kelvin, and the question asks for °C.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: PV = nRT solved for T. Divide both sides by nR: T = PV/nR.<span class="y">There is no starting temperature or pressure to compare with, so a two-state law has nothing to work with.</span></li>
+        <li>Substitute. The units atm, L and mol all cancel and leave K.</li>
+        <li>Convert: 462.4 K − 273.15 = 189 °C.</li></ol>
+        <div class="eq">T = <span class="fr"><span>PV</span><span>nR</span></span> = <span class="fr"><span>2.15 <span class="x">atm</span> × 15.0 <span class="x">L</span></span><span>0.850 <span class="x">mol</span> × 0.08206 <span class="x">L</span>·<span class="x">atm</span>/<span class="x">mol</span>·K</span></span> = 462.4 K</div>
+        <span class="ans">Answer: 189 °C</span>
+        <span class="chk">Check: at 0 °C (273.15 K) this tank would be at 1.27 atm. Reaching 2.15 atm takes 1.69 times the pressure, so 1.69 times the kelvin temperature: 273 × 1.69 ≈ 462 K. Three sig figs: 462 K, 189 °C.</span>
+        <span class="chk">If this one went wrong: reread <a href="8a.html">8A · Gas laws</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-25" data-ans="1.20" data-unit="g" data-topic="mole map backwards · atoms of one element to grams of compound" data-src="new">
+      <div class="pq"><p>A sample of urea, CO(NH<sub>2</sub>)<sub>2</sub>, contains 4.82 × 10<sup>22</sup> hydrogen atoms. What is the mass of the sample in grams?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass CO(NH<sub>2</sub>)<sub>2</sub> = 60.06 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mole.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Run the mole map backwards: H atoms → mol H → mol urea → g urea.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>How many H atoms are in one urea molecule? The subscript outside the parentheses multiplies everything inside them.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Count H in one molecule: (NH<sub>2</sub>)<sub>2</sub> is two NH<sub>2</sub> groups with two H each, so 4 H per urea.</li>
+        <li>Road: atoms of H → moles of H (Avogadro) → moles of urea (the subscript, 1 urea per 4 H) → grams of urea (molar mass).<span class="y">The subscript is a mole ratio inside the compound, exactly like a coefficient ratio in an equation. Going from the part to the whole, you divide by 4.</span></li>
+        <li>4.82 × 10<sup>22</sup> H atoms is 0.08004 mol H, which is 0.02001 mol urea, which is 1.20 g.</li></ol>
+        <div class="eq">4.82 × 10<sup>22</sup> <span class="x">H atoms</span> × <span class="fr"><span>1 <span class="x">mol H</span></span><span>6.022 × 10<sup>23</sup> <span class="x">H atoms</span></span></span> × <span class="fr"><span>1 <span class="x">mol urea</span></span><span>4 <span class="x">mol H</span></span></span> × <span class="fr"><span>60.06 g urea</span><span>1 <span class="x">mol urea</span></span></span> = 1.20 g</div>
+        <span class="ans">Answer: 1.20 g</span>
+        <span class="chk">Check: 4.82 × 10<sup>22</sup> is about 0.08 of a mole of H atoms, so about 0.02 mol of urea, and 0.02 × 60 = 1.2 g. If you got 4.81 g you skipped the 4, and if you got 19.2 g you multiplied by 4.</span>
+        <span class="chk">If this one went wrong: reread <a href="2.html">2 · Atoms, isotopes, the mole</a>.</span>
+      </div>
+    </article>
+  </div>
+
+  <h2 id="set-c">Set C</h2>
+  <div class="pset"><div class="psh"><b>Set C · problems 26 to 38</b><span>Several of these chain two chapters. Decide which road comes first and what it hands to the next one. Three are free response.</span></div>
+
+    <article class="p" id="mix1-26" data-text="4.3e3|4.3e+3|4.3x10^3|4.3×10^3|4.3*10^3|4300" data-topic="significant figures · scientific notation with different exponents" data-src="new">
+      <div class="pq"><p>Do the calculation and report the result with the correct number of significant figures. Type it in scientific notation like 1.2e5. This box checks your digits exactly.</p>
+        <div class="eq"><span class="fr"><span>(2.6 × 10<sup>−1</sup> − 4.75 × 10<sup>−2</sup>) × 6.150 × 10<sup>4</sup></span><span>3.0210</span></span></div></div>
+      <details class="hint"><summary>Hint 1</summary><div>You cannot compare decimal places while the exponents differ. Rewrite both numbers in the subtraction as plain decimals (or with the same power of ten) first.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Rewrite the subtraction: 2.6 × 10<sup>−1</sup> = 0.26 and 4.75 × 10<sup>−2</sup> = 0.0475.</li>
+        <li>0.26 − 0.0475 = 0.2125. The number 0.26 stops at the hundredths place, so the difference is 0.21, two sig figs. Keep 0.2125 in the calculator.<span class="y">Subtraction rounds by decimal place. 4.75 × 10<sup>−2</sup> has three sig figs, but that does not matter here: the less precise number, 0.26, sets the last reliable place.</span></li>
+        <li>0.2125 × 6.150 × 10<sup>4</sup> ÷ 3.0210 = 4326.</li>
+        <li>Sig figs for the multiplication and division: 0.21 has two, 6.150 × 10<sup>4</sup> has four, 3.0210 has five. The result gets two: 4.3 × 10<sup>3</sup>.</li></ol>
+        <span class="ans">Answer: 4.3 × 10<sup>3</sup></span>
+        <span class="chk">Check: if you wrote 4.33 × 10<sup>3</sup> you took three sig figs from 4.75 and skipped the decimal-place rule. Writing 4300 hides whether the zeros are significant. Scientific notation shows the two sig figs plainly.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-27" data-ans="1.02" data-unit="kg" data-topic="gas stoichiometry · gas volume to mass with PV = nRT" data-src="new">
+      <div class="pq"><p>Lithium hydroxide canisters remove carbon dioxide from the air in a spacecraft: 2 LiOH(s) + CO<sub>2</sub>(g) → Li<sub>2</sub>CO<sub>3</sub>(s) + H<sub>2</sub>O(l). How many kilograms of LiOH are needed to absorb 525 L of CO<sub>2</sub> measured at 22 °C and 0.985 atm?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass LiOH = 23.95 g/mol; R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The 525 L is a gas volume, and it is not at STP. What turns the P, V and T of a gas into moles?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>After moles of CO<sub>2</sub> it is ordinary stoichiometry: mole ratio → mol LiOH → grams → kilograms.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>An equation and one amount: stoichiometry. The amount is a gas volume, so the way into moles is PV = nRT. T = 22 + 273.15 = 295.15 K.<span class="y">Every stoichiometry problem passes through moles. Molar mass gets you there from grams, molarity from a solution volume, and PV = nRT from a gas volume. 22.4 L/mol only works at 0 °C and 1 atm.</span></li></ol>
+        <div class="eq">n = <span class="fr"><span>PV</span><span>RT</span></span> = <span class="fr"><span>0.985 <span class="x">atm</span> × 525 <span class="x">L</span></span><span>0.08206 <span class="x">L</span>·<span class="x">atm</span>/mol·<span class="x">K</span> × 295.15 <span class="x">K</span></span></span> = 21.35 mol CO<sub>2</sub></div>
+        <ol class="wk" start="2"><li>Mole ratio, molar mass, then g → kg.</li></ol>
+        <div class="eq">21.35 <span class="x">mol CO<sub>2</sub></span> × <span class="fr"><span>2 <span class="x">mol LiOH</span></span><span>1 <span class="x">mol CO<sub>2</sub></span></span></span> × <span class="fr"><span>23.95 <span class="x">g LiOH</span></span><span>1 <span class="x">mol LiOH</span></span></span> × <span class="fr"><span>1 kg</span><span>1000 <span class="x">g</span></span></span> = 1.02 kg LiOH</div>
+        <span class="ans">Answer: 1.02 kg</span>
+        <span class="chk">Check: near room conditions a mole of gas fills about 24 L, so 525 L is about 22 mol of CO<sub>2</sub>. That needs about 44 mol of LiOH at about 24 g each, close to 1 kg. If you got 0.511 kg you left out the 2.</span>
+        <span class="chk">If this one went wrong: reread <a href="8b.html">8B · Gas mixtures, reactions, KMT</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-28" data-text="C6H8O6" data-topic="empirical formula with a ratio of 1.33 · molecular formula" data-src="new">
+      <div class="pq"><p>Ascorbic acid (vitamin C) is 40.92% C, 4.58% H and 54.50% O by mass. Its molar mass is 176.12 g/mol. What is its molecular formula? Type it plainly, like C2H6O.</p></div>
+      <div class="given"><b>Look-up data:</b> atomic masses C = 12.01, H = 1.008, O = 16.00 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Find the empirical formula first (assume 100 g). One ratio comes out near 1.33.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>1.33 is 4/3, so multiply every ratio by 3. Then compare the empirical formula mass with 176.12.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Take 100 g and convert each element to moles.</li></ol>
+        <div class="eq">40.92 <span class="x">g C</span> × <span class="fr"><span>1 mol C</span><span>12.01 <span class="x">g C</span></span></span> = 3.407 mol C<br>4.58 <span class="x">g H</span> × <span class="fr"><span>1 mol H</span><span>1.008 <span class="x">g H</span></span></span> = 4.544 mol H<br>54.50 <span class="x">g O</span> × <span class="fr"><span>1 mol O</span><span>16.00 <span class="x">g O</span></span></span> = 3.406 mol O</div>
+        <ol class="wk" start="2"><li>Divide by the smallest (3.406): C 1.000, H 1.334, O 1.</li>
+        <li>1.334 is one and a third. Multiply all three by 3: C 3, H 4, O 3. Empirical formula C<sub>3</sub>H<sub>4</sub>O<sub>3</sub>.<span class="y">Rounding 1.33 down to 1 would throw away a quarter of the hydrogen. Only ratios within about 0.05 of a whole number get rounded.</span></li>
+        <li>Empirical formula mass: 3(12.01) + 4(1.008) + 3(16.00) = 88.06 g/mol. 176.12 ÷ 88.06 = 2.000, so double every subscript.<span class="y">The molecular formula is a whole-number multiple of the empirical formula, and the molar mass is what tells you the multiple.</span></li></ol>
+        <span class="ans">Answer: C<sub>6</sub>H<sub>8</sub>O<sub>6</sub></span>
+        <span class="chk">Check: 6(12.01) + 8(1.008) + 6(16.00) = 176.12 g/mol, the given molar mass. If you typed C3H4O3 you stopped at the empirical formula.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-29" data-ans="15.4" data-unit="mL" data-topic="mass-to-mass stoichiometry · density of a pure liquid at the end" data-src="new">
+      <div class="pq"><p>Aluminum reacts violently with liquid bromine: 2 Al(s) + 3 Br<sub>2</sub>(l) → 2 AlBr<sub>3</sub>(s). Liquid bromine has a density of 3.12 g/mL. What volume of bromine, in mL, is needed to react completely with 5.40 g of aluminum?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses Al = 26.98 g/mol; Br<sub>2</sub> = 159.80 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Bromine here is a pure liquid. It is not a solution, so there is no molarity, and it is not a gas, so PV = nRT does not apply. What converts grams of a pure liquid to milliliters?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: g Al → mol Al → mol Br<sub>2</sub> → g Br<sub>2</sub> → mL Br<sub>2</sub>. The first four steps are ordinary stoichiometry. The last is density used as a conversion factor.<span class="y">Density, 3.12 g = 1 mL, is the link between mass and volume for a pure substance. Written as 1 mL / 3.12 g it cancels grams.</span></li>
+        <li>5.40 g Al is 0.2001 mol Al, which needs 0.3002 mol Br<sub>2</sub>, which is 47.98 g of Br<sub>2</sub>.</li>
+        <li>47.98 g ÷ 3.12 g/mL = 15.4 mL.</li></ol>
+        <div class="eq">5.40 <span class="x">g Al</span> × <span class="fr"><span>1 <span class="x">mol Al</span></span><span>26.98 <span class="x">g Al</span></span></span> × <span class="fr"><span>3 <span class="x">mol Br<sub>2</sub></span></span><span>2 <span class="x">mol Al</span></span></span> × <span class="fr"><span>159.80 <span class="x">g Br<sub>2</sub></span></span><span>1 <span class="x">mol Br<sub>2</sub></span></span></span> × <span class="fr"><span>1 mL Br<sub>2</sub></span><span>3.12 <span class="x">g Br<sub>2</sub></span></span></span> = 15.4 mL</div>
+        <span class="ans">Answer: 15.4 mL</span>
+        <span class="chk">Check: 48 g of a liquid three times denser than water should be about 16 mL. If you got 150 mL you multiplied by the density when you should have divided.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a> for the stoichiometry, or <a href="1.html">1 · Measurement and matter</a> for density as a conversion factor.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-30" data-topic="Boyle's law, then Gay-Lussac's law · KMT explanation" data-src="new">
+      <div class="pq"><p>A sample of neon gas occupies 2.50 L at 735 torr and 22 °C.</p>
+        <p>(a) <span class="pts">3 pts</span> The gas is compressed to 850. mL at constant temperature. What is the pressure, in atm?</p>
+        <p>(b) <span class="pts">3 pts</span> The volume is then locked at 850. mL and the gas is heated to 150. °C. What is the new pressure, in atm?</p>
+        <p>(c) <span class="pts">4 pts</span> Use kinetic molecular theory to explain why the pressure rose in (a) and why it rose in (b). The two reasons are different.</p></div>
+      <div class="given"><b>Look-up data:</b> 1 atm = 760 torr; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>In each step ask what is held constant. That picks the law. Constant T and n: P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>. Constant V and n: P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub>.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Temperature and amount are constant, so pressure and volume are inversely proportional (Boyle). Both volumes must be in the same unit: 850. mL = 0.850 L.</p>
+        <div class="eq">P<sub>2</sub> = <span class="fr"><span>P<sub>1</sub>V<sub>1</sub></span><span>V<sub>2</sub></span></span> = <span class="fr"><span>735 torr × 2.50 <span class="x">L</span></span><span>0.850 <span class="x">L</span></span></span> = 2162 torr<br>2162 <span class="x">torr</span> × <span class="fr"><span>1 atm</span><span>760 <span class="x">torr</span></span></span> = 2.84 atm</div>
+        <p><b>(b)</b> Volume and amount are constant, so pressure is proportional to kelvin temperature (Gay-Lussac). T<sub>1</sub> = 22 + 273.15 = 295.15 K and T<sub>2</sub> = 150. + 273.15 = 423.15 K.</p>
+        <div class="eq">P<sub>2</sub> = P<sub>1</sub> × <span class="fr"><span>T<sub>2</sub></span><span>T<sub>1</sub></span></span> = 2.844 atm × <span class="fr"><span>423.15 <span class="x">K</span></span><span>295.15 <span class="x">K</span></span></span> = 4.08 atm</div>
+        <p><b>(c)</b> In (a) the temperature is unchanged, so the molecules have the same average kinetic energy and speed. They are confined to about a third of the space, so each molecule reaches a wall sooner and more often. More collisions on each square centimeter of wall every second means more pressure.</p>
+        <p>In (b) the space is unchanged, but a higher kelvin temperature means a higher average kinetic energy. The molecules move faster, so they hit the walls both more often and harder. That raises the pressure.<span class="y">KMT says pressure is the result of molecules colliding with the walls, and average kinetic energy is proportional to kelvin temperature. Squeezing changes how often molecules hit. Heating changes how often and how hard.</span></p>
+        <span class="ans">Answers: (a) 2.84 atm. (b) 4.08 atm. (c) (a) is more frequent collisions at the same speed. (b) is faster molecules, so harder and more frequent collisions.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 3: Boyle setup (1); mL → L and torr → atm handled (1); 2.84 atm (1).</li>
+          <li>(b) 3: both temperatures in kelvin (1); P/T setup (1); 4.08 atm (1).</li>
+          <li>(c) 4: for each change, what stays the same about the molecules (1) and the collision reason for the higher pressure (1).</li></ul></div>
+        <span class="chk">Check: both answers go up, as they should. In (b), using °C would give 2.844 × 150/22 = 19.4 atm, which is far too high: the gas laws only work with kelvin, because only kelvin is proportional to kinetic energy.</span>
+        <span class="chk">If this one went wrong: reread <a href="8a.html">8A · Gas laws</a> for the laws, or <a href="8b.html">8B · Gas mixtures, reactions, KMT</a> for the KMT explanations.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-31" data-ans="28.09" data-unit="amu" data-tol="0.1" data-topic="isotopes · average atomic mass from three isotopes" data-src="new">
+      <div class="pq"><p>Silicon has three stable isotopes. Calculate the average atomic mass of silicon and report it to two decimal places.</p>
+        <div class="tw"><table class="t"><tr><th>Isotope</th><th>Mass (amu)</th><th>Abundance (%)</th></tr>
+          <tr><td><sup>28</sup>Si</td><td>27.9769</td><td>92.223</td></tr>
+          <tr><td><sup>29</sup>Si</td><td>28.9765</td><td>4.685</td></tr>
+          <tr><td><sup>30</sup>Si</td><td>29.9738</td><td>3.092</td></tr></table></div></div>
+      <details class="hint"><summary>Hint 1</summary><div>The abundances are percents. Turn each into a fraction (divide by 100) before multiplying it by its isotope's mass.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: weighted average. average mass = Σ (fractional abundance × isotopic mass).<span class="y">A plain average of the three masses would treat them as equally common. Weighting by abundance lets the 92% isotope count 92% of the time.</span></li>
+        <li>Fractions: 0.92223, 0.04685, 0.03092. They add to 1.00000.</li>
+        <li>Multiply and add.</li></ol>
+        <div class="eq">(0.92223 × 27.9769 amu) + (0.04685 × 28.9765 amu) + (0.03092 × 29.9738 amu)<br>= 25.8011 + 1.3575 + 0.9268 = 28.0855 amu</div>
+        <span class="ans">Answer: 28.09 amu</span>
+        <span class="chk">Check: the answer must lie between the lightest and heaviest isotope and sit very close to 28, because 92% of the atoms are <sup>28</sup>Si. It matches the periodic table. If you got 2809 you left the abundances as percents.</span>
+        <span class="chk">If this one went wrong: reread <a href="2.html">2 · Atoms, isotopes, the mole</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-32" data-ans="19.7" data-unit="% NaOH by mass" data-topic="molarity → mass percent, with a density" data-src="new">
+      <div class="pq"><p>A sodium hydroxide solution is 6.00 M and has a density of 1.22 g/mL. What is the mass percent of NaOH in the solution?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NaOH = 40.00 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Molarity talks about 1 L of solution, so take exactly 1 L. You need two masses: the NaOH in that liter, and the whole liter of solution.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Moles and molar mass give the mass of NaOH. The density gives the mass of the solution.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Wanted: g NaOH per 100 g solution. Given: mol NaOH per L solution. Road: take 1 L (1000 mL) of solution and convert the top to grams of NaOH and the bottom to grams of solution.</li>
+        <li>Mass of NaOH in 1 L: 6.00 mol × 40.00 g/mol = 240. g.</li>
+        <li>Mass of 1 L of solution: 1000 mL × 1.22 g/mL = 1220 g.<span class="y">The density is for the solution, so it converts the solution's volume to the solution's mass. It is the only route from liters of solution to grams of solution.</span></li>
+        <li>Mass percent: 240. g ÷ 1220 g × 100% = 19.7%.</li></ol>
+        <div class="eq"><span class="fr"><span>6.00 <span class="x">mol NaOH</span></span><span>1 <span class="x">L soln</span></span></span> × <span class="fr"><span>40.00 g NaOH</span><span>1 <span class="x">mol NaOH</span></span></span> × <span class="fr"><span>1 <span class="x">L soln</span></span><span>1000 <span class="x">mL soln</span></span></span> × <span class="fr"><span>1 <span class="x">mL soln</span></span><span>1.22 g soln</span></span> × 100% = 19.7%</div>
+        <span class="ans">Answer: 19.7% NaOH by mass</span>
+        <span class="chk">Check: the denominator is the mass of the whole solution. If you got 24.5% you divided by the mass of the water alone (1220 − 240 = 980 g).</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-33" data-ans="24.4" data-unit="g" data-topic="percent yield backwards · reactant needed for a target actual yield" data-src="new">
+      <div class="pq"><p>Aspirin, C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>, is made from salicylic acid, C<sub>7</sub>H<sub>6</sub>O<sub>3</sub>, and excess acetic anhydride: C<sub>7</sub>H<sub>6</sub>O<sub>3</sub> + C<sub>4</sub>H<sub>6</sub>O<sub>3</sub> → C<sub>9</sub>H<sub>8</sub>O<sub>4</sub> + C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>. In a student lab this synthesis runs at a 78.5% yield. How many grams of salicylic acid must you start with to end up with 25.0 g of aspirin?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses C<sub>7</sub>H<sub>6</sub>O<sub>3</sub> = 138.12 g/mol; C<sub>9</sub>H<sub>8</sub>O<sub>4</sub> = 180.15 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>25.0 g is the actual yield you want. A balanced equation only speaks about theoretical amounts. What theoretical yield gives 25.0 g at 78.5%?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Theoretical yield = actual yield ÷ 0.785. It has to come out larger than 25.0 g.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Percent yield = actual ÷ theoretical × 100%, so theoretical = 25.0 g ÷ 0.785 = 31.85 g of aspirin.<span class="y">Some product is always lost, so you must aim for more than you want to collect. Stoichiometry then works from the amount you aim for.</span></li>
+        <li>Stoichiometry from the theoretical yield: 31.85 g aspirin → 0.1768 mol aspirin → 0.1768 mol salicylic acid (1 : 1) → 24.4 g.</li></ol>
+        <div class="eq">25.0 <span class="x">g actual</span> × <span class="fr"><span>100 <span class="x">g theoretical</span></span><span>78.5 <span class="x">g actual</span></span></span> × <span class="fr"><span>1 <span class="x">mol C<sub>9</sub>H<sub>8</sub>O<sub>4</sub></span></span><span>180.15 <span class="x">g C<sub>9</sub>H<sub>8</sub>O<sub>4</sub></span></span></span> × <span class="fr"><span>1 <span class="x">mol C<sub>7</sub>H<sub>6</sub>O<sub>3</sub></span></span><span>1 <span class="x">mol C<sub>9</sub>H<sub>8</sub>O<sub>4</sub></span></span></span> × <span class="fr"><span>138.12 g C<sub>7</sub>H<sub>6</sub>O<sub>3</sub></span><span>1 <span class="x">mol C<sub>7</sub>H<sub>6</sub>O<sub>3</sub></span></span></span> = 24.4 g</div>
+        <span class="ans">Answer: 24.4 g of salicylic acid</span>
+        <span class="chk">Check: a perfect reaction would need only 19.2 g. A lossy one needs more, and 24.4 g is more. If you got 15.0 g you multiplied by 0.785 when you should have divided.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-34" data-topic="mole fraction from mass percent · partial pressures · KMT reason" data-src="new">
+      <div class="pq"><p>A gas mixture is 71.0% N<sub>2</sub>, 16.5% O<sub>2</sub> and 12.5% CO<sub>2</sub> by mass. The total pressure is 745 torr.</p>
+        <p>(a) <span class="pts">5 pts</span> Find the mole fraction of each gas.</p>
+        <p>(b) <span class="pts">3 pts</span> Find the partial pressure of each gas, in torr.</p>
+        <p>(c) <span class="pts">2 pts</span> CO<sub>2</sub> is 12.5% of the mass but supplies a smaller share of the pressure. Explain why in one or two sentences.</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses N<sub>2</sub> = 28.02 g/mol; O<sub>2</sub> = 32.00 g/mol; CO<sub>2</sub> = 44.01 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Percent by mass: assume 100 g of mixture. Then each percent is a mass in grams, and each mass can become moles.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>P<sub>A</sub> = χ<sub>A</sub> × P<sub>tot</sub>. It uses the mole fraction, never the mass fraction.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Take 100 g of mixture and convert each gas to moles with its own molar mass.</p>
+        <div class="eq">71.0 <span class="x">g N<sub>2</sub></span> × <span class="fr"><span>1 mol</span><span>28.02 <span class="x">g</span></span></span> = 2.534 mol N<sub>2</sub><br>16.5 <span class="x">g O<sub>2</sub></span> × <span class="fr"><span>1 mol</span><span>32.00 <span class="x">g</span></span></span> = 0.5156 mol O<sub>2</sub><br>12.5 <span class="x">g CO<sub>2</sub></span> × <span class="fr"><span>1 mol</span><span>44.01 <span class="x">g</span></span></span> = 0.2840 mol CO<sub>2</sub><br>n<sub>tot</sub> = 3.334 mol</div>
+        <p>Mole fraction = moles of that gas ÷ total moles.</p>
+        <div class="eq">χ(N<sub>2</sub>) = <span class="fr"><span>2.534</span><span>3.334</span></span> = 0.760 &nbsp; χ(O<sub>2</sub>) = <span class="fr"><span>0.5156</span><span>3.334</span></span> = 0.155 &nbsp; χ(CO<sub>2</sub>) = <span class="fr"><span>0.2840</span><span>3.334</span></span> = 0.0852</div>
+        <p><b>(b)</b> Each gas supplies its mole fraction of the total pressure: P<sub>A</sub> = χ<sub>A</sub>P<sub>tot</sub>.</p>
+        <div class="eq">P(N<sub>2</sub>) = 0.760 × 745 torr = 566 torr<br>P(O<sub>2</sub>) = 0.155 × 745 torr = 115 torr<br>P(CO<sub>2</sub>) = 0.0852 × 745 torr = 63.5 torr</div>
+        <p><b>(c)</b> Pressure depends on the number of gas molecules, not on their mass: at one temperature every molecule, heavy or light, has the same average kinetic energy and contributes equally to the pressure. CO<sub>2</sub> molecules are the heaviest of the three, so 12.5 g of CO<sub>2</sub> contains fewer molecules than 12.5 g of the other gases would. CO<sub>2</sub> is only 8.52% of the molecules, so it supplies 8.52% of the pressure.</p>
+        <span class="ans">Answers: (a) χ = 0.760 (N<sub>2</sub>), 0.155 (O<sub>2</sub>), 0.0852 (CO<sub>2</sub>). (b) 566 torr, 115 torr, 63.5 torr. (c) Fewer molecules per gram for the heaviest gas.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 5: a stated sample such as 100 g (1); three mole conversions with the right molar masses (2); total moles (1); three mole fractions, no units (1).</li>
+          <li>(b) 3: P = χP<sub>tot</sub> (1); three pressures with units (1); three sig figs each (1).</li>
+          <li>(c) 2: pressure counts molecules (1); CO<sub>2</sub> is heaviest, so fewest molecules per gram (1).</li></ul></div>
+        <span class="chk">Check: the mole fractions add to 1.000 and the partial pressures add to 745 torr, using unrounded values. If your pressures were 529, 123 and 93 torr, you multiplied by the mass percents.</span>
+        <span class="chk">If this one went wrong: reread <a href="8b.html">8B · Gas mixtures, reactions, KMT</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-35" data-ans="0.0737" data-unit="lb/ft³" data-topic="dimensional analysis · a cubed unit in the denominator" data-src="new">
+      <div class="pq"><p>The density of the air in a room is 1.18 g/L. Express this density in pounds per cubic foot (lb/ft<sup>3</sup>).</p></div>
+      <div class="given"><b>Look-up data:</b> 1 lb = 453.6 g; 1 ft = 12 in (exact); 1 in = 2.54 cm (exact); 1 L = 1000 cm<sup>3</sup> (exact).</div>
+      <details class="hint"><summary>Hint 1</summary><div>Two separate jobs: grams → pounds on top, and liters → ft<sup>3</sup> on the bottom. Liters to ft<sup>3</sup> goes through cm<sup>3</sup> and in<sup>3</sup>.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>L sits in the denominator. A factor that removes it must have L on top. The same goes for cm<sup>3</sup> and in<sup>3</sup> after it.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Top: g → lb with 1 lb / 453.6 g.</li>
+        <li>Bottom: L → cm<sup>3</sup> → in<sup>3</sup> → ft<sup>3</sup>. Each unit to be removed is in the denominator, so each factor carries that unit in its numerator. The two length factors are cubed.<span class="y">To cancel, a unit must appear once on top and once on the bottom. Cubing the whole factor cubes both the number and the unit: (12 in)<sup>3</sup> = 1728 in<sup>3</sup>.</span></li>
+        <li>Pieces: 2.54<sup>3</sup> = 16.387 and 12<sup>3</sup> = 1728, so 1 ft<sup>3</sup> = 28 317 cm<sup>3</sup> = 28.317 L. Then 1.18 g/L × 28.317 L/ft<sup>3</sup> = 33.41 g/ft<sup>3</sup>, and 33.41 ÷ 453.6 = 0.0737 lb/ft<sup>3</sup>.</li></ol>
+        <div class="eq"><span class="fr"><span>1.18 <span class="x">g</span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 lb</span><span>453.6 <span class="x">g</span></span></span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">cm<sup>3</sup></span></span></span> × <span class="fr"><span>(2.54 <span class="x">cm</span>)<sup>3</sup></span><span>(1 <span class="x">in</span>)<sup>3</sup></span></span> × <span class="fr"><span>(12 <span class="x">in</span>)<sup>3</sup></span><span>(1 ft)<sup>3</sup></span></span> = 0.0737 lb/ft<sup>3</sup></div>
+        <span class="ans">Answer: 0.0737 lb/ft<sup>3</sup></span>
+        <span class="chk">Check: a cubic foot is about 28 L, which holds about 33 g of air, and 33 g is about 0.07 lb. Three sig figs, from 1.18.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-36" data-ans="66.7" data-unit="mL" data-topic="molarity · volume that holds a given amount of one ion" data-src="new">
+      <div class="pq"><p>What volume, in mL, of 0.225 M sodium phosphate, Na<sub>3</sub>PO<sub>4</sub>, contains 0.0450 mol of Na<sup>+</sup> ions?</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>Each formula unit of Na<sub>3</sub>PO<sub>4</sub> releases three Na<sup>+</sup> ions. So is the Na<sup>+</sup> concentration larger or smaller than 0.225 M?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>In water: Na<sub>3</sub>PO<sub>4</sub>(aq) → 3 Na<sup>+</sup>(aq) + PO<sub>4</sub><sup>3−</sup>(aq). The label 0.225 M counts formula units of Na<sub>3</sub>PO<sub>4</sub>, so mol Na<sup>+</sup> must first become mol Na<sub>3</sub>PO<sub>4</sub>.<span class="y">The subscript 3 is the mole ratio between the ion and the compound. Fewer formula units are needed than ions wanted.</span></li>
+        <li>Then molarity, upside down, turns moles of Na<sub>3</sub>PO<sub>4</sub> into liters of solution.</li></ol>
+        <div class="eq">0.0450 <span class="x">mol Na<sup>+</sup></span> × <span class="fr"><span>1 <span class="x">mol Na<sub>3</sub>PO<sub>4</sub></span></span><span>3 <span class="x">mol Na<sup>+</sup></span></span></span> × <span class="fr"><span>1 <span class="x">L</span></span><span>0.225 <span class="x">mol Na<sub>3</sub>PO<sub>4</sub></span></span></span> × <span class="fr"><span>1000 mL</span><span>1 <span class="x">L</span></span></span> = 66.7 mL</div>
+        <span class="ans">Answer: 66.7 mL</span>
+        <span class="chk">Check another way: [Na<sup>+</sup>] = 3 × 0.225 M = 0.675 M, and 0.0450 mol ÷ 0.675 mol/L = 0.0667 L. If you got 200. mL you ignored the 3, and if you got 600. mL you multiplied by it.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-37" data-ans="14.44" data-unit="% Fe by mass" data-tol="1" data-topic="redox titration · 1 : 5 ratio · mass percent of a sample" data-src="new">
+      <div class="pq"><p>A 1.250 g sample of iron ore is dissolved in acid so that all of its iron becomes Fe<sup>2+</sup>(aq). Titrating this solution to the endpoint takes 31.60 mL of 0.02045 M KMnO<sub>4</sub>. What is the mass percent of iron in the ore?</p></div>
+      <div class="given"><b>Look-up data:</b> MnO<sub>4</sub><sup>−</sup>(aq) + 5 Fe<sup>2+</sup>(aq) + 8 H<sup>+</sup>(aq) → Mn<sup>2+</sup>(aq) + 5 Fe<sup>3+</sup>(aq) + 4 H<sub>2</sub>O(l); molar mass Fe = 55.85 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The titrant is the solution you know fully: mL and M of KMnO<sub>4</sub> give moles of MnO<sub>4</sub><sup>−</sup>. The equation converts those to moles of Fe<sup>2+</sup>.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Moles of Fe → grams of Fe. Then mass percent = g Fe ÷ g ore × 100%.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: titration (mL titrant → mol titrant → mol Fe → g Fe), then mass percent of the sample.</li>
+        <li>0.03160 L × 0.02045 mol/L = 6.462 × 10<sup>−4</sup> mol MnO<sub>4</sub><sup>−</sup>. Each one reacts with five Fe<sup>2+</sup>: 3.231 × 10<sup>−3</sup> mol Fe.<span class="y">The coefficient ratio comes from the balanced equation. One permanganate ion takes an electron from each of five iron(II) ions.</span></li></ol>
+        <div class="eq">31.60 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.02045 <span class="x">mol MnO<sub>4</sub><sup>−</sup></span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>5 <span class="x">mol Fe<sup>2+</sup></span></span><span>1 <span class="x">mol MnO<sub>4</sub><sup>−</sup></span></span></span> × <span class="fr"><span>55.85 g Fe</span><span>1 <span class="x">mol Fe</span></span></span> = 0.1805 g Fe</div>
+        <ol class="wk" start="3"><li>Mass percent: the part over the whole sample.</li></ol>
+        <div class="eq"><span class="fr"><span>0.1805 <span class="x">g</span> Fe</span><span>1.250 <span class="x">g</span> ore</span></span> × 100% = 14.44%</div>
+        <span class="ans">Answer: 14.44% Fe</span>
+        <span class="chk">Check: every measurement has four sig figs. If you got 2.887% you skipped the mole ratio, and if you got 0.5775% you used it upside down.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a> for titration, or <a href="6b.html">6B · Formulas and solutions</a> for mass percent.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-38" data-topic="mole map, all directions · mass percent of an element" data-src="new">
+      <div class="pq"><p>Ibuprofen, a pain reliever, has the molecular formula C<sub>13</sub>H<sub>18</sub>O<sub>2</sub>. One tablet contains 200. mg of ibuprofen.</p>
+        <p>(a) <span class="pts">2 pts</span> Calculate the molar mass of ibuprofen (two decimal places).</p>
+        <p>(b) <span class="pts">2 pts</span> How many moles of ibuprofen are in one tablet?</p>
+        <p>(c) <span class="pts">2 pts</span> How many molecules of ibuprofen are in one tablet?</p>
+        <p>(d) <span class="pts">2 pts</span> How many carbon atoms are in one tablet?</p>
+        <p>(e) <span class="pts">2 pts</span> What is the mass percent of carbon in ibuprofen?</p></div>
+      <div class="given"><b>Look-up data:</b> atomic masses C = 12.01, H = 1.008, O = 16.00 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mole.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The tablet mass is in milligrams. Molar mass is in grams per mole.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Add the atomic masses, each times its subscript.</p>
+        <div class="eq">13(12.01) + 18(1.008) + 2(16.00) = 156.13 + 18.144 + 32.00 = 206.27 g/mol</div>
+        <p><b>(b)</b> mg → g → mol.</p>
+        <div class="eq">200. <span class="x">mg</span> × <span class="fr"><span>1 <span class="x">g</span></span><span>1000 <span class="x">mg</span></span></span> × <span class="fr"><span>1 mol</span><span>206.27 <span class="x">g</span></span></span> = 9.70 × 10<sup>−4</sup> mol</div>
+        <p><b>(c)</b> Moles → molecules with Avogadro's number. Carry the unrounded 9.696 × 10<sup>−4</sup> mol.</p>
+        <div class="eq">9.696 × 10<sup>−4</sup> <span class="x">mol</span> × <span class="fr"><span>6.022 × 10<sup>23</sup> molecules</span><span>1 <span class="x">mol</span></span></span> = 5.84 × 10<sup>20</sup> molecules</div>
+        <p><b>(d)</b> Each molecule has 13 carbon atoms.<span class="y">The subscript is the count of that atom per molecule, an exact number.</span></p>
+        <div class="eq">5.839 × 10<sup>20</sup> <span class="x">molecules</span> × <span class="fr"><span>13 C atoms</span><span>1 <span class="x">molecule</span></span></span> = 7.59 × 10<sup>21</sup> C atoms</div>
+        <p><b>(e)</b> Mass percent of an element = mass of that element in one mole ÷ molar mass × 100%.</p>
+        <div class="eq"><span class="fr"><span>156.13 <span class="x">g</span> C</span><span>206.27 <span class="x">g</span> ibuprofen</span></span> × 100% = 75.69% C</div>
+        <span class="ans">Answers: (a) 206.27 g/mol. (b) 9.70 × 10<sup>−4</sup> mol. (c) 5.84 × 10<sup>20</sup> molecules. (d) 7.59 × 10<sup>21</sup> C atoms. (e) 75.69% C.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>Each part 2: the setup with units that cancel (1); the answer with its unit and correct sig figs (1).</li>
+          <li>Sig figs: "200." has a decimal point, so three sig figs in (b), (c) and (d). Part (e) uses only molar masses, so four.</li></ul></div>
+        <span class="chk">Check: a fifth of a gram of a compound near 200 g/mol is about a thousandth of a mole, and (b) is just under that. Part (e) does not depend on the tablet at all: percent composition is a property of the formula.</span>
+        <span class="chk">If this one went wrong: reread <a href="2.html">2 · Atoms, isotopes, the mole</a> for the mole map, or <a href="6b.html">6B · Formulas and solutions</a> for percent composition.</span>
+      </div>
+    </article>
+  </div>
+
+  <h2 id="set-d">Set D</h2>
+  <div class="pset"><div class="psh"><b>Set D · problems 39 to 50</b><span>The longest chains are here, and four are free response. Treat the last two as exam questions: full setup, units on every line, sig figs at the end.</span></div>
+
+    <article class="p" id="mix1-39" data-text="C4H8" data-topic="empirical formula from percents + molar mass from gas density → molecular formula" data-src="new">
+      <div class="pq"><p>A gaseous hydrocarbon is 85.63% C and 14.37% H by mass. At 22 °C and 1.00 atm its density is 2.32 g/L. What is its molecular formula? Type it plainly, like C2H6.</p></div>
+      <div class="given"><b>Look-up data:</b> atomic masses C = 12.01, H = 1.008 g/mol; R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Two separate jobs. The percents give the empirical formula. The gas density gives the molar mass. Then put them together.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Molar mass from a gas density: M = dRT/P. Then divide M by the empirical formula mass.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Empirical formula. Take 100 g: 85.63 g C and 14.37 g H.</li></ol>
+        <div class="eq">85.63 <span class="x">g C</span> × <span class="fr"><span>1 mol C</span><span>12.01 <span class="x">g C</span></span></span> = 7.130 mol C<br>14.37 <span class="x">g H</span> × <span class="fr"><span>1 mol H</span><span>1.008 <span class="x">g H</span></span></span> = 14.26 mol H</div>
+        <ol class="wk" start="2"><li>Divide by the smaller: C 1, H 1.999. Empirical formula CH<sub>2</sub>, empirical mass 12.01 + 2(1.008) = 14.03 g/mol.</li>
+        <li>Molar mass from the gas data. T = 22 + 273.15 = 295.15 K.<span class="y">One liter of this gas has a mass of 2.32 g and, from PV = nRT, contains P/RT moles. Grams per liter divided by moles per liter is grams per mole: M = dRT/P.</span></li></ol>
+        <div class="eq">M = <span class="fr"><span>dRT</span><span>P</span></span> = <span class="fr"><span>2.32 g/<span class="x">L</span> × 0.08206 <span class="x">L</span>·<span class="x">atm</span>/mol·<span class="x">K</span> × 295.15 <span class="x">K</span></span><span>1.00 <span class="x">atm</span></span></span> = 56.2 g/mol</div>
+        <ol class="wk" start="4"><li>Multiple: 56.2 ÷ 14.03 = 4.01, which is 4 within the precision of the density. Multiply every subscript in CH<sub>2</sub> by 4.</li></ol>
+        <span class="ans">Answer: C<sub>4</sub>H<sub>8</sub></span>
+        <span class="chk">Check: C<sub>4</sub>H<sub>8</sub> has a molar mass of 56.10 g/mol, right at the measured 56.2. If you typed CH2 you stopped at the empirical formula: the percents alone can never give the molecular formula.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a> for empirical and molecular formulas, or <a href="8a.html">8A · Gas laws</a> for molar mass from gas density.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-40" data-ans="1.75" data-unit="kg" data-topic="mass-to-mass stoichiometry · write and balance the equation first · kg" data-src="new">
+      <div class="pq"><p>In a blast furnace, iron(III) oxide reacts with carbon monoxide to form iron metal and carbon dioxide. How many kilograms of iron can be made from 2.50 kg of iron(III) oxide? Write a balanced equation first.</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses iron(III) oxide = 159.70 g/mol; Fe = 55.85 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Formulas: Fe<sup>3+</sup> and O<sup>2−</sup> make Fe<sub>2</sub>O<sub>3</sub>. Unbalanced: Fe<sub>2</sub>O<sub>3</sub> + CO → Fe + CO<sub>2</sub>. Balance Fe first, then count oxygens.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The safe road is kg → g → mol → mol → g → kg. Molar mass is grams per mole, not kilograms per mole.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Balance: Fe<sub>2</sub>O<sub>3</sub>(s) + 3 CO(g) → 2 Fe(s) + 3 CO<sub>2</sub>(g).<span class="y">Two Fe on the left need 2 Fe on the right. Each CO takes one O away from the oxide to become CO<sub>2</sub>, and the oxide has three O to give, so 3 CO and 3 CO<sub>2</sub>. Oxygen count: 3 + 3 = 6 on the left, 6 on the right.</span></li>
+        <li>Road: kg Fe<sub>2</sub>O<sub>3</sub> → g → mol Fe<sub>2</sub>O<sub>3</sub> → mol Fe → g Fe → kg Fe. The mole ratio is 2 Fe per 1 Fe<sub>2</sub>O<sub>3</sub>.</li>
+        <li>2500 g is 15.65 mol Fe<sub>2</sub>O<sub>3</sub>, which gives 31.31 mol Fe, which is 1749 g.</li></ol>
+        <div class="eq">2.50 <span class="x">kg</span> × <span class="fr"><span>1000 <span class="x">g</span></span><span>1 <span class="x">kg</span></span></span> × <span class="fr"><span>1 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span><span>159.70 <span class="x">g Fe<sub>2</sub>O<sub>3</sub></span></span></span> × <span class="fr"><span>2 <span class="x">mol Fe</span></span><span>1 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span></span> × <span class="fr"><span>55.85 <span class="x">g Fe</span></span><span>1 <span class="x">mol Fe</span></span></span> × <span class="fr"><span>1 kg</span><span>1000 <span class="x">g</span></span></span> = 1.75 kg Fe</div>
+        <span class="ans">Answer: 1.75 kg of Fe</span>
+        <span class="chk">Check with percent composition: iron is 2(55.85) ÷ 159.70 = 69.94% of Fe<sub>2</sub>O<sub>3</sub> by mass, and 69.94% of 2.50 kg is 1.75 kg. If you got 0.874 kg you used a 1 : 1 ratio.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-41" data-topic="significant figures in a measurement chain · density · percent error" data-src="new">
+      <div class="pq"><p>A student determines the density of a liquid. The empty beaker has a mass of 48.213 g. The beaker with the liquid has a mass of 73.48 g. The liquid was delivered with a 25.0 mL pipet.</p>
+        <p>(a) <span class="pts">2 pts</span> What is the mass of the liquid, with the correct sig figs?</p>
+        <p>(b) <span class="pts">3 pts</span> What is the density of the liquid in g/mL, with the correct sig figs?</p>
+        <p>(c) <span class="pts">4 pts</span> The liquid is glacial acetic acid, accepted density 1.049 g/mL. Calculate the percent error. State how many sig figs it has and why.</p></div>
+      <div class="given"><b>Look-up data:</b> percent error = <span class="fr"><span>experimental − accepted</span><span>accepted</span></span> × 100%.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Subtraction rounds by decimal places. Division rounds by sig figs. Subtracting two numbers that are close together can leave very few sig figs.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> 73.48 g − 48.213 g = 25.267 g. The number 73.48 stops at the hundredths place, so the mass is 25.27 g (four sig figs).</p>
+        <p><b>(b)</b> Density = mass ÷ volume. Use the unrounded mass.</p>
+        <div class="eq">d = <span class="fr"><span>25.267 g</span><span>25.0 mL</span></span> = 1.0107 g/mL → 1.01 g/mL</div>
+        <p>Three sig figs, because 25.0 mL has three and the mass has four.</p>
+        <p><b>(c)</b> The experimental value goes first, so that a low result gives a negative error.</p>
+        <div class="eq"><span class="fr"><span>1.0107 − 1.049</span><span>1.049</span></span> × 100% = <span class="fr"><span>−0.0383</span><span>1.049</span></span> × 100% = −3.65% → −4%</div>
+        <p>One sig fig. The measured density, 1.01 g/mL, is only reliable to the hundredths place, so the difference 1.01 − 1.049 is only reliable to the hundredths place: −0.04, one sig fig. Dividing by 1.049 cannot add precision.<span class="y">A percent error is built on a subtraction of two nearly equal numbers, and that is where sig figs disappear. This is normal: an error is only known roughly.</span></p>
+        <span class="ans">Answers: (a) 25.27 g. (b) 1.01 g/mL. (c) −4%, one sig fig (the measured density is 4% low).</span>
+        <div class="spot"><b class="lab">Point breakdown · 9 pts</b><ul class="tight">
+          <li>(a) 2: subtraction shown (1); rounded to the hundredths place, 25.27 g (1).</li>
+          <li>(b) 3: mass ÷ volume (1); unit g/mL (1); three sig figs, 1.01 (1).</li>
+          <li>(c) 4: formula with experimental − accepted on top (1); negative sign kept (1); one sig fig with the decimal-place reason (1); −4% (1).</li></ul></div>
+        <span class="chk">Check: on your teacher's accuracy scale, an error between 1% and 5% counts as "very good". Reporting −3.65% would claim you know the error a hundred times better than you know the density.</span>
+        <span class="chk">If this one went wrong: reread <a href="1.html">1 · Measurement and matter</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-42" data-ans="245" data-unit="mL of water" data-topic="dilution · volume of water to add" data-src="new">
+      <div class="pq"><p>How many milliliters of water must be added to 35.0 mL of 6.00 M H<sub>2</sub>SO<sub>4</sub> to make a 0.750 M solution? Assume the volumes add.</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub> gives V<sub>2</sub>, the total volume of the final solution. The question asks for something slightly different.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>One solute, water added: dilution. Solve M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub> for the final volume.</li></ol>
+        <div class="eq">V<sub>2</sub> = <span class="fr"><span>M<sub>1</sub>V<sub>1</sub></span><span>M<sub>2</sub></span></span> = <span class="fr"><span>6.00 <span class="x">M</span> × 35.0 mL</span><span>0.750 <span class="x">M</span></span></span> = 280. mL</div>
+        <ol class="wk" start="2"><li>V<sub>2</sub> is the whole final solution, and 35.0 mL of it is the acid you started with. Water added = 280. mL − 35.0 mL = 245 mL.<span class="y">The dilution equation describes the solution before and after. It never mentions the water itself, so that takes one more step.</span></li></ol>
+        <span class="ans">Answer: 245 mL of water</span>
+        <span class="chk">Check: 6.00 M down to 0.750 M is an 8-fold dilution, so the final volume is 8 × 35.0 = 280. mL. Seven of the eight parts are water: 7 × 35.0 = 245 mL.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-43" data-ans="88.9" data-unit="% Zn by mass" data-topic="gas collected over water → moles → mass → percent purity" data-src="new">
+      <div class="pq"><p>A 0.285 g piece of impure zinc reacts completely with excess hydrochloric acid: Zn(s) + 2 HCl(aq) → ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g). The impurities do not react. The hydrogen is collected over water at 24 °C: 98.5 mL of gas at a total pressure of 751.4 torr. What is the mass percent of zinc in the sample?</p></div>
+      <div class="given"><b>Look-up data:</b> vapor pressure of water at 24 °C = 22.4 torr; molar mass Zn = 65.38 g/mol; R = 0.08206 L·atm/mol·K; 1 atm = 760 torr; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The collected gas is a mixture of H<sub>2</sub> and water vapor. Which pressure belongs to the H<sub>2</sub> alone?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>P, V and T of the dry H<sub>2</sub> → mol H<sub>2</sub> → mol Zn → g Zn → percent of the 0.285 g sample.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Dalton's law for the wet gas: P<sub>tot</sub> = P(H<sub>2</sub>) + P<sub>W</sub>, so P(H<sub>2</sub>) = 751.4 − 22.4 = 729.0 torr = 0.9592 atm.<span class="y">Gas bubbled through water is saturated with water vapor. Both gases fill the same 98.5 mL, but only the H<sub>2</sub> came from the zinc, so only its pressure goes into PV = nRT.</span></li>
+        <li>Moles of H<sub>2</sub>. V = 0.0985 L and T = 24 + 273.15 = 297.15 K.</li></ol>
+        <div class="eq">n = <span class="fr"><span>PV</span><span>RT</span></span> = <span class="fr"><span>0.9592 <span class="x">atm</span> × 0.0985 <span class="x">L</span></span><span>0.08206 <span class="x">L</span>·<span class="x">atm</span>/mol·<span class="x">K</span> × 297.15 <span class="x">K</span></span></span> = 3.875 × 10<sup>−3</sup> mol H<sub>2</sub></div>
+        <ol class="wk" start="3"><li>Stoichiometry back to the zinc that actually reacted, then percent of the sample.</li></ol>
+        <div class="eq">3.875 × 10<sup>−3</sup> <span class="x">mol H<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol Zn</span></span><span>1 <span class="x">mol H<sub>2</sub></span></span></span> × <span class="fr"><span>65.38 g Zn</span><span>1 <span class="x">mol Zn</span></span></span> = 0.2533 g Zn<br><span class="fr"><span>0.2533 <span class="x">g</span> Zn</span><span>0.285 <span class="x">g</span> sample</span></span> × 100% = 88.9%</div>
+        <span class="ans">Answer: 88.9% Zn</span>
+        <span class="chk">Check: less than 100%, as a purity must be. If you got 91.6% you used the total pressure and counted the water vapor as hydrogen.</span>
+        <span class="chk">If this one went wrong: reread <a href="8b.html">8B · Gas mixtures, reactions, KMT</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-44" data-text="P4O10" data-topic="empirical formula from a mass gain (conservation of mass) · molecular formula" data-src="new">
+      <div class="pq"><p>A 3.150 g sample of phosphorus burns completely in oxygen. The white solid product has a mass of 7.218 g and a molar mass of 283.9 g/mol. What is the molecular formula of the product? Type it plainly, like N2O5.</p></div>
+      <div class="given"><b>Look-up data:</b> atomic masses P = 30.97, O = 16.00 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The product contains all of the phosphorus plus the oxygen it picked up. Conservation of mass gives the grams of oxygen.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The mole ratio comes out 1 : 2.5. Double it. Then compare the empirical formula mass with 283.9.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Mass of oxygen in the product: 7.218 g − 3.150 g = 4.068 g O.<span class="y">Conservation of mass: the product weighs more than the phosphorus only because oxygen atoms joined it.</span></li>
+        <li>Moles of each element.</li></ol>
+        <div class="eq">3.150 <span class="x">g P</span> × <span class="fr"><span>1 mol P</span><span>30.97 <span class="x">g P</span></span></span> = 0.1017 mol P<br>4.068 <span class="x">g O</span> × <span class="fr"><span>1 mol O</span><span>16.00 <span class="x">g O</span></span></span> = 0.2543 mol O</div>
+        <ol class="wk" start="3"><li>Divide by the smaller: P 1, O 2.500. Multiply by 2: P<sub>2</sub>O<sub>5</sub>, empirical mass 2(30.97) + 5(16.00) = 141.94 g/mol.</li>
+        <li>283.9 ÷ 141.94 = 2.000, so double every subscript.</li></ol>
+        <span class="ans">Answer: P<sub>4</sub>O<sub>10</sub></span>
+        <span class="chk">Check: 4(30.97) + 10(16.00) = 283.88 g/mol, which matches. If you used the 7.218 g as the mass of oxygen, your ratio came out near 4.4 and made no sense: the 7.218 g is the whole product.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-45" data-topic="mass percent + density → molarity → titration volume (1 : 2)" data-src="new">
+      <div class="pq"><p>A bottle of sulfuric acid is labeled 24.0% H<sub>2</sub>SO<sub>4</sub> by mass, density 1.170 g/mL.</p>
+        <p>(a) <span class="pts">5 pts</span> Calculate the molarity of the acid.</p>
+        <p>(b) <span class="pts">5 pts</span> Write the balanced equation for the neutralization of H<sub>2</sub>SO<sub>4</sub> by KOH, and calculate the volume of this acid, in mL, needed to neutralize 35.0 mL of 0.850 M KOH.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass H<sub>2</sub>SO<sub>4</sub> = 98.09 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>For (a), take exactly 1 L of the acid. The density gives its mass. The percent gives how much of that mass is H<sub>2</sub>SO<sub>4</sub>.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>For (b), start from the solution you know fully (the KOH), go to moles, cross with the mole ratio, then use your molarity from (a) upside down.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Wanted: mol H<sub>2</sub>SO<sub>4</sub> per L of solution. Take 1 L = 1000 mL of solution. Density turns it into 1170 g of solution. The percent keeps the 24.0 g in every 100 g that is H<sub>2</sub>SO<sub>4</sub>: 280.8 g. Molar mass turns that into moles.<span class="y">Density belongs to the solution and connects its volume to its mass. The mass percent connects the mass of solution to the mass of solute. Neither one alone reaches moles per liter.</span></p>
+        <div class="eq"><span class="fr"><span>1.170 <span class="x">g soln</span></span><span>1 <span class="x">mL soln</span></span></span> × <span class="fr"><span>1000 <span class="x">mL soln</span></span><span>1 L soln</span></span> × <span class="fr"><span>24.0 <span class="x">g H<sub>2</sub>SO<sub>4</sub></span></span><span>100 <span class="x">g soln</span></span></span> × <span class="fr"><span>1 mol H<sub>2</sub>SO<sub>4</sub></span><span>98.09 <span class="x">g H<sub>2</sub>SO<sub>4</sub></span></span></span> = 2.86 mol/L</div>
+        <p><b>(b)</b> H<sub>2</sub>SO<sub>4</sub>(aq) + 2 KOH(aq) → K<sub>2</sub>SO<sub>4</sub>(aq) + 2 H<sub>2</sub>O(l). Road: mL KOH → mol KOH → mol H<sub>2</sub>SO<sub>4</sub> → mL of acid. Carry the unrounded 2.863 M.</p>
+        <div class="eq">35.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.850 <span class="x">mol KOH</span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 <span class="x">mol H<sub>2</sub>SO<sub>4</sub></span></span><span>2 <span class="x">mol KOH</span></span></span> × <span class="fr"><span>1 <span class="x">L acid</span></span><span>2.863 <span class="x">mol H<sub>2</sub>SO<sub>4</sub></span></span></span> × <span class="fr"><span>1000 mL</span><span>1 <span class="x">L</span></span></span> = 5.20 mL</div>
+        <p>That is 0.02975 mol KOH and 0.0149 mol H<sub>2</sub>SO<sub>4</sub>.</p>
+        <span class="ans">Answers: (a) 2.86 M. (b) H<sub>2</sub>SO<sub>4</sub> + 2 KOH → K<sub>2</sub>SO<sub>4</sub> + 2 H<sub>2</sub>O; 5.20 mL of the acid.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 5: a stated sample, 1 L or 100 g (1); density used on the solution (1); percent used to get g H<sub>2</sub>SO<sub>4</sub> (1); molar mass to moles (1); 2.86 M with unit and three sig figs (1).</li>
+          <li>(b) 5: balanced equation (1); mol KOH from M × V in liters (1); 1 : 2 ratio the right way up (1); molarity from (a) used to get volume (1); 5.20 mL (1).</li></ul></div>
+        <span class="chk">Check (a): the 100 g route gives the same answer. 100 g of solution holds 24.0 g = 0.2447 mol of H<sub>2</sub>SO<sub>4</sub> and has a volume of 100 ÷ 1.170 = 85.47 mL, and 0.2447 mol ÷ 0.08547 L = 2.86 M. Check (b): if you got 20.8 mL you used the ratio upside down, and if you got 10.4 mL you treated it as 1 : 1.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a> for percent to molarity, or <a href="7b.html">7B · Stoichiometry</a> for titration.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-46" data-ans="1.34" data-unit="g" data-topic="STP · molar volume 22.4 L/mol · liters to grams" data-src="new">
+      <div class="pq"><p>What mass of argon gas fills a 750. mL bulb at STP?</p></div>
+      <div class="given"><b>Look-up data:</b> STP is 0 °C and 1 atm; at STP 1 mol of gas occupies 22.4 L; molar mass Ar = 39.95 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>At STP, and only at STP, 1 mol of any ideal gas takes up 22.4 L. That is a conversion factor between liters and moles.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Road: mL → L → mol (molar volume at STP) → g (molar mass).<span class="y">22.4 L/mol is just PV = nRT already worked out for 1 mol at 273.15 K and 1 atm. Because the conditions are STP you may use it as a shortcut.</span></li></ol>
+        <div class="eq">750. <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>22.4 <span class="x">L</span></span></span> × <span class="fr"><span>39.95 g</span><span>1 <span class="x">mol</span></span></span> = 1.34 g</div>
+        <span class="ans">Answer: 1.34 g</span>
+        <span class="chk">Check with PV = nRT: n = (1 atm × 0.750 L) ÷ (0.08206 L·atm/mol·K × 273.15 K) = 0.03346 mol, and 0.03346 mol × 39.95 g/mol = 1.34 g. Same answer, as it must be.</span>
+        <span class="chk">If this one went wrong: reread <a href="8a.html">8A · Gas laws</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-47" data-ans="0.624" data-unit="M sulfate" data-topic="molarity from grams and volume · ion concentration" data-src="new">
+      <div class="pq"><p>17.8 g of aluminum sulfate, Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, is dissolved in enough water to make 250.0 mL of solution. What is the molarity of sulfate ions in the solution?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> = 342.17 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Find the molarity of the compound first. Then write how one formula unit breaks apart in water.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Molarity of the compound: 17.8 g × (1 mol / 342.17 g) = 0.05202 mol, in 0.2500 L, is 0.2081 M Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.</li>
+        <li>Dissociation: Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>(aq) → 2 Al<sup>3+</sup>(aq) + 3 SO<sub>4</sub><sup>2−</sup>(aq). Three sulfate ions per formula unit.<span class="y">The subscript outside the parentheses counts whole sulfate ions. The 4 inside belongs to the ion itself and does not split off.</span></li>
+        <li>[SO<sub>4</sub><sup>2−</sup>] = 3 × 0.2081 M = 0.624 M.</li></ol>
+        <div class="eq"><span class="fr"><span>17.8 <span class="x">g</span></span><span>0.2500 L</span></span> × <span class="fr"><span>1 <span class="x">mol Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span></span><span>342.17 <span class="x">g</span></span></span> × <span class="fr"><span>3 mol SO<sub>4</sub><sup>2−</sup></span><span>1 <span class="x">mol Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span></span></span> = 0.624 mol SO<sub>4</sub><sup>2−</sup>/L</div>
+        <span class="ans">Answer: 0.624 M SO<sub>4</sub><sup>2−</sup></span>
+        <span class="chk">Check: [Al<sup>3+</sup>] is 2 × 0.2081 = 0.416 M. Charges balance: 0.416 × 3 = 1.25 of positive charge and 0.624 × 2 = 1.25 of negative charge per liter. If you got 0.208 M you reported the compound, not the ion.</span>
+        <span class="chk">If this one went wrong: reread <a href="6b.html">6B · Formulas and solutions</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-48" data-ans="76.4" data-unit="s" data-topic="Graham's law · effusion times" data-src="new">
+      <div class="pq"><p>A sample of nitrogen gas, N<sub>2</sub>, takes 48.0 s to effuse through a pinhole. How long will it take the same number of moles of chlorine gas, Cl<sub>2</sub>, to effuse through the same pinhole under the same conditions?</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses N<sub>2</sub> = 28.02 g/mol; Cl<sub>2</sub> = 70.90 g/mol; Graham's law: rate<sub>A</sub> / rate<sub>B</sub> = √(M<sub>B</sub> / M<sub>A</sub>).</div>
+      <details class="hint"><summary>Hint 1</summary><div>Rate is amount per time. For the same amount, the slower gas takes the longer time, so the ratio of times is the ratio of rates turned upside down.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Predict first: Cl<sub>2</sub> is heavier, so it is slower, so it takes longer. The answer must be more than 48.0 s.</li>
+        <li>Graham's law is written for rates. Rate = amount ÷ time, so for equal amounts time<sub>Cl2</sub> / time<sub>N2</sub> = rate<sub>N2</sub> / rate<sub>Cl2</sub> = √(M<sub>Cl2</sub> / M<sub>N2</sub>).<span class="y">Time and rate are inversely related. That flips the ratio once, so for times the heavier gas ends up on top on both sides.</span></li>
+        <li>√(70.90 / 28.02) = √2.530 = 1.591.</li>
+        <li>time = 48.0 s × 1.591 = 76.4 s.</li></ol>
+        <div class="eq">time(Cl<sub>2</sub>) = time(N<sub>2</sub>) × √(<span class="fr"><span>M(Cl<sub>2</sub>)</span><span>M(N<sub>2</sub>)</span></span>) = 48.0 s × √(<span class="fr"><span>70.90 <span class="x">g/mol</span></span><span>28.02 <span class="x">g/mol</span></span></span>) = 76.4 s</div>
+        <span class="ans">Answer: 76.4 s</span>
+        <span class="chk">Check: longer than 48.0 s, as predicted. If you got 30.2 s you made the heavier gas faster. If you got 121 s you forgot the square root.</span>
+        <span class="chk">If this one went wrong: reread <a href="8b.html">8B · Gas mixtures, reactions, KMT</a>.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-49" data-topic="limiting reactant between two solutions → gas collected over water" data-src="new">
+      <div class="pq"><p>Nitrogen gas can be made in the lab by warming a mixture of two solutions: NH<sub>4</sub>Cl(aq) + NaNO<sub>2</sub>(aq) → N<sub>2</sub>(g) + NaCl(aq) + 2 H<sub>2</sub>O(l). A student mixes 50.0 mL of 1.20 M NH<sub>4</sub>Cl with 35.0 mL of 1.50 M NaNO<sub>2</sub> and collects the N<sub>2</sub> over water at 23 °C. The total pressure in the collection vessel is 748 torr.</p>
+        <p>(a) <span class="pts">3 pts</span> Which reactant is limiting? Show the comparison.</p>
+        <p>(b) <span class="pts">2 pts</span> What is the partial pressure of N<sub>2</sub> in the vessel, in atm?</p>
+        <p>(c) <span class="pts">4 pts</span> What volume of gas is collected, in liters?</p>
+        <p>(d) <span class="pts">1 pt</span> How many moles of the excess reactant remain?</p></div>
+      <div class="given"><b>Look-up data:</b> vapor pressure of water at 23 °C = 21.1 torr; R = 0.08206 L·atm/mol·K; 1 atm = 760 torr; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Each solution gives moles from M × V, with V in liters. The ratio is 1 : 1, so here the moles can be compared directly.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The N<sub>2</sub> shares the vessel with water vapor. Use the pressure of the N<sub>2</sub> alone in PV = nRT.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> Two reactant amounts, so find the limiting one. Each is a solution, so moles come from molarity × liters.</p>
+        <div class="eq">50.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>1.20 mol NH<sub>4</sub>Cl</span><span>1 <span class="x">L</span></span></span> = 0.0600 mol NH<sub>4</sub>Cl<br>35.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>1.50 mol NaNO<sub>2</sub></span><span>1 <span class="x">L</span></span></span> = 0.0525 mol NaNO<sub>2</sub></div>
+        <p>The equation uses them 1 : 1 and makes 1 N<sub>2</sub> from each pair, so NH<sub>4</sub>Cl could make 0.0600 mol N<sub>2</sub> and NaNO<sub>2</sub> could make 0.0525 mol N<sub>2</sub>. NaNO<sub>2</sub> is limiting.<span class="y">The larger volume and the larger molarity are on different solutions, so neither number alone settles it. Only moles do.</span></p>
+        <p><b>(b)</b> Dalton's law for a gas collected over water: P<sub>tot</sub> = P(N<sub>2</sub>) + P<sub>W</sub>.</p>
+        <div class="eq">P(N<sub>2</sub>) = 748 torr − 21.1 torr = 726.9 torr<br>726.9 <span class="x">torr</span> × <span class="fr"><span>1 atm</span><span>760 <span class="x">torr</span></span></span> = 0.956 atm</div>
+        <p><b>(c)</b> One gas at one set of conditions: V = nRT/P, with n = 0.0525 mol N<sub>2</sub>, T = 23 + 273.15 = 296.15 K, and the pressure of the dry N<sub>2</sub> (unrounded, 0.9564 atm).</p>
+        <div class="eq">V = <span class="fr"><span>nRT</span><span>P</span></span> = <span class="fr"><span>0.0525 <span class="x">mol</span> × 0.08206 L·<span class="x">atm</span>/<span class="x">mol</span>·<span class="x">K</span> × 296.15 <span class="x">K</span></span><span>0.9564 <span class="x">atm</span></span></span> = 1.33 L</div>
+        <p><b>(d)</b> NH<sub>4</sub>Cl left = 0.0600 mol − 0.0525 mol = 0.0075 mol.</p>
+        <span class="ans">Answers: (a) NaNO<sub>2</sub> is limiting. (b) 0.956 atm. (c) 1.33 L. (d) 0.0075 mol NH<sub>4</sub>Cl.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 3: moles of each reactant from M × V in liters (2); NaNO<sub>2</sub> named with the comparison (1).</li>
+          <li>(b) 2: water vapor subtracted (1); converted to atm, 0.956 atm (1).</li>
+          <li>(c) 4: n taken from the limiting reactant (1); kelvin (1); the N<sub>2</sub> pressure, not the total, in PV = nRT (1); 1.33 L (1).</li>
+          <li>(d) 1: 0.0075 mol. The subtraction is good to the fourth decimal place, so two sig figs.</li></ul></div>
+        <span class="chk">Check: 0.0525 mol near room conditions, at about 24 L per mole, is about 1.3 L. Using the total 748 torr would give 1.30 L. The difference is small, and it still costs the point.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a> for limiting reactant, or <a href="8b.html">8B · Gas mixtures, reactions, KMT</a> for gases collected over water.</span>
+      </div>
+    </article>
+
+    <article class="p" id="mix1-50" data-topic="combustion analysis of a hydrocarbon + molar mass from vapor data → molecular formula" data-src="new">
+      <div class="pq"><p>Mesitylene is a liquid hydrocarbon: it contains only carbon and hydrogen. Burning a 0.6000 g sample completely gives 1.977 g of CO<sub>2</sub> and 0.5396 g of H<sub>2</sub>O. In a second experiment, 0.2750 g of mesitylene is vaporized, and the vapor occupies 90.5 mL at 200. °C and 0.980 atm.</p>
+        <p>(a) <span class="pts">5 pts</span> Determine the empirical formula.</p>
+        <p>(b) <span class="pts">3 pts</span> Determine the molar mass from the vapor data.</p>
+        <p>(c) <span class="pts">2 pts</span> Determine the molecular formula.</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses CO<sub>2</sub> = 44.01 g/mol; H<sub>2</sub>O = 18.02 g/mol; C = 12.01, H = 1.008 g/mol; R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint 1</summary><div>(a) Moles of C from the CO<sub>2</sub>, moles of H from the H<sub>2</sub>O (two H per water). The H : C ratio comes out near 1.33, which is not a whole number yet.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>(b) PV = nRT gives the moles of vapor in the 90.5 mL. Molar mass is grams divided by moles.</div></details>
+      <div class="sol">
+        <p><b>(a)</b> All the C is in the CO<sub>2</sub> and all the H is in the H<sub>2</sub>O.</p>
+        <div class="eq">1.977 <span class="x">g CO<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol CO<sub>2</sub></span></span><span>44.01 <span class="x">g CO<sub>2</sub></span></span></span> × <span class="fr"><span>1 mol C</span><span>1 <span class="x">mol CO<sub>2</sub></span></span></span> = 0.04492 mol C<br>0.5396 <span class="x">g H<sub>2</sub>O</span> × <span class="fr"><span>1 <span class="x">mol H<sub>2</sub>O</span></span><span>18.02 <span class="x">g H<sub>2</sub>O</span></span></span> × <span class="fr"><span>2 mol H</span><span>1 <span class="x">mol H<sub>2</sub>O</span></span></span> = 0.05989 mol H</div>
+        <p>Divide by the smaller: C 1, H 1.333. That is 4/3, so multiply both by 3: C 3, H 4. Empirical formula C<sub>3</sub>H<sub>4</sub>.<span class="y">The data are good to four sig figs, so 1.333 is really one and a third. It cannot be rounded to 1.</span></p>
+        <p><b>(b)</b> Moles of vapor from PV = nRT, with V = 0.0905 L and T = 200. + 273.15 = 473.15 K. Then molar mass = grams ÷ moles.</p>
+        <div class="eq">n = <span class="fr"><span>PV</span><span>RT</span></span> = <span class="fr"><span>0.980 <span class="x">atm</span> × 0.0905 <span class="x">L</span></span><span>0.08206 <span class="x">L</span>·<span class="x">atm</span>/mol·<span class="x">K</span> × 473.15 <span class="x">K</span></span></span> = 2.284 × 10<sup>−3</sup> mol<br>M = <span class="fr"><span>0.2750 g</span><span>2.284 × 10<sup>−3</sup> mol</span></span> = 120. g/mol</div>
+        <p><b>(c)</b> Empirical formula mass of C<sub>3</sub>H<sub>4</sub>: 3(12.01) + 4(1.008) = 40.06 g/mol. 120. ÷ 40.06 = 3.01, which is 3. Triple every subscript: C<sub>9</sub>H<sub>12</sub>.</p>
+        <span class="ans">Answers: (a) C<sub>3</sub>H<sub>4</sub>. (b) 120. g/mol. (c) C<sub>9</sub>H<sub>12</sub>.</span>
+        <div class="spot"><b class="lab">Point breakdown · 10 pts</b><ul class="tight">
+          <li>(a) 5: mol C from CO<sub>2</sub> (1); mol H from H<sub>2</sub>O with the factor of 2 (1); ratio by dividing by the smaller (1); × 3 to clear the third (1); C<sub>3</sub>H<sub>4</sub> (1).</li>
+          <li>(b) 3: mL → L and °C → K (1); n from PV = nRT, or M = mRT/PV in one step (1); 120. g/mol with three sig figs (1).</li>
+          <li>(c) 2: molar mass ÷ empirical mass ≈ 3 shown (1); C<sub>9</sub>H<sub>12</sub> (1).</li></ul></div>
+        <span class="chk">Check (a): 0.04492 mol C is 0.5395 g and 0.05989 mol H is 0.0604 g. Together 0.5999 g, the whole 0.6000 g sample, which confirms there is no third element. Check (c): C<sub>9</sub>H<sub>12</sub> is 120.19 g/mol, right at the measured value.</span>
+        <span class="chk">If this one went wrong: reread <a href="7b.html">7B · Stoichiometry</a> for combustion analysis, or <a href="8a.html">8A · Gas laws</a> for molar mass from PV = nRT.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>Wanted, given, road, one line of fractions, then the calculator. When a problem goes wrong, ask first whether the road was wrong or the arithmetic was. A wrong road means reread the lesson. Wrong arithmetic means slow down.</div>
+
+  <h2 id="results">Your results on this page</h2>
+  <div class="summary" id="summary" aria-live="polite"></div>
+</main></div>
+<script src="pages.js"></script><script src="app.js"></script>
+</body></html>

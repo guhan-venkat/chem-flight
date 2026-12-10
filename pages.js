@@ -28,4 +28,4 @@ window.PAGES = [
   ["data.html", "Data sheet"]
 ];
 
-window.NOTREADY=["9b.html", "9c.html", "9d.html", "9mix.html", "1.html", "2.html", "6b.html", "7a.html", "8a.html", "8b.html", "3a.html", "3b.html", "4a.html", "4b.html", "5.html", "mix1.html", "mix2.html", "restart.html", "mock1.html", "mock2.html"];
+window.NOTREADY=["9b.html", "9mix.html", "1.html", "6b.html", "8b.html", "3a.html", "3b.html", "4a.html", "4b.html", "5.html", "mix2.html", "restart.html", "mock1.html", "mock2.html"];

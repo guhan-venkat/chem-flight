@@ -1,1 +1,1444 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>9C · First law, work, enthalpy</title><link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="9c"><div class="wrap"><main class="sheet"><span class="eyebrow">Not ready yet</span><h1>9C · First law, work, enthalpy</h1><div class="trap">This page is still being written and checked. It will appear here in a later version; reload the home page on Wi-Fi to get it.</div></main></div><script src="pages.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>9C · First law, work, enthalpy</title>
+<link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="9c">
+<div class="wrap"><main class="sheet">
+  <span class="eyebrow">Chapter 9 · Thermochemistry · part 3 of 4</span>
+  <h1>First law, work, enthalpy</h1>
+  <p class="lede">After this page you can follow every joule that crosses the boundary of a system, as heat or as work, with the right sign. You can say exactly what ΔE and ΔH are and why a coffee cup measures one and a bomb calorimeter the other. And you can use the ΔH written beside an equation to get the heat for any amount of any substance in it.</p>
+  <nav class="toc"><a href="#first-law">1 · First law: ΔE = q + w</a><a href="#pv-work">2 · PV work: w = −PΔV</a><a href="#state">3 · State functions</a><a href="#enthalpy">4 · Enthalpy: ΔH = q<sub>p</sub></a><a href="#thermo-eq">5 · Thermochemical equations</a><a href="#stoich">6 · Stoichiometry with ΔH</a><a href="#results">Results</a></nav>
+
+  <div class="spot"><b class="lab">Where this page sits</b>Pages 9A and 9B measured heat with <span class="m">q = mcΔT</span> and calorimeters. This page asks the question underneath: heat is a change <i>of what</i>? The answer is two bookkeeping quantities, internal energy (E) and enthalpy (H). Page 9D then uses enthalpy to predict ΔH for reactions nobody measured. On her formula sheet you get the equations and constants. What the exam grades is whether you can pick the signs, set up the units and explain what the symbols mean.</div>
+
+  <!-- ============================================================ FAMILY 1 -->
+  <h2 id="first-law">1 · Internal energy and the first law: ΔE = q + w</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Getting it wrong is fine and makes the section stick. Then read on either way.</span></div>
+    <article class="p" id="9c-01" data-ans="-765" data-unit="J" data-tol="1" data-topic="first law · find ΔE, mixed units" data-src="new">
+      <div class="pq"><p>A system releases 1.250 kJ of heat to its surroundings while 485 J of work is done on it. What is the change in internal energy of the system, in J? Give the sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Two things to settle before any arithmetic: is each energy entering or leaving the system, and are both in the same unit?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Heat is released, so it leaves the system: q = −1.250 kJ = −1250 J.<span class="y">Energy leaving the system is negative. Convert to J so both terms match.</span></li>
+        <li>Work is done on the system, so energy enters: w = +485 J.<span class="y">Energy entering the system is positive.</span></li>
+        <li>ΔE = q + w = (−1250 J) + (+485 J) = −765 J.</li></ol>
+        <div class="eq">ΔE = q + w = (−1250 J) + (+485 J) = −765 J</div>
+        <span class="ans">Answer: ΔE = −765 J</span><span class="chk">Check: more energy left (1250 J) than came in (485 J), so the system ends up lower. Negative makes sense.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">A system's internal energy changes in only two ways: energy crosses its boundary as heat, or energy crosses as work. Add the two, counting energy coming in as positive and energy going out as negative, and you have ΔE.</div>
+
+  <div class="going"><b class="lab">What is going on</b><div class="tql">
+    <p><b>System and surroundings.</b> The system is the piece of the universe you chose to watch: the reacting chemicals, or the gas inside a cylinder. The surroundings are everything else: the water, the cup, the air, you.</p>
+    <p><b>Internal energy (E, also written U).</b> Add up the energy of every particle in the system. That means the kinetic energy of all the molecules flying around, spinning and vibrating, plus the potential energy stored in every attraction: the bonds inside the molecules and the pulls between neighbouring molecules. The grand total is the internal energy. Your teacher writes it as E on some slides and U on others. They are the same thing, and her one worked solution starts with ΔE and ends with ΔU.</p>
+    <p>Nobody can measure the total, because that would mean counting every particle's energy. What you can measure is how much it changes: <span class="m">ΔE = E<sub>final</sub> − E<sub>initial</sub></span>.</p>
+    <p><b>Heat (q)</b> is energy that crosses the boundary because the two sides are at different temperatures. At the particle level it is random: fast molecules on the hot side bump into slow molecules on the cold side and hand over kinetic energy, one messy collision at a time.</p>
+    <p><b>Work (w)</b> is energy that crosses the boundary because a force moves something through a distance. At the particle level it is organised: all the gas molecules hitting a piston push it the same way, so the whole piston moves. In this course the only work is a gas pushing or being pushed (section 2).</p>
+    <p><b>Neither heat nor work is something a system has.</b> A system has internal energy. Heat and work are the names for energy while it is on its way across the boundary. Think of a bank account: E is the balance, and q and w are two kinds of transfer, say cash and cheque. You can ask how much came in by cheque today. You cannot look at the balance and ask how much of it "is cheque".</p>
+    <p><b>Why the equation is a plain sum.</b> Energy cannot be created or destroyed (the conservation law from page 9A, which her slide also calls the first law). So if the system's energy went up by 100 J, exactly 100 J must have crossed the boundary coming in. There are only two ways across, so <span class="m">ΔE = q + w</span>. Whatever the system gains, the surroundings lose: <span class="m">ΔE<sub>surroundings</sub> = −ΔE<sub>system</sub></span>.</p></div></div>
+
+  <div class="eq big">ΔE = q + w</div>
+
+  <div class="fig" id="f-signs"><img src="img/9c-signlist.jpg" alt="Her slide: q greater than 0 heat absorbed by system, q less than 0 heat given off by system, w greater than 0 work done on the system, w less than 0 work done by the system"><img src="img/9c-signs.jpg" alt="Her slide figure: a green oval labelled System inside a box labelled Surroundings, with arrows q in and w on entering, q out and w by leaving, and delta U equals q plus w"><div class="cap">Her sign slide. Arrows that enter the system (q<sub>in</sub>, w<sub>on</sub>) make ΔU &gt; 0. Arrows that leave (q<sub>out</sub>, w<sub>by</sub>) make ΔU &lt; 0. Her figure says U and her text says E: same quantity.</div></div>
+
+  <div class="fig" id="f-box"><svg viewBox="0 0 520 240" role="img" aria-label="System box inside surroundings with four arrows: heat in is positive q, heat out is negative q, work on is positive w, work by is negative w">
+    <rect x="8" y="8" width="504" height="224" class="s-ink"/><text x="20" y="30" class="t-muted">SURROUNDINGS (everything else)</text>
+    <rect x="186" y="70" width="148" height="110" class="s-ink f-blue"/><text x="260" y="118" text-anchor="middle" class="t-b">SYSTEM</text><text x="260" y="140" text-anchor="middle">ΔE = q + w</text>
+    <line x1="40" y1="100" x2="172" y2="100" class="s-teal"/><polygon points="184,100 170,93 170,107" fill="var(--teal)"/><text x="24" y="88" class="t-teal t-b">q &gt; 0: heat in</text>
+    <line x1="182" y1="158" x2="52" y2="158" class="s-amber"/><polygon points="40,158 54,151 54,165" fill="var(--amber)"/><text x="24" y="182" class="t-amber t-b">q &lt; 0: heat out</text>
+    <line x1="480" y1="100" x2="348" y2="100" class="s-teal"/><polygon points="336,100 350,93 350,107" fill="var(--teal)"/><text x="368" y="88" class="t-teal t-b">w &gt; 0: work ON</text>
+    <line x1="338" y1="158" x2="468" y2="158" class="s-amber"/><polygon points="480,158 466,151 466,165" fill="var(--amber)"/><text x="368" y="182" class="t-amber t-b">w &lt; 0: work BY</text>
+    <text x="260" y="216" text-anchor="middle">in = + (E goes up)    out = − (E goes down)</text>
+  </svg><div class="cap">The whole sign convention is one rule: stand inside the system. Energy arriving is positive. Energy leaving is negative. It does not matter whether it travels as heat or as work.</div></div>
+
+  <div class="says">ΔE<sub>system</sub> = q<sub>system</sub> + w<sub>system</sub>. "q<sub>system</sub> = heat transferred <i>to or from the system</i>; w<sub>system</sub> = work done <i>on or by the system</i>." In her red box: "Always consider energy flow from the point of view of the SYSTEM."</div>
+
+  <h3>The phrase book: every wording, turned into a sign</h3>
+  <p>Problems almost never hand you a signed number. They describe what happened in words, and the sign is your job. These are the wordings to expect.</p>
+  <div class="tw"><table class="t">
+    <tr><th class="l">The problem says</th><th>Write</th><th class="l">Because</th></tr>
+    <tr><td class="l">absorbs heat · gains heat · heat is added · is heated · heat flows in · endothermic</td><td>q = +</td><td class="l">heat enters the system</td></tr>
+    <tr><td class="l">releases heat · gives off heat · loses heat · evolves heat · is cooled · heat flows out · exothermic</td><td>q = −</td><td class="l">heat leaves the system</td></tr>
+    <tr><td class="l">work is done ON the system · is compressed · the surroundings do work on it · is squeezed</td><td>w = +</td><td class="l">the push puts energy into the system</td></tr>
+    <tr><td class="l">does work · work is done BY the system · does work on the surroundings · expands · pushes a piston out</td><td>w = −</td><td class="l">the system spends its own energy pushing</td></tr>
+    <tr><td class="l">the surroundings lose 50 J of heat</td><td>q = +50 J</td><td class="l">what the surroundings lose, the system gains</td></tr>
+    <tr><td class="l">the surroundings gain 50 J of heat</td><td>q = −50 J</td><td class="l">it came out of the system</td></tr>
+    <tr><td class="l">insulated · no heat exchanged</td><td>q = 0</td><td class="l">nothing crosses as heat</td></tr>
+    <tr><td class="l">rigid, sealed container · constant volume</td><td>w = 0</td><td class="l">nothing moves, so no work (section 2)</td></tr>
+    <tr><td class="l">internal energy increases by · rises by</td><td>ΔE = +</td><td class="l">final is higher than initial</td></tr>
+    <tr><td class="l">internal energy decreases by · falls by · drops by</td><td>ΔE = −</td><td class="l">final is lower than initial</td></tr>
+  </table></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Name the system.</b> Write one word for it at the top ("gas", "reaction mixture"). Every sign that follows is from its point of view.</li>
+    <li><b>Translate each phrase into a signed quantity.</b> Write <span class="m">q = (sign)(number)(unit)</span> and <span class="m">w = (sign)(number)(unit)</span> on separate lines, with the reason in two or three words, the way her worked slide does ("Work is done by the system: −").</li>
+    <li><b>Make the units match.</b> If one number is in kJ and the other in J, convert before you add. She converts kJ to J.</li>
+    <li><b>Write the law, then substitute with the signed numbers in parentheses.</b> <span class="m">ΔE = q + w = (+888 J) + (−7020 J)</span>.</li>
+    <li><b>If ΔE is the given and q or w is the unknown,</b> rearrange first: <span class="m">q = ΔE − w</span> or <span class="m">w = ΔE − q</span>. Then substitute with parentheses, because you will be subtracting negative numbers.</li>
+    <li><b>Read the answer back in words.</b> "ΔE = −6132 J: the system finished with 6132 J less energy than it started with."</li></ol></div>
+
+  <div class="why">The parentheses are what stop sign errors. <span class="m">215 − (−342)</span> written out is obviously 557. Done in your head it turns into 215 − 342 half the time. And the units must match because you are adding amounts of the same thing: 7.02 kJ + 888 J is not 895 of anything.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Find ΔE from a description in words</b><span>Spot it: two energies described with verbs ("does", "absorbs"), often one in kJ and one in J, and "what is the change in internal energy".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (the one she solved)</span>What is the change in internal energy of a system that does 7.02 kJ of work and absorbs 888 J of heat?</span>
+        <ol class="wk"><li>Write the law: ΔE = q + w.<span class="y">Her solution starts with the formula on its own line.</span></li>
+        <li>"Does work": work is done by the system, so w is negative. w = −7.02 kJ.<span class="y">The system spent 7.02 kJ of its own energy pushing on the surroundings.</span></li>
+        <li>"Absorbs heat": heat is absorbed by the system, so q is positive. q = +888 J.<span class="y">Heat entered the system.</span></li>
+        <li>Convert so the units match: 7.02 kJ × (1000 J / 1 kJ) = 7020 J, so w = −7020 J.<span class="y">You cannot add kJ to J.</span></li>
+        <li>Substitute with signs in parentheses: ΔU = 888 J + (−7020 J) = −6132 J.</li></ol>
+        <div class="eq">ΔU = q + w = 888 J + (−7020 J) = −6132 J</div>
+        <span class="ans">Answer: ΔE = −6132 J (about −6.13 kJ)</span><span class="chk">Check: 7020 J went out and only 888 J came in, so the system must end lower: negative. Sig figs: her slide stops at −6132 J. By the Chapter 1 addition rule, 7.02 kJ is only known to the nearest 10 J, so the strictly rounded answer is −6130 J, which is −6.13 kJ. Show the −6132 line the way she does, then round if she asks for sig figs.</span></div>
+      <div class="fig" id="f-acct"><svg viewBox="0 0 520 150" role="img" aria-label="Her problem as an energy account: 888 joules of heat enter the system, 7020 joules of work leave, net change minus 6132 joules">
+        <rect x="186" y="30" width="148" height="90" class="s-ink f-blue"/><text x="260" y="68" text-anchor="middle" class="t-b">SYSTEM</text><text x="260" y="90" text-anchor="middle">ΔE = −6132 J</text>
+        <line x1="40" y1="75" x2="172" y2="75" class="s-teal"/><polygon points="184,75 170,68 170,82" fill="var(--teal)"/><text x="30" y="60" class="t-teal t-b">heat in</text><text x="30" y="100" class="t-teal t-b">q = +888 J</text>
+        <line x1="338" y1="75" x2="468" y2="75" class="s-amber"/><polygon points="480,75 466,68 466,82" fill="var(--amber)"/><text x="372" y="60" class="t-amber t-b">work out</text><text x="372" y="100" class="t-amber t-b">w = −7020 J</text>
+      </svg><div class="cap">Her problem as a picture. A small deposit and a big withdrawal: the balance drops by the difference.</div></div></div>
+
+    <div class="type"><b>ΔE is given: solve for q</b><span>Spot it: the problem tells you how much the internal energy changed and what the work was, then asks "how much heat" and often "absorbed or released?".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>The internal energy of a gas increases by 215 J while the gas does 342 J of work on its surroundings. How much heat was transferred, and in which direction?</span>
+        <ol class="wk"><li>Translate: ΔE = +215 J ("increases"). w = −342 J ("does work").</li>
+        <li>Rearrange the law for q: q = ΔE − w.<span class="y">Subtract w from both sides of ΔE = q + w.</span></li>
+        <li>Substitute with parentheses: q = (+215 J) − (−342 J) = +557 J.<span class="y">Subtracting a negative adds.</span></li>
+        <li>Read the sign: q is positive, so the gas absorbed 557 J of heat.</li></ol>
+        <span class="ans">Answer: q = +557 J (557 J absorbed)</span><span class="chk">Check with the story: the gas spent 342 J on work and still ended 215 J richer. So it must have taken in 342 + 215 = 557 J as heat.</span></div></div>
+
+    <div class="type"><b>ΔE is given: solve for w</b><span>Spot it: ΔE and the heat are described, and the question is "how much work" and "done on or by the system?".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A system's internal energy decreases by 1.840 kJ during a process in which it absorbs 655 J of heat. Find w in J. Was work done on the system or by it?</span>
+        <ol class="wk"><li>Translate: ΔE = −1.840 kJ = −1840 J ("decreases"). q = +655 J ("absorbs").</li>
+        <li>Rearrange: w = ΔE − q.</li>
+        <li>Substitute: w = (−1840 J) − (+655 J) = −2495 J.</li>
+        <li>Read the sign: w is negative, so the work was done by the system: it did 2495 J of work on the surroundings.</li></ol>
+        <span class="ans">Answer: w = −2495 J (work done by the system)</span><span class="chk">Check with the story: heat came in, yet the energy still fell. The only way that happens is if even more energy went out as work: 655 + 1840 = 2495 J.</span></div></div>
+
+    <div class="type"><b>The story is told from the surroundings' side</b><span>Spot it: the sentence's subject is "the surroundings" ("the surroundings lose…", "work is done on the surroundings").</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>During a process, the surroundings lose 45 J of heat to a system, and the system does 112 J of work on the surroundings. Find ΔE for the system and for the surroundings.</span>
+        <ol class="wk"><li>Flip the first statement to the system's view: the surroundings lost 45 J of heat, so the system gained it. q = +45 J.<span class="y">Every joule that leaves one side arrives on the other.</span></li>
+        <li>The system does work: w = −112 J.</li>
+        <li>ΔE<sub>system</sub> = (+45 J) + (−112 J) = −67 J.</li>
+        <li>ΔE<sub>surroundings</sub> = −ΔE<sub>system</sub> = +67 J.<span class="y">Conservation of energy: the total change for system plus surroundings is zero.</span></li></ol>
+        <span class="ans">Answer: ΔE<sub>system</sub> = −67 J; ΔE<sub>surroundings</sub> = +67 J</span><span class="chk">Check: −67 + 67 = 0. Energy only moved. None was made or lost.</span></div></div>
+
+    <div class="type"><b>One of the two terms is zero</b><span>Spot it: "insulated" or "no heat is exchanged" (q = 0), or "rigid", "sealed", "constant volume" (w = 0).</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>(a) A gas sealed in a rigid steel tank absorbs 3.50 kJ of heat. Find ΔE. (b) A gas in a perfectly insulated cylinder is compressed by a piston that does 275 J of work on it. Find ΔE, and say what happens to the temperature of the gas.</span>
+        <ol class="wk"><li>(a) Rigid tank: the walls cannot move, so no work. w = 0. q = +3.50 kJ. ΔE = (+3.50 kJ) + 0 = +3.50 kJ.<span class="y">At constant volume all the heat stays in the system as internal energy. Section 4 uses this.</span></li>
+        <li>(b) Insulated: q = 0. Work done on the gas: w = +275 J. ΔE = 0 + (+275 J) = +275 J.</li>
+        <li>(b) The gas has 275 J more internal energy and none of it could leave as heat, so its molecules move faster: the temperature rises.<span class="y">Work alone can warm something. A bike pump getting hot when you pump is this.</span></li></ol>
+        <span class="ans">Answer: (a) ΔE = +3.50 kJ; (b) ΔE = +275 J, temperature rises</span><span class="chk">Check: in both cases energy only entered, so both answers are positive.</span></div></div>
+
+    <div class="type"><b>A unit twist: calories mixed with kJ</b><span>Spot it: one energy in cal. The formula sheet gives 1 cal = 4.184 J.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A system gives off 85.0 cal of heat while 0.500 kJ of work is done on it. Find ΔE in J.</span>
+        <ol class="wk"><li>q: "gives off", so negative. q = −85.0 cal × (4.184 J / 1 cal) = −355.64 J.<span class="y">Keep the extra digits until the end.</span></li>
+        <li>w: "done on it", so positive. w = +0.500 kJ × (1000 J / 1 kJ) = +500. J.</li>
+        <li>ΔE = (−355.64 J) + (+500. J) = +144.36 J → +144 J.<span class="y">Addition rule: q is good to the ones place (356 J) and so is w, so the sum is reported to the ones place.</span></li></ol>
+        <span class="ans">Answer: ΔE = +144 J</span><span class="chk">Check: 500 J in, about 356 J out, so a gain of about 144 J.</span></div></div>
+
+    <div class="type"><b>No numbers: predict the sign of ΔE</b><span>Spot it: "will the internal energy increase, decrease, or can you not tell?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>For each case say whether ΔE is positive, negative, or impossible to tell without numbers: (a) the system absorbs heat and has work done on it; (b) it releases heat and does work; (c) it absorbs heat and does work; (d) it releases heat and has work done on it.</span>
+        <ol class="wk"><li>(a) q is +, w is +. A positive plus a positive: ΔE is positive.</li>
+        <li>(b) q is −, w is −. ΔE is negative. This is her piston slide: "Both q and w are negative."</li>
+        <li>(c) q is +, w is −. Opposite signs: it depends on which is bigger. Her slide problem is this case, and the work was bigger, so ΔE came out negative.</li>
+        <li>(d) q is −, w is +. Opposite signs again: cannot tell without numbers.</li></ol>
+        <span class="ans">Answer: (a) positive, (b) negative, (c) and (d) depend on the sizes</span><span class="chk">Check: the sign is only certain when both arrows point the same way across the boundary.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"The system does 7.02 kJ of work, so w = +7.02 kJ. It did something, so that counts as positive."</div>
+    <div class="ok"><span class="lab">Right</span>"The system does work, so it paid for that work out of its own energy. Energy left the system: w = −7.02 kJ."</div></div>
+
+  <div class="trap">Adding 7.02 and 888. One is kJ and one is J. Her slide problem mixes them on purpose. Convert first, and write the unit after every number so a mismatch is visible.</div>
+  <div class="trap">"The system contains 888 J of heat." A system never contains heat or work. It contains internal energy. Heat and work are transfers that exist only while energy is crossing the boundary. On a free-response explanation, write "888 J of energy entered as heat", not "the system has 888 J of heat".</div>
+  <div class="trap">"ΔE came out negative, so I made a mistake" or "energy was lost". A negative ΔE is normal: it means the system handed energy to the surroundings. The energy still exists. It is in the surroundings now.</div>
+  <div class="trap">A different sign rule from physics class. Some physics courses write ΔU = Q − W and count work done <i>by</i> the gas as positive. Your chemistry teacher writes ΔE = q + w and counts work done <i>on</i> the system as positive. Use hers on this exam: anything entering the system is positive.</div>
+
+  <div class="back">Without looking: say what internal energy is at the particle level, what makes heat different from work, and why "the system does work" gives a negative w.</div>
+
+  <div class="pset" id="practice-first-law"><div class="psh"><b>Now you: the first law</b><span>Paper out. For each one write q = … and w = … with signs before you touch the calculator.</span></div>
+    <article class="p" id="9c-02" data-ans="115" data-unit="J" data-tol="1" data-topic="first law · find ΔE" data-src="new">
+      <div class="pq"><p>A gas absorbs 425 J of heat and expands, doing 0.310 kJ of work on its surroundings. What is ΔE for the gas, in J?</p></div>
+      <details class="hint"><summary>Hint</summary><div>"Expands, doing work" is work done by the system. Convert 0.310 kJ to J first.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q = +425 J (absorbs: heat enters).</li>
+        <li>w = −0.310 kJ = −310. J (does work: energy leaves).</li>
+        <li>ΔE = (+425 J) + (−310. J) = +115 J.</li></ol>
+        <div class="eq">ΔE = q + w = (+425 J) + (−310. J) = +115 J</div>
+        <span class="ans">Answer: ΔE = +115 J</span><span class="chk">Check: more came in as heat than went out as work, so the gas gains energy.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-03" data-ans="-4.65" data-unit="kJ" data-tol="1" data-topic="first law · solve for q" data-src="new">
+      <div class="pq"><p>The internal energy of a system decreases by 3.20 kJ during a process in which 1.45 kJ of work is done on the system. Find q in kJ, with its sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Rearrange to q = ΔE − w before substituting. "Decreases" fixes the sign of ΔE.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔE = −3.20 kJ (decreases). w = +1.45 kJ (done on the system).</li>
+        <li>q = ΔE − w = (−3.20 kJ) − (+1.45 kJ) = −4.65 kJ.</li>
+        <li>q is negative: the system released 4.65 kJ of heat.</li></ol>
+        <div class="eq">q = ΔE − w = (−3.20 kJ) − (+1.45 kJ) = −4.65 kJ</div>
+        <span class="ans">Answer: q = −4.65 kJ (heat released)</span><span class="chk">Check with the story: 1.45 kJ was pushed in, yet the system ended 3.20 kJ poorer. So 1.45 + 3.20 = 4.65 kJ must have left as heat.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-04" data-ans="1103" data-unit="J" data-tol="1" data-topic="first law · solve for w" data-src="new">
+      <div class="pq"><p>A system releases 915 J of heat, and yet its internal energy increases by 0.188 kJ. Find w in J, with its sign, and say whether work was done on the system or by it.</p></div>
+      <details class="hint"><summary>Hint</summary><div>w = ΔE − q, and q is negative here.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q = −915 J (releases). ΔE = +0.188 kJ = +188 J (increases).</li>
+        <li>w = ΔE − q = (+188 J) − (−915 J) = +1103 J.<span class="y">Subtracting a negative adds.</span></li>
+        <li>w is positive: 1103 J of work was done on the system.</li></ol>
+        <div class="eq">w = ΔE − q = (+188 J) − (−915 J) = +1103 J</div>
+        <span class="ans">Answer: w = +1103 J (work done on the system)</span><span class="chk">Check: the system lost 915 J as heat but ended 188 J up. The work had to cover both: 915 + 188 = 1103 J.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-05" data-ans="-1860" data-unit="J" data-tol="1" data-topic="first law · surroundings' viewpoint" data-src="new">
+      <div class="pq"><p>During a process the surroundings gain 2.75 kJ of heat from a system, and the surroundings do 890. J of work on the system. What is ΔE for the system, in J?</p></div>
+      <details class="hint"><summary>Hint</summary><div>Both statements are told from the surroundings' side. Rewrite each as what happened to the system.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>The surroundings gained 2.75 kJ of heat, so the system lost it: q = −2.75 kJ = −2750 J.</li>
+        <li>The surroundings did work on the system, so energy entered the system: w = +890. J.</li>
+        <li>ΔE = (−2750 J) + (+890. J) = −1860 J.</li></ol>
+        <div class="eq">ΔE = q + w = (−2750 J) + (+890. J) = −1860 J</div>
+        <span class="ans">Answer: ΔE = −1860 J (−1.86 kJ)</span><span class="chk">Check: the surroundings' energy changed by +1860 J, the mirror image. Sig figs: 2.75 kJ is known to the tens of joules, so the answer is too.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-06" data-ans="878" data-unit="J" data-tol="1" data-topic="first law · cal and kJ" data-src="new">
+      <div class="pq"><p>A system absorbs 150. cal of heat and has 0.250 kJ of work done on it. What is ΔE in J?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 cal = 4.184 J.</div>
+      <details class="hint"><summary>Hint</summary><div>Three different energy units appear. Put everything in J before adding.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q = +150. cal × (4.184 J / 1 cal) = +627.6 J (absorbs).</li>
+        <li>w = +0.250 kJ × (1000 J / 1 kJ) = +250. J (done on it).</li>
+        <li>ΔE = (+627.6 J) + (+250. J) = +877.6 J → +878 J.</li></ol>
+        <div class="eq">ΔE = (150. cal)(4.184 J/cal) + 250. J = 627.6 J + 250. J = 878 J</div>
+        <span class="ans">Answer: ΔE = +878 J</span><span class="chk">Check: both transfers bring energy in, so the answer must be bigger than either one.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-07" data-ans="C" data-topic="first law · sign logic" data-src="new">
+      <div class="pq"><p>In which case must the internal energy of the system increase, whatever the numbers are?</p>
+        <ol class="choices" type="A"><li>The system absorbs heat and does work on the surroundings.</li><li>The system releases heat and has work done on it.</li><li>The system absorbs heat and has work done on it.</li><li>The system releases heat and does work on the surroundings.</li></ol></div>
+      <div class="sol"><p>ΔE = q + w is certain to be positive only when both terms are positive: heat in (q &gt; 0) and work on (w &gt; 0). In A and B the two terms have opposite signs, so the result depends on their sizes. In D both are negative, so ΔE must decrease.</p><span class="ans">Answer: C</span></div>
+    </article>
+
+    <article class="p" id="9c-08" data-ans="135" data-unit="J" data-tol="1" data-topic="first law · two stages" data-src="new">
+      <div class="pq"><p>A gas goes through two stages. Stage 1: in a rigid container it absorbs 640. J of heat. Stage 2: it is released into a cylinder, where it expands and does 410. J of work while losing 95 J of heat. What is the total ΔE for the gas, in J?</p></div>
+      <details class="hint"><summary>Hint</summary><div>Find ΔE for each stage, then add. What does "rigid container" tell you about w in stage 1?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Stage 1: rigid, so w = 0. q = +640. J. ΔE<sub>1</sub> = +640. J.</li>
+        <li>Stage 2: q = −95 J (loses heat), w = −410. J (does work). ΔE<sub>2</sub> = (−95 J) + (−410. J) = −505 J.</li>
+        <li>Total: ΔE = ΔE<sub>1</sub> + ΔE<sub>2</sub> = (+640. J) + (−505 J) = +135 J.<span class="y">Energy changes add, stage by stage.</span></li></ol>
+        <div class="eq">ΔE = (+640. J + 0) + (−95 J − 410. J) = +135 J</div>
+        <span class="ans">Answer: ΔE = +135 J</span><span class="chk">Check another way: total q = 640 − 95 = +545 J, total w = −410 J, sum = +135 J. Same answer.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-09" data-topic="first law · explain" data-src="new">
+      <div class="pq"><p>A classmate writes: "The gas did 300 J of work, so w = +300 J and its internal energy went up by 300 J. Also the gas now contains 300 J less heat." Find the two errors and write the correct statements. Include what heat and work each physically are.</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>Sign error. Work done <i>by</i> the gas takes energy out of the gas, so from the system's point of view w = −300 J. If nothing else happened (q = 0), ΔE = −300 J: the internal energy went down, not up.</li>
+        <li>"Contains heat" is wrong. A system contains internal energy: the total kinetic and potential energy of its particles. Heat is not stored. It is energy in transit, crossing the boundary because of a temperature difference, by random molecular collisions.</li>
+        <li>Work is the other kind of transfer: energy crossing because a force moves something through a distance, here the gas pushing a piston or the air back. It is organised motion in one direction.</li>
+        <li>Correct statement: "The gas did 300 J of work, so w = −300 J. With no heat flow its internal energy fell by 300 J, and the surroundings' energy rose by 300 J."</li></ol>
+        <span class="ans">Key words to have: point of view of the system, energy leaves so negative, internal energy is what is stored, heat and work are transfers.</span></div>
+    </article>
+
+    <article class="p" id="9c-10" data-ans="-1230" data-unit="J" data-tol="1" data-topic="first law · linked to q = mcΔT" data-src="new">
+      <div class="pq"><p>A 25.0 g block of aluminum (the system) cools from 85.0 °C to 30.0 °C in still air. Treat the work as zero, because a solid's volume barely changes. What is ΔE for the block, in J?</p></div>
+      <div class="given"><b>Look-up data:</b> c(Al) = 0.897 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>With w = 0, ΔE = q. Get q from q = mcΔT (page 9A), with ΔT = final − initial.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT = T<sub>f</sub> − T<sub>i</sub> = 30.0 °C − 85.0 °C = −55.0 °C.<span class="y">Final minus initial, for the block itself.</span></li>
+        <li>q = mcΔT = (25.0 g)(0.897 J/g·°C)(−55.0 °C) = −1233.4 J.<span class="y">The negative sign comes out on its own: the block gave off heat.</span></li>
+        <li>w = 0, so ΔE = q + w = −1233.4 J + 0 → −1230 J (3 sig figs).</li></ol>
+        <div class="eq">ΔE = q + w = (25.0 g)(0.897 J/g·°C)(−55.0 °C) + 0 = −1230 J</div>
+        <span class="ans">Answer: ΔE = −1230 J (−1.23 kJ)</span><span class="chk">Check: the block cooled, so its particles are moving more slowly and its internal energy must be lower: negative. The air (surroundings) gained +1230 J.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>ΔE = q + w, from the system's point of view: energy in is +, energy out is −. Absorbs heat: q &gt; 0. Releases heat: q &lt; 0. Work done on it: w &gt; 0. Does work: w &lt; 0. Same units before you add.</div>
+
+  <!-- ============================================================ FAMILY 2 -->
+  <h2 id="pv-work">2 · Pressure-volume work: w = −PΔV</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Then read on either way.</span></div>
+    <article class="p" id="9c-11" data-ans="-517" data-unit="J" data-tol="1" data-topic="PV work · expansion in J" data-src="new">
+      <div class="pq"><p>A gas expands from 2.50 L to 6.75 L against a constant external pressure of 1.20 atm. How much work is involved, in J? Give the sign from the system's point of view.</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>Pressure times a volume change is an energy, but in the odd unit L·atm. Who is pushing whom when a gas expands?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔV = V<sub>f</sub> − V<sub>i</sub> = 6.75 L − 2.50 L = +4.25 L.</li>
+        <li>w = −PΔV = −(1.20 atm)(+4.25 L) = −5.10 L·atm.<span class="y">The gas pushes the surroundings back, so it does work and loses energy: negative.</span></li>
+        <li>Convert: −5.10 L·atm × (101.3 J / 1 L·atm) = −516.63 J → −517 J.</li></ol>
+        <div class="eq">w = −PΔV = −(1.20 atm)(6.75 L − 2.50 L) × <span class="fr"><span>101.3 J</span><span>1 L·atm</span></span> = −517 J</div>
+        <span class="ans">Answer: w = −517 J</span><span class="chk">Check: expansion, so the system did the work and w is negative. Three sig figs from 1.20 atm and 4.25 L.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">When a system's volume changes against an outside pressure, it trades energy with the surroundings by pushing. The amount is pressure times the volume change, and the minus sign makes it negative when the system expands (it did the pushing) and positive when it is compressed (it got pushed).</div>
+
+  <div class="going"><b class="lab">What is going on</b><div class="tql">
+    <p><b>Work is force times distance.</b> That is the definition from page 9A's unit slide: W = F · d, and 1 J = 1 N·m. Now picture a gas in a cylinder under a piston. The outside world presses down on the piston with pressure P. Pressure is force per area, so the force on a piston of area A is <span class="m">F = P × A</span>.</p>
+    <p>Suppose the gas heats up and shoves the piston outward a distance d. The size of the work is</p>
+    <div class="eq">work = F × d = (P × A) × d = P × (A × d) = P × ΔV</div>
+    <p>because area times distance moved is exactly the extra volume the gas now fills. So the size of the work is PΔV. Nothing new was assumed: it is force times distance, rewritten for a gas.</p>
+    <p><b>Why the minus sign.</b> PΔV only gives the size. The sign has to follow the rule from section 1: energy leaving the system is negative. When the gas expands, ΔV is positive, and the gas is the one pushing, so it spends energy and w must be negative. When the gas is compressed, ΔV is negative, the surroundings are doing the pushing, energy enters the gas, and w must be positive. One minus sign in front does both jobs:</p>
+    <div class="eq big">w = −PΔV</div>
+    <p>Expansion: w = −P(+) = negative. Compression: w = −P(−) = positive.</p>
+    <p><b>Which P?</b> The pressure the system pushes against: the constant outside (external) pressure, usually the atmosphere or a stated "constant pressure of … atm".</p>
+    <p><b>Why L·atm is an energy.</b> Pressure is N/m². Volume is m³. Multiply: N/m² × m³ = N·m = J. In lab units the product comes out in L·atm, and 1 L·atm = (101 325 Pa)(0.001 m³) = 101.3 J. That number is on your constants sheet. Every w = −PΔV answer in L·atm needs this last conversion before it can be added to a q in joules.</p></div></div>
+
+  <div class="fig" id="f-piston"><svg viewBox="0 0 520 300" role="img" aria-label="A gas in a cylinder before and after expanding: the piston of area A rises a distance d against outside pressure P, sweeping out the extra volume delta V equals A times d">
+    <path d="M60 40 V262 H200 V40" class="s-ink"/><rect x="62" y="184" width="136" height="76" class="f-blue"/><rect x="62" y="170" width="136" height="14" class="s-ink f-amber"/>
+    <text x="130" y="228" text-anchor="middle">gas, V initial</text>
+    <line x1="130" y1="96" x2="130" y2="154" class="s-ink"/><polygon points="130,168 123,152 137,152" class="dot"/><text x="130" y="84" text-anchor="middle">outside P</text>
+    <text x="130" y="288" text-anchor="middle" class="t-b">before</text>
+    <line x1="222" y1="150" x2="286" y2="150" class="s-ink"/><polygon points="300,150 284,143 284,157" class="dot"/><text x="261" y="136" text-anchor="middle">expands</text>
+    <path d="M320 40 V262 H460 V40" class="s-ink"/><rect x="322" y="184" width="136" height="76" class="f-blue"/><rect x="322" y="104" width="136" height="80" class="f-teal"/><rect x="322" y="90" width="136" height="14" class="s-ink f-amber"/>
+    <line x1="322" y1="184" x2="458" y2="184" class="s-ink" stroke-dasharray="4 4"/>
+    <text x="390" y="150" text-anchor="middle" class="t-teal t-b">ΔV = A × d</text><text x="390" y="228" text-anchor="middle">gas</text>
+    <line x1="390" y1="30" x2="390" y2="74" class="s-ink"/><polygon points="390,88 383,72 397,72" class="dot"/><text x="402" y="50">P</text>
+    <line x1="480" y1="182" x2="480" y2="112" class="s-amber"/><polygon points="480,100 473,114 487,114" fill="var(--amber)"/><text x="492" y="146" class="t-amber t-b">d</text>
+    <text x="390" y="288" text-anchor="middle" class="t-b">after: w = −PΔV</text>
+  </svg><div class="cap">The gas pushes the piston (area A) up a distance d against the outside pressure P. Force × distance = (P·A)·d = P·ΔV. The gas paid for that push, so its w is negative.</div></div>
+
+  <div class="says">"Expansion (or Pressure-Volume) Work. When a flammable gas combusts in a piston: heat is produced (q). Pressure is produced, which pushes the piston. This is WORK (w)! The expansion work is done by the system and is w = −PΔV." In her red box: "Both q and w are negative."</div>
+
+  <div class="going"><b class="lab">Her piston, read slowly</b><div class="tql">
+    <p>The system is the burning fuel and air inside the cylinder. The burn releases energy that was stored in chemical bonds. That energy leaves the system by both routes at once. Some leaves as heat into the metal engine block, because the gases are far hotter than the metal: q is negative. Some leaves as work, because the hot gases expand and shove the piston: w is negative. So ΔE = q + w is negative twice over. An engine exists to make the w part as large as possible.</p>
+    <p><b>Reactions do work too, with no piston in sight.</b> If a reaction in an open beaker makes a gas, that gas has to push the atmosphere out of the way to make room for itself. The atmosphere is the piston. So a gas-producing reaction at constant pressure does work on the surroundings (w &lt; 0), and a gas-consuming reaction has work done on it as the atmosphere pushes in (w &gt; 0). Solids and liquids take up almost no room compared with gases, so only the change in the amount of gas matters.</p>
+    <p><b>No volume change, no PV work.</b> In a sealed rigid container ΔV = 0, so w = −P(0) = 0, however high the pressure climbs. Pressure alone is not work. Something has to move.</p></div></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Volumes in litres.</b> Convert mL to L (÷ 1000). Pressure in atm (760 mmHg = 760 torr = 1 atm).</li>
+    <li><b>ΔV = V<sub>final</sub> − V<sub>initial</sub>.</b> Write it with its sign: positive for expansion, negative for compression.</li>
+    <li><b>w = −PΔV</b>, substituting ΔV in parentheses with its sign. The answer is in L·atm.</li>
+    <li><b>Convert to joules:</b> multiply by 101.3 J / 1 L·atm.</li>
+    <li><b>Sign check against the story:</b> expanded means w negative, compressed means w positive.</li>
+    <li><b>If the question goes on to ΔE,</b> put w and q in the same unit and use ΔE = q + w.</li>
+    <li><b>If w is the given,</b> give it its sign first, convert J to L·atm (÷ 101.3), then solve <span class="m">ΔV = −w / P</span> or <span class="m">P = −w / ΔV</span>.</li></ol></div>
+
+  <div class="why">Step 5 is not optional. The formula has one minus sign and ΔV carries another when the gas is compressed. Two minus signs are easy to lose. The story never lies: a gas that got squeezed gained energy.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Expansion: find w in joules</b><span>Spot it: "expands from … L to … L against a constant pressure of … atm".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A gas expands from 1.50 L to 4.25 L against a constant external pressure of 0.985 atm. Calculate w in J.</span>
+        <ol class="wk"><li>ΔV = 4.25 L − 1.50 L = +2.75 L.</li>
+        <li>w = −PΔV = −(0.985 atm)(+2.75 L) = −2.70875 L·atm.</li>
+        <li>Convert: −2.70875 L·atm × (101.3 J / 1 L·atm) = −274.4 J → −274 J.</li></ol>
+        <div class="eq">w = −(0.985 atm)(+2.75 L) × <span class="fr"><span>101.3 J</span><span>1 L·atm</span></span> = −274 J</div>
+        <span class="ans">Answer: w = −274 J</span><span class="chk">Check: expansion, so the gas did work: negative. Size: about 1 atm × 3 L × 100 J ≈ 300 J.</span></div></div>
+
+    <div class="type"><b>Compression: find w</b><span>Spot it: "is compressed from … to …" with the final volume smaller.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A gas is compressed from 8.40 L to 2.15 L by a constant external pressure of 2.50 atm. Calculate w in J and in kJ.</span>
+        <ol class="wk"><li>ΔV = 2.15 L − 8.40 L = −6.25 L.<span class="y">Final minus initial. Negative because the gas shrank.</span></li>
+        <li>w = −PΔV = −(2.50 atm)(−6.25 L) = +15.625 L·atm.<span class="y">Two negatives: the surroundings pushed energy into the gas.</span></li>
+        <li>Convert: 15.625 L·atm × (101.3 J / 1 L·atm) = 1582.8 J → 1.58 × 10<sup>3</sup> J = +1.58 kJ.</li></ol>
+        <span class="ans">Answer: w = +1.58 × 10<sup>3</sup> J = +1.58 kJ</span><span class="chk">Check: compressed, so work was done on the gas: positive.</span></div></div>
+
+    <div class="type"><b>Her piston: PV work plus heat gives ΔE</b><span>Spot it: a volume change at constant pressure and a heat, then "find ΔE". Two steps: w first, then the first law.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her piston slide with numbers</span>Fuel burns in an engine cylinder. The hot gases expand from 0.255 L to 1.45 L against a constant pressure of 1.02 atm, and 875 J of heat is released to the engine block. Find ΔE for the gases.</span>
+        <ol class="wk"><li>ΔV = 1.45 L − 0.255 L = +1.195 L.</li>
+        <li>w = −(1.02 atm)(+1.195 L) = −1.2189 L·atm × (101.3 J / 1 L·atm) = −123.5 J.<span class="y">Expansion: work done by the system.</span></li>
+        <li>q = −875 J.<span class="y">Heat is released: it leaves the system.</span></li>
+        <li>ΔE = q + w = (−875 J) + (−123.5 J) = −998.5 J → −998 J.</li></ol>
+        <div class="eq">ΔE = (−875 J) + [−(1.02 atm)(1.195 L)(101.3 J/L·atm)] = −998 J</div>
+        <span class="ans">Answer: ΔE = −998 J</span><span class="chk">Check: "Both q and w are negative", exactly as her red box says, so ΔE is more negative than either one.</span></div></div>
+
+    <div class="type"><b>Backwards: w is given, find a volume or the pressure</b><span>Spot it: "does … J of work" or "… J of work is done on it" with one of V<sub>i</sub>, V<sub>f</sub> or P missing.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A gas does 325 J of work as it expands against a constant pressure of 1.35 atm. Its initial volume is 1.80 L. What is its final volume?</span>
+        <ol class="wk"><li>Sign: the gas does work, so w = −325 J.</li>
+        <li>Convert to L·atm: −325 J × (1 L·atm / 101.3 J) = −3.208 L·atm.<span class="y">P is in atm and V in L, so w has to be in L·atm to match.</span></li>
+        <li>Rearrange w = −PΔV: ΔV = −w / P = −(−3.208 L·atm) / (1.35 atm) = +2.377 L.</li>
+        <li>V<sub>f</sub> = V<sub>i</sub> + ΔV = 1.80 L + 2.377 L = 4.177 L → 4.18 L.</li></ol>
+        <span class="ans">Answer: V<sub>f</sub> = 4.18 L</span><span class="chk">Check: it expanded, so the final volume must be larger than 1.80 L. Run it forwards: −(1.35)(2.377)(101.3) ≈ −325 J.</span></div></div>
+
+    <div class="type"><b>Unit twist: mL and torr</b><span>Spot it: volumes in mL or pressure in mmHg, torr.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A gas is compressed from 925 mL to 310. mL by a constant external pressure of 836 torr. Calculate w in J.</span>
+        <ol class="wk"><li>P = 836 torr × (1 atm / 760 torr) = 1.100 atm.</li>
+        <li>ΔV = 310. mL − 925 mL = −615 mL = −0.615 L.</li>
+        <li>w = −(1.100 atm)(−0.615 L) = +0.6765 L·atm.</li>
+        <li>Convert: 0.6765 L·atm × (101.3 J / 1 L·atm) = 68.53 J → +68.5 J.</li></ol>
+        <span class="ans">Answer: w = +68.5 J</span><span class="chk">Check: compression, so positive. If you had left the volume in mL you would get 68 500, a thousand times too big for a gas sample smaller than a litre.</span></div></div>
+
+    <div class="type"><b>A reaction that makes or uses up gas at constant pressure</b><span>Spot it: a balanced equation with a different number of moles of gas on each side, run "in an open container" or "at constant pressure". If no volume is given, get it from PV = nRT (Chapter 8).</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · links to Chapter 8</span>Magnesium reacts with acid in an open flask: Mg(s) + 2 HCl(aq) → MgCl<sub>2</sub>(aq) + H<sub>2</sub>(g). In one run 1.50 mol of H<sub>2</sub> gas forms at 25.0 °C and 1.00 atm. How much work does the system do, in kJ? (R = 0.08206 L·atm/mol·K)</span>
+        <ol class="wk"><li>Only the gas changes the volume. Before: no gas. After: 1.50 mol of H<sub>2</sub>.<span class="y">The solid and the solution take up almost the same room before and after.</span></li>
+        <li>Volume of that gas: V = nRT/P = (1.50 mol)(0.08206 L·atm/mol·K)(298.15 K) / (1.00 atm) = 36.70 L. So ΔV = +36.70 L.<span class="y">Gas laws need kelvin: 25.0 + 273.15 = 298.15 K.</span></li>
+        <li>w = −PΔV = −(1.00 atm)(+36.70 L) = −36.70 L·atm.</li>
+        <li>Convert: −36.70 L·atm × (101.3 J / 1 L·atm) = −3718 J = −3.72 kJ.</li></ol>
+        <span class="ans">Answer: w = −3.72 kJ (the system does 3.72 kJ of work pushing back the air)</span><span class="chk">Check: gas was made, the system expanded, so w is negative. Shortcut that follows from PV = nRT: at constant T and P, PΔV = Δn<sub>gas</sub>RT. With R = 8.314 J/mol·K: (1.50 mol)(8.314)(298.15 K) = 3718 J. Same number, already in joules.</span></div></div>
+
+    <div class="type"><b>No numbers: the sign of w for a reaction</b><span>Spot it: "is work done on or by the system?" under a list of equations. Count moles of gas on each side.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>Each reaction runs at constant temperature and pressure. Is w positive, negative or zero? (a) N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g). (b) CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g). (c) H<sub>2</sub>(g) + Cl<sub>2</sub>(g) → 2 HCl(g). (d) Any reaction inside a sealed steel bomb.</span>
+        <ol class="wk"><li>(a) Gas moles: 4 → 2. Fewer gas molecules at the same T and P fill less volume, so ΔV is negative and w = −PΔV is positive. The atmosphere does work on the system.</li>
+        <li>(b) Gas moles: 0 → 1. The system expands. ΔV positive, w negative. The system does work.</li>
+        <li>(c) Gas moles: 2 → 2. No volume change. w = 0.</li>
+        <li>(d) Rigid walls: ΔV = 0 whatever happens inside. w = 0.</li></ol>
+        <span class="ans">Answer: (a) w &gt; 0, (b) w &lt; 0, (c) w = 0, (d) w = 0</span><span class="chk">Check: count gas only. Coefficients of solids, liquids and aqueous species do not count.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"Compressed from 5.0 L to 2.0 L at 2.0 atm. The change is 3.0 L, so w = −(2.0)(3.0) = −6.0 L·atm."</div>
+    <div class="ok"><span class="lab">Right</span>"ΔV = final − initial = 2.0 − 5.0 = −3.0 L. w = −(2.0 atm)(−3.0 L) = +6.0 L·atm. Compressed, so positive. Good."</div></div>
+
+  <div class="trap">Stopping at L·atm, or adding L·atm to joules. −5.10 L·atm is not −5.10 J. Multiply by 101.3 J per L·atm before the number goes anywhere near a q.</div>
+  <div class="trap">"Work only happens when something is lifted or pushed by a machine, so reactions do no work." A reaction that makes gas in an open flask pushes the whole atmosphere back to make room. That is work done by the system, and it is why heat at constant pressure is not quite ΔE (section 4).</div>
+  <div class="trap">"Work was done breaking the bonds." In thermodynamics, work means only energy that crosses the boundary by a push through a distance. What happens to bonds inside the system changes its internal energy. It is not w.</div>
+  <div class="trap">"The pressure went up a lot, so a lot of work was done." In a rigid container nothing moves, ΔV = 0, and w = 0. Work needs a volume change.</div>
+
+  <div class="back">Without looking: start from work = force × distance and explain how it becomes PΔV for a gas under a piston. Then say why the formula needs a minus sign.</div>
+
+  <div class="pset" id="practice-pv"><div class="psh"><b>Now you: pressure-volume work</b><span>Write ΔV with its sign on its own line every time. Use 1 L·atm = 101.3 J.</span></div>
+    <article class="p" id="9c-12" data-ans="2.46" data-unit="kJ" data-tol="1" data-topic="PV work · compression in kJ" data-src="new">
+      <div class="pq"><p>A gas is compressed from 12.5 L to 4.80 L by a constant external pressure of 3.15 atm. Calculate w in kJ, with its sign.</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>ΔV is negative here. Carry that sign into −PΔV.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔV = 4.80 L − 12.5 L = −7.70 L.</li>
+        <li>w = −(3.15 atm)(−7.70 L) = +24.255 L·atm.</li>
+        <li>Convert: 24.255 L·atm × (101.3 J / 1 L·atm) = 2457 J = 2.457 kJ → +2.46 kJ.</li></ol>
+        <div class="eq">w = −(3.15 atm)(4.80 L − 12.5 L) × <span class="fr"><span>101.3 J</span><span>1 L·atm</span></span> × <span class="fr"><span>1 kJ</span><span>1000 J</span></span> = +2.46 kJ</div>
+        <span class="ans">Answer: w = +2.46 kJ</span><span class="chk">Check: compressed, so work was done on the gas: positive.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-13" data-ans="1205" data-unit="J" data-tol="1" data-topic="PV work · with heat, find ΔE" data-src="new">
+      <div class="pq"><p>A gas absorbs 1.850 kJ of heat and, at the same time, expands from 3.20 L to 9.90 L against a constant external pressure of 0.950 atm. What is ΔE for the gas, in J?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Two steps: get w from the volume change, then use ΔE = q + w.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Three energy units are in play: kJ, L·atm and J. Put all of it in J.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔV = 9.90 L − 3.20 L = +6.70 L.</li>
+        <li>w = −(0.950 atm)(+6.70 L) = −6.365 L·atm × (101.3 J / 1 L·atm) = −644.8 J.</li>
+        <li>q = +1.850 kJ = +1850. J (absorbs).</li>
+        <li>ΔE = (+1850. J) + (−644.8 J) = +1205.2 J → +1205 J.</li></ol>
+        <div class="eq">ΔE = (+1850. J) + [−(0.950 atm)(6.70 L)(101.3 J/L·atm)] = +1205 J</div>
+        <span class="ans">Answer: ΔE = +1205 J</span><span class="chk">Check: heat in (1850 J) is larger than work out (645 J), so the gas gains energy. The answer is to the ones place because both terms are.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-14" data-ans="1.50" data-unit="atm" data-tol="1" data-topic="PV work · solve for P" data-src="new">
+      <div class="pq"><p>A gas expands from 0.750 L to 3.25 L and does 380. J of work on the surroundings. What constant external pressure was it pushing against, in atm?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>Give w its sign, change it to L·atm, then solve w = −PΔV for P.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>The gas does work: w = −380. J × (1 L·atm / 101.3 J) = −3.751 L·atm.</li>
+        <li>ΔV = 3.25 L − 0.750 L = +2.50 L.</li>
+        <li>P = −w / ΔV = −(−3.751 L·atm) / (2.50 L) = 1.5005 atm → 1.50 atm.</li></ol>
+        <div class="eq">P = <span class="fr"><span>−w</span><span>ΔV</span></span> = <span class="fr"><span>−(−380. J)(1 L·atm / 101.3 J)</span><span>3.25 L − 0.750 L</span></span> = 1.50 atm</div>
+        <span class="ans">Answer: P = 1.50 atm</span><span class="chk">Check: a pressure is never negative. If yours is, the sign of w was not set in step 1.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-15" data-ans="-55.2" data-unit="J" data-tol="1" data-topic="PV work · mL, her piston (part a)" data-src="new">
+      <div class="pq"><p>In one stroke of a small engine, the burning gases expand from 62.0 mL to 498 mL against a constant pressure of 1.25 atm, and 215 J of heat is released to the cylinder walls. (a) Calculate w in J.</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>The volumes are in mL. The conversion factor is for L·atm.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔV = 498 mL − 62.0 mL = +436 mL = +0.436 L.</li>
+        <li>w = −(1.25 atm)(+0.436 L) = −0.545 L·atm.</li>
+        <li>Convert: −0.545 L·atm × (101.3 J / 1 L·atm) = −55.21 J → −55.2 J.</li></ol>
+        <div class="eq">w = −(1.25 atm)(0.498 L − 0.0620 L) × <span class="fr"><span>101.3 J</span><span>1 L·atm</span></span> = −55.2 J</div>
+        <span class="ans">Answer: w = −55.2 J</span><span class="chk">Check: expansion, so negative. Less than half a litre at about 1 atm is a few tens of joules.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-16" data-ans="-270" data-unit="J" data-tol="1" data-topic="PV work · her piston (part b)" data-src="new">
+      <div class="pq"><p>(b) For the same engine stroke (w from part a, and 215 J of heat released), what is ΔE for the gases, in J?</p></div>
+      <details class="hint"><summary>Hint</summary><div>Her red box for this exact situation: "Both q and w are negative."</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q = −215 J (released). w = −55.2 J (from part a).</li>
+        <li>ΔE = (−215 J) + (−55.2 J) = −270.2 J → −270. J.</li></ol>
+        <div class="eq">ΔE = q + w = (−215 J) + (−55.2 J) = −270. J</div>
+        <span class="ans">Answer: ΔE = −270. J</span><span class="chk">Check: both transfers take energy out, so ΔE is more negative than either. That 270 J came out of the fuel's chemical bonds.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-17" data-ans="-496" data-unit="J" data-tol="1.5" data-topic="PV work · reaction makes gas (Ch 7 + Ch 8)" data-src="new">
+      <div class="pq"><p>Zinc reacts with hydrochloric acid in an open beaker: Zn(s) + 2 HCl(aq) → ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g). If 13.08 g of zinc reacts completely at 25.0 °C and 1.00 atm, how much work is done, in J? Give the sign from the system's point of view.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Zn = 65.38 g/mol; R = 0.08206 L·atm/mol·K; K = °C + 273.15; 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The only thing that changes the volume is the H<sub>2</sub> gas that appears. How many moles of it?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Grams Zn → mol Zn → mol H<sub>2</sub> (1 : 1) → V = nRT/P → w = −PΔV → J.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>mol Zn = 13.08 g × (1 mol / 65.38 g) = 0.2001 mol.</li>
+        <li>mol H<sub>2</sub> = 0.2001 mol Zn × (1 mol H<sub>2</sub> / 1 mol Zn) = 0.2001 mol.</li>
+        <li>V of H<sub>2</sub> = nRT/P = (0.2001 mol)(0.08206 L·atm/mol·K)(298.15 K) / (1.00 atm) = 4.895 L. So ΔV = +4.895 L.<span class="y">Before the reaction there was no gas in the system.</span></li>
+        <li>w = −(1.00 atm)(+4.895 L) = −4.895 L·atm × (101.3 J / 1 L·atm) = −495.8 J → −496 J.</li></ol>
+        <div class="eq">w = −PΔV = −(1.00 atm)(4.895 L) × <span class="fr"><span>101.3 J</span><span>1 L·atm</span></span> = −496 J</div>
+        <span class="ans">Answer: w = −496 J (the reaction does 496 J of work on the atmosphere)</span><span class="chk">Check: gas made, system expands, w negative. Shortcut: Δn<sub>gas</sub>RT = (0.2001 mol)(8.314 J/mol·K)(298.15 K) = 496 J.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-18" data-ans="B" data-topic="PV work · sign for a reaction" data-src="new">
+      <div class="pq"><p>For which reaction, run at constant temperature and pressure, is work done ON the system (w &gt; 0)?</p>
+        <ol class="choices" type="A"><li>2 H<sub>2</sub>O<sub>2</sub>(l) → 2 H<sub>2</sub>O(l) + O<sub>2</sub>(g)</li><li>N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g)</li><li>H<sub>2</sub>(g) + I<sub>2</sub>(g) → 2 HI(g)</li><li>CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g)</li></ol></div>
+      <div class="sol"><p>Count moles of gas. A: 0 → 1, expands, w &lt; 0. B: 4 → 2, the volume shrinks, ΔV is negative, so w = −PΔV is positive: the atmosphere pushes in and does work on the system. C: 2 → 2, no change, w = 0. D: 0 → 1, expands, w &lt; 0.</p><span class="ans">Answer: B</span></div>
+    </article>
+
+    <article class="p" id="9c-19" data-topic="PV work · explain" data-src="new">
+      <div class="pq"><p>(a) Explain why the formula for pressure-volume work has a minus sign. (b) A reaction in a sealed, rigid steel bomb makes a large amount of hot gas, and the pressure inside triples. How much PV work is done? Explain.</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>(a) The size of the work is force × distance = (P·A)·d = PΔV. The sign must follow the system's point of view. In an expansion ΔV is positive, but the system is doing the pushing, so energy leaves it and w must be negative. In a compression ΔV is negative, and the surroundings push energy in, so w must be positive. Putting a minus sign in front, w = −PΔV, gives the correct sign in both cases.</li>
+        <li>(b) Zero. Work needs something to move through a distance. The walls are rigid, so ΔV = 0 and w = −P(0) = 0, no matter how high the pressure gets. All the energy the reaction releases leaves as heat, so in a bomb q = ΔE.</li></ol>
+        <span class="ans">Key words to have: force × distance, system's point of view, expansion means energy leaves, ΔV = 0 so w = 0.</span></div>
+    </article>
+
+    <article class="p" id="9c-20" data-ans="0.44" data-unit="L" data-tol="2" data-topic="PV work · solve for final volume" data-src="new">
+      <div class="pq"><p>A gas with an initial volume of 5.60 L is compressed by a constant external pressure of 2.20 atm. The compression does 1.15 kJ of work on the gas. What is the final volume, in L?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>w is positive here. Convert kJ → J → L·atm, then ΔV = −w / P. Expect a negative ΔV.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Work done on the gas: w = +1.15 kJ = +1150 J × (1 L·atm / 101.3 J) = +11.35 L·atm.</li>
+        <li>ΔV = −w / P = −(+11.35 L·atm) / (2.20 atm) = −5.160 L.</li>
+        <li>V<sub>f</sub> = V<sub>i</sub> + ΔV = 5.60 L + (−5.160 L) = 0.440 L → 0.44 L.<span class="y">Subtraction rule: 5.60 and 5.16 are both good to the hundredths place, so the answer is too. That leaves two sig figs.</span></li></ol>
+        <div class="eq">V<sub>f</sub> = 5.60 L − <span class="fr"><span>(1150 J)(1 L·atm / 101.3 J)</span><span>2.20 atm</span></span> = 0.44 L</div>
+        <span class="ans">Answer: V<sub>f</sub> = 0.44 L</span><span class="chk">Check: compressed, so the final volume must be smaller than 5.60 L, and it cannot be negative.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>w = −PΔV, with ΔV = V<sub>final</sub> − V<sub>initial</sub>. Expansion: w &lt; 0. Compression: w &gt; 0. No volume change: w = 0. Convert L·atm to J with 101.3 J per L·atm before adding to q.</div>
+
+  <!-- ============================================================ FAMILY 3 -->
+  <h2 id="state">3 · State functions and path functions</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Then read on either way.</span></div>
+    <article class="p" id="9c-21" data-ans="525" data-unit="J" data-tol="1" data-topic="state functions · two paths" data-src="new">
+      <div class="pq"><p>A gas is taken from state 1 to state 2 by two different routes. On path 1 it absorbs 450 J of heat and does 150 J of work. On path 2, between the same two states, it does 225 J of work. How much heat does it absorb on path 2, in J?</p></div>
+      <details class="hint"><summary>Hint</summary><div>Something is the same for both paths because the start and the end are the same. Find it from path 1.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Path 1: ΔE = q + w = (+450 J) + (−150 J) = +300 J.</li>
+        <li>Path 2 joins the same two states, so its ΔE is also +300 J.<span class="y">Internal energy is a state function: its change depends only on the starting and final states.</span></li>
+        <li>Path 2: q = ΔE − w = (+300 J) − (−225 J) = +525 J.</li></ol>
+        <div class="eq">q<sub>2</sub> = ΔE − w<sub>2</sub> = (+300 J) − (−225 J) = +525 J</div>
+        <span class="ans">Answer: q = +525 J on path 2</span><span class="chk">Check: path 2 did 75 J more work, so it needed 75 J more heat to arrive at the same energy. 450 + 75 = 525.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">A state function is a property of where the system is, not of how it got there. So its change is always (final value) − (initial value), the same for every route. E, H, P, V and T are state functions. Heat and work are not: they describe the trip.</div>
+
+  <div class="going"><b class="lab">What is going on</b><div class="tql">
+    <p><b>Her mountain.</b> Two hikers go from the base of Kilimanjaro to the summit. One takes the straight path X, the other the winding path Y. They walk very different distances. But both gain exactly the same altitude, because altitude is a property of where you are standing. Altitude is a state function. Distance walked is not: it belongs to the route.</p>
+    <p><b>Why E is like altitude.</b> The state of a system is its full description right now: which substances, how much of each, and its temperature, pressure and volume. Internal energy is the total energy of the particles in that condition. Fix the condition and you have fixed what every particle is doing on average, so you have fixed E. The particles have no memory of last week. Two samples in the same state have the same E no matter what happened to them before. So ΔE between two states cannot depend on the route.</p>
+    <p><b>Why q and w are like distance walked.</b> Heat and work are not properties of the system at all. A system sitting in some state has no "amount of heat" and no "amount of work". Those words only describe energy crossing the boundary during a change, and the same change can be done with different mixes of the two.</p>
+    <p><b>The same change, two ways.</b> Take 250. g of water and raise its temperature by 1.43 °C. Route A: hold it over a flame until 1500 J of heat has flowed in (q = +1500 J, w = 0). Route B: insulate it and churn it with a paddle until the paddle has done 1500 J of work on it (q = 0, w = +1500 J). The water ends in the identical state either way: same mass, same temperature, same internal energy, ΔE = +1500 J. Looking at the final water, nobody can tell which route was used. The heat was 1500 J on one route and zero on the other. So q is not a state function, and neither is w. Their sum is.</p>
+    <p><b>Three things follow for any state function X</b> (E, H, P, V, T):</p>
+    <ul class="tight"><li>ΔX = X<sub>final</sub> − X<sub>initial</sub>, for every route between the same two states.</li>
+      <li>Go there and come back (a cycle) and ΔX = 0, because final and initial are the same state.</li>
+      <li>Reverse the direction and ΔX changes sign. Do steps in a row and the ΔX values add. (Page 9D builds Hess's law on exactly this.)</li></ul>
+    <p>A handy tell in the notation: state functions get capital letters (E, H, P, V, T). The two path functions get lowercase letters (q, w).</p></div></div>
+
+  <div class="fig" id="f-kili"><img src="img/9c-kili.jpg" alt="Her slide photo of Mount Kilimanjaro with a straight green path X and a winding orange path Y from Base to Summit"><div class="cap">Her state-function slide. Paths X and Y have different lengths but the same altitude change from Base to Summit.</div></div>
+
+  <div class="fig" id="f-paths"><svg viewBox="0 0 520 240" role="img" aria-label="Energy diagram with two paths from state 1 to state 2: path 1 has q plus 450 and w minus 150, path 2 has q plus 525 and w minus 225, both give delta E plus 300 joules">
+    <line x1="30" y1="200" x2="490" y2="200" class="s-ink"/><text x="32" y="222">state 1 (E initial)</text>
+    <line x1="30" y1="50" x2="490" y2="50" class="s-ink"/><text x="32" y="38">state 2 (E final)</text>
+    <line x1="110" y1="198" x2="110" y2="66" class="s-teal"/><polygon points="110,52 103,68 117,68" fill="var(--teal)"/>
+    <text x="122" y="100" class="t-teal t-b">Path 1</text><text x="122" y="120" class="t-teal">q = +450 J</text><text x="122" y="140" class="t-teal">w = −150 J</text>
+    <line x1="360" y1="198" x2="360" y2="66" class="s-amber"/><polygon points="360,52 353,68 367,68" fill="var(--amber)"/>
+    <text x="372" y="100" class="t-amber t-b">Path 2</text><text x="372" y="120" class="t-amber">q = +525 J</text><text x="372" y="140" class="t-amber">w = −225 J</text>
+    <text x="260" y="170" text-anchor="middle" class="t-b">ΔE = +300 J either way</text>
+  </svg><div class="cap">The cold-attempt problem as a picture. The heat and the work are different on each path. Their sum is fixed by the two levels.</div></div>
+
+  <div class="says">"The change in internal energy (ΔE) only depends on the starting (E<sub>i</sub>) and final (E<sub>f</sub>) values, not how the energy change was accomplished. This type of behavior describes a <b>state function</b>." "Although the paths and path lengths are different, the altitude change is the same… Similarly, displacement is a state function. In chemistry, Pressure and Volume are also state functions. Heat and Work are not state functions."</div>
+
+  <div class="tw"><table class="t">
+    <tr><th class="l">State functions (fixed by the state)</th><th class="l">Path functions (belong to the route)</th></tr>
+    <tr><td class="l">internal energy E (or U)</td><td class="l">heat q</td></tr>
+    <tr><td class="l">enthalpy H (section 4)</td><td class="l">work w</td></tr>
+    <tr><td class="l">pressure P, volume V, temperature T</td><td class="l">distance walked, time taken</td></tr>
+    <tr><td class="l">altitude, displacement (her examples)</td><td class="l"></td></tr>
+  </table></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Ask: is the quantity a property of the state or of the trip?</b> Test: could you measure it by looking only at the system now, with no knowledge of its history? Yes means state function.</li>
+    <li><b>For a state function,</b> write Δ = final − initial. It is the same for every path between those two states, and zero for a round trip.</li>
+    <li><b>For two paths between the same states,</b> get ΔE from the path where you know both q and w. Then use that same ΔE on the other path to find its missing q or w.</li>
+    <li><b>For a chain of steps,</b> add the ΔE (or ΔH) values. For a reversed step, flip the sign.</li></ol></div>
+
+  <div class="why">Step 3 works because ΔE is pinned by the endpoints while q and w are free to trade off against each other. Any extra work the system does on one route has to be paid for by exactly that much extra heat coming in, or it would not arrive at the same energy.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Sort a list: state function or not</b><span>Spot it: "which of the following are state functions?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>Classify each as a state function or not: (a) the temperature of a gas, (b) the heat released when a fuel burns, (c) the volume of a balloon, (d) the work done by an expanding gas, (e) internal energy, (f) the distance you walked up a mountain, (g) your change in altitude, (h) enthalpy.</span>
+        <ol class="wk"><li>(a) T: state function. A thermometer reads it now, with no history needed.</li>
+        <li>(b) Heat: not a state function. It depends on how the burn was carried out (open flask or sealed bomb give different q, section 4).</li>
+        <li>(c) V: state function. (d) Work: not a state function. Expanding against a higher outside pressure does more work for the same volume change.</li>
+        <li>(e) E: state function. (f) Distance walked: not. (g) Altitude change: state function. (h) H: state function, because it is built only from E, P and V.</li></ol>
+        <span class="ans">Answer: state functions: (a), (c), (e), (g), (h). Not: (b), (d), (f).</span><span class="chk">Check: every "not" is something that only exists during a process.</span></div></div>
+
+    <div class="type"><b>Two paths between the same states: find the missing q or w</b><span>Spot it: "by a different route between the same two states". One path has both q and w. The other is missing one.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A system goes from state A to state B. By one route it releases 2.10 kJ of heat and has 0.60 kJ of work done on it. By a second route between the same states, no work is done at all. How much heat is transferred on the second route?</span>
+        <ol class="wk"><li>Route 1: q = −2.10 kJ, w = +0.60 kJ. ΔE = (−2.10 kJ) + (+0.60 kJ) = −1.50 kJ.</li>
+        <li>Same endpoints, so route 2 has ΔE = −1.50 kJ as well.<span class="y">E is a state function.</span></li>
+        <li>Route 2: w = 0, so q = ΔE − w = (−1.50 kJ) − 0 = −1.50 kJ.</li></ol>
+        <span class="ans">Answer: q = −1.50 kJ (1.50 kJ released)</span><span class="chk">Check: on route 2 all of the energy loss has to leave as heat, because the work route is closed.</span></div></div>
+
+    <div class="type"><b>A round trip (cycle)</b><span>Spot it: "returns to its original state", "cycle", or "A → B and then back to A".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A gas is put through a series of steps and ends in exactly the state it started in. Over the whole cycle it absorbs a net 640 J of heat. What is ΔE for the cycle, and what is the net work?</span>
+        <ol class="wk"><li>Final state = initial state, so ΔE = E<sub>final</sub> − E<sub>initial</sub> = 0.<span class="y">A state function has one value per state.</span></li>
+        <li>0 = q + w, so w = −q = −(+640 J) = −640 J.</li>
+        <li>The gas did a net 640 J of work on the surroundings.</li></ol>
+        <span class="ans">Answer: ΔE = 0; w = −640 J</span><span class="chk">Check: the cycle turned 640 J of heat into 640 J of work and left the gas unchanged. q and w over the cycle are not zero, which is one more proof that they are not state functions.</span></div></div>
+
+    <div class="type"><b>A chain of steps, or a step run backwards</b><span>Spot it: ΔE (or ΔH) given for A → B and B → C, asked for A → C or for a reverse.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>For a system, ΔE = +120 kJ for the change A → B and ΔE = −45 kJ for B → C. What is ΔE for C → A?</span>
+        <ol class="wk"><li>A → C is A → B followed by B → C: ΔE = (+120 kJ) + (−45 kJ) = +75 kJ.<span class="y">Changes in a state function add along a route.</span></li>
+        <li>C → A is the reverse of A → C: ΔE = −75 kJ.<span class="y">Reversing swaps final and initial, so the difference changes sign.</span></li></ol>
+        <span class="ans">Answer: ΔE(C → A) = −75 kJ</span><span class="chk">Check: the full loop A → B → C → A must total zero: 120 − 45 − 75 = 0.</span></div></div>
+
+    <div class="type"><b>Explain it (free response)</b><span>Spot it: "explain why ΔE does not depend on the path" or "why are heat and work not state functions?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · model answer</span>Explain why ΔE for a process depends only on the initial and final states, while q and w do not.</span>
+        <ol class="wk"><li>Internal energy is the total kinetic and potential energy of the particles in the system. That total is set by the system's present state (substances, amounts, T, P, V), so each state has one value of E.</li>
+        <li>So ΔE = E<sub>final</sub> − E<sub>initial</sub> is the same whichever route connects the two states. This is what "state function" means. It is like the altitude change between the base and the summit in her mountain picture.</li>
+        <li>Heat and work are not properties of a state. They are amounts of energy transferred during a process, and the same change of state can be done with different combinations of them (more heat and less work, or the reverse), like different path lengths up the mountain.</li>
+        <li>Only their sum is fixed: q + w = ΔE.</li></ol>
+        <span class="ans">Key words to have: property of the state, final minus initial, independent of path, q and w are transfers that depend on the path, their sum is fixed.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"q and w both depend on the path, so ΔE = q + w must depend on the path too."</div>
+    <div class="ok"><span class="lab">Right</span>"q and w each depend on the path, but they trade off exactly. Whatever one route gains in q it loses in w. The sum is fixed by the two states."</div></div>
+
+  <div class="trap">"A state function is something that stays constant." No. Temperature is a state function and it changes all the time. State function means the <i>size of the change</i> does not depend on the route.</div>
+  <div class="trap">"ΔH = q, and H is a state function, so heat is a state function." ΔH equals q only for one special kind of path, constant pressure (section 4). Naming the path is what pins q down. In general q depends on the route.</div>
+  <div class="trap">Thinking a round trip must have q = 0 and w = 0. Only the state functions return to zero change. The system can absorb heat and do work on every lap, as an engine does.</div>
+
+  <div class="back">Without looking: use her mountain to say what a state function is. Then name five state functions and the two quantities that are not.</div>
+
+  <div class="pset" id="practice-state"><div class="psh"><b>Now you: state functions</b><span>In each one, first write down what is fixed by the endpoints.</span></div>
+    <article class="p" id="9c-22" data-ans="C" data-topic="state functions · classify" data-src="new">
+      <div class="pq"><p>Which of the following is NOT a state function?</p>
+        <ol class="choices" type="A"><li>internal energy</li><li>volume</li><li>work</li><li>enthalpy</li></ol></div>
+      <div class="sol"><p>Work is energy transferred by a push during a process. Its size depends on how the process is carried out, for example on the outside pressure the gas pushes against. E, V and H are properties of the state. Her slide: "Heat and Work are not state functions."</p><span class="ans">Answer: C</span></div>
+    </article>
+
+    <article class="p" id="9c-23" data-ans="-0.35" data-unit="kJ" data-tol="2" data-topic="state functions · two paths" data-src="new">
+      <div class="pq"><p>On path 1 between two states, a system releases 1.20 kJ of heat and has 0.35 kJ of work done on it. On path 2 between the same two states, the system does 0.50 kJ of work. Find q for path 2 in kJ, with its sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Get ΔE from path 1. It is the same on path 2.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Path 1: ΔE = (−1.20 kJ) + (+0.35 kJ) = −0.85 kJ.</li>
+        <li>Path 2: same states, so ΔE = −0.85 kJ. w = −0.50 kJ (does work).</li>
+        <li>q = ΔE − w = (−0.85 kJ) − (−0.50 kJ) = −0.35 kJ.</li></ol>
+        <div class="eq">q<sub>2</sub> = ΔE − w<sub>2</sub> = (−0.85 kJ) − (−0.50 kJ) = −0.35 kJ</div>
+        <span class="ans">Answer: q = −0.35 kJ (0.35 kJ released)</span><span class="chk">Check: the system must lose 0.85 kJ in total. It loses 0.50 kJ as work, so the other 0.35 kJ leaves as heat.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-24" data-ans="-265" data-unit="J" data-tol="1" data-topic="state functions · there and back" data-src="new">
+      <div class="pq"><p>Going from state A to state B, a gas absorbs 310 J of heat and does 120 J of work. It is then returned from B to A by a different route, during which 75 J of work is done on the gas. Find q for the return trip in J, with its sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>ΔE for B → A is the negative of ΔE for A → B, whatever the route.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>A → B: ΔE = (+310 J) + (−120 J) = +190 J.</li>
+        <li>B → A: ΔE = −190 J.<span class="y">Reversing the change swaps initial and final. The route back does not matter.</span></li>
+        <li>Return trip: w = +75 J. q = ΔE − w = (−190 J) − (+75 J) = −265 J.</li></ol>
+        <div class="eq">q<sub>return</sub> = (−190 J) − (+75 J) = −265 J</div>
+        <span class="ans">Answer: q = −265 J (265 J released on the way back)</span><span class="chk">Check the whole cycle: total q = 310 − 265 = +45 J, total w = −120 + 75 = −45 J, sum = 0. A round trip must give ΔE = 0.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-25" data-ans="69" data-unit="kJ" data-tol="1" data-topic="state functions · chain with a reversed step" data-src="new">
+      <div class="pq"><p>For a system, ΔE = +52 kJ for the change A → B, and ΔE = −17 kJ for the change C → B. What is ΔE for A → C, in kJ?</p></div>
+      <details class="hint"><summary>Hint</summary><div>To get from A to C you can go A → B and then B → C. One of the given steps points the wrong way.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Route: A → B, then B → C.</li>
+        <li>B → C is the reverse of the given C → B: ΔE = −(−17 kJ) = +17 kJ.</li>
+        <li>ΔE(A → C) = (+52 kJ) + (+17 kJ) = +69 kJ.</li></ol>
+        <div class="eq">ΔE(A → C) = ΔE(A → B) + ΔE(B → C) = (+52 kJ) + (+17 kJ) = +69 kJ</div>
+        <span class="ans">Answer: ΔE = +69 kJ</span><span class="chk">Check with levels: put A at 0. B is at +52. C → B is −17, so C sits 17 above B, at +69.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-26" data-topic="state functions · explain" data-src="new">
+      <div class="pq"><p>(a) Use your teacher's mountain picture to explain what a state function is. (b) A gas goes from state 1 to state 2. Of these six quantities, say which are fixed once you know the two states and which are not: ΔE, q, w, ΔH, ΔT, ΔV. (c) Explain why q and w are not fixed even though q + w is.</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>(a) Two paths up the mountain, X and Y, have different lengths, but the altitude change from base to summit is the same, because altitude depends only on where you are. A state function is a property like altitude: its value depends only on the present state of the system, so its change depends only on the initial and final states and not on the path.</li>
+        <li>(b) Fixed by the two states: ΔE, ΔH, ΔT, ΔV. Not fixed: q and w.</li>
+        <li>(c) Heat and work are energy transfers during the process, not properties of the system. The same change can be carried out with different amounts of each, for example warming water with a flame (all q) or by stirring (all w). Because energy is conserved, the total that crosses the boundary must equal ΔE, so the sum q + w is fixed even though each part is not.</li></ol>
+        <span class="ans">Key words to have: depends only on initial and final states, independent of path, transfers not properties, sum fixed by conservation of energy.</span></div>
+    </article>
+
+    <article class="p" id="9c-27" data-ans="1171" data-unit="J" data-tol="1" data-topic="state functions · two routes with PV work" data-src="new">
+      <div class="pq"><p>A gas is taken from state 1 to state 2 by two routes. Route A (several stages): overall the gas absorbs 925 J of heat and does 210. J of work. Route B (one stage): the gas expands from 2.00 L to 5.00 L against a constant external pressure of 1.50 atm while it absorbs heat. How much heat does the gas absorb on route B, in J?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Route A gives you ΔE. Route B's work comes from w = −PΔV.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Then q<sub>B</sub> = ΔE − w<sub>B</sub>, with w<sub>B</sub> negative.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Route A: ΔE = (+925 J) + (−210. J) = +715 J.</li>
+        <li>Route B work: ΔV = 5.00 L − 2.00 L = +3.00 L. w = −(1.50 atm)(+3.00 L) = −4.50 L·atm × (101.3 J / 1 L·atm) = −455.85 J.</li>
+        <li>Same two states, so ΔE = +715 J on route B as well.</li>
+        <li>q<sub>B</sub> = ΔE − w<sub>B</sub> = (+715 J) − (−455.85 J) = +1170.85 J → +1171 J.</li></ol>
+        <div class="eq">q<sub>B</sub> = (+715 J) − [−(1.50 atm)(3.00 L)(101.3 J/L·atm)] = +1171 J</div>
+        <span class="ans">Answer: q = +1171 J on route B</span><span class="chk">Check: route B does more work (456 J against 210 J), so it must take in more heat than route A's 925 J to reach the same state.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>State functions (E, H, P, V, T): change = final − initial, same for every path, zero for a round trip, sign flips on reversing. Heat and work are not state functions, but q + w always equals ΔE.</div>
+
+  <!-- ============================================================ FAMILY 4 -->
+  <h2 id="enthalpy">4 · Enthalpy: ΔH is the heat at constant pressure</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Then read on either way.</span></div>
+    <article class="p" id="9c-28" data-ans="-85.8" data-unit="kJ" data-tol="0.5" data-topic="enthalpy · ΔE from heat at constant P" data-src="new">
+      <div class="pq"><p>A reaction is run in an open beaker at a constant pressure of 1.00 atm. It releases 84.5 kJ of heat, and the gas it produces makes the system's volume grow by 12.4 L. What is ΔE for the reaction, in kJ? (While you are at it: what is ΔH?)</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>Energy leaves this system by two routes. The heat is one. What is the other, and how big is it?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q = −84.5 kJ (heat released). Because the pressure is constant, this heat is ΔH: ΔH = −84.5 kJ.<span class="y">ΔH is defined so that it equals the heat at constant pressure. This section shows why.</span></li>
+        <li>The system expanded, so it did work: w = −PΔV = −(1.00 atm)(+12.4 L) = −12.4 L·atm × (101.3 J / 1 L·atm) = −1256 J = −1.256 kJ.</li>
+        <li>ΔE = q + w = (−84.5 kJ) + (−1.256 kJ) = −85.756 kJ → −85.8 kJ.</li></ol>
+        <div class="eq">ΔE = q<sub>p</sub> + w = (−84.5 kJ) + [−(1.00 atm)(12.4 L)(0.1013 kJ/L·atm)] = −85.8 kJ</div>
+        <span class="ans">Answer: ΔE = −85.8 kJ (and ΔH = −84.5 kJ)</span><span class="chk">Check: the reaction lost 85.8 kJ in total. Only 84.5 kJ of it showed up as heat, because 1.3 kJ was spent pushing the air back. ΔH and ΔE differ by exactly that work.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">Enthalpy is a bookkeeping quantity, H = E + PV, built so that its change equals something you can measure with a thermometer: the heat that flows in or out when a process happens at constant pressure. ΔH = q<sub>p</sub>.</div>
+
+  <div class="going"><b class="lab">What is going on</b><div class="tql">
+    <p><b>The problem enthalpy solves.</b> Nearly all chemistry on a lab bench happens in containers open to the air, so the pressure stays at whatever the atmosphere is. Section 2 showed that under those conditions a reaction that makes or uses up gas trades some energy with the surroundings as work. So the heat you measure is not the whole energy change. From the first law, with only PV work:</p>
+    <div class="eq">q<sub>p</sub> = ΔE − w = ΔE − (−PΔV) = ΔE + PΔV</div>
+    <p>(The little p means "at constant pressure".) Chemists measure q<sub>p</sub> all the time. It would be convenient if q<sub>p</sub> were the change in some state function, so it could be tabulated and added up like altitude changes. ΔE is not it, because of the extra PΔV. So a new state function was defined with the PV part built in:</p>
+    <div class="eq big">H = E + PV</div>
+    <p><b>What enthalpy is, and is not.</b> Enthalpy is not a new kind of energy that molecules carry in addition to their internal energy. The only energy stored in the system is E. H is E plus the product PV: a quantity with energy units, defined for convenience. You can read the PV term as the energy cost of the room the system takes up at pressure P. If the system needs more room (ΔV &gt; 0), the heat that must be supplied at constant pressure is ΔE plus the work of making that room. Because E, P and V are all state functions, H is a state function too.</p>
+    <p><b>The derivation, one line at a time</b> (this is her "Enthalpy at Constant Pressure" slide):</p></div></div>
+
+  <div class="tw"><table class="t">
+    <tr><th>Line</th><th class="l">Statement</th><th class="l">Reason</th></tr>
+    <tr><td>1</td><td class="l">H = E + PV</td><td class="l">the definition of enthalpy</td></tr>
+    <tr><td>2</td><td class="l">ΔH = ΔE + Δ(PV)</td><td class="l">take the change of each side</td></tr>
+    <tr><td>3</td><td class="l">Δ(PV) = P<sub>f</sub>V<sub>f</sub> − P<sub>i</sub>V<sub>i</sub> = P(V<sub>f</sub> − V<sub>i</sub>) = PΔV</td><td class="l">constant pressure: P<sub>f</sub> = P<sub>i</sub> = P, so P factors out. On her slide this is "ΔPV = 0": the part containing a change in P vanishes, leaving PΔV</td></tr>
+    <tr><td>4</td><td class="l">ΔH = ΔE + PΔV</td><td class="l">put line 3 into line 2</td></tr>
+    <tr><td>5</td><td class="l">ΔE = q + w &nbsp;and&nbsp; w = −PΔV</td><td class="l">first law, and the only work is PV work</td></tr>
+    <tr><td>6</td><td class="l">ΔH = (q + w) + PΔV = q + w − w</td><td class="l">PΔV is the same thing as −w</td></tr>
+    <tr><td>7</td><td class="l"><b>ΔH = q<sub>p</sub></b></td><td class="l">the w terms cancel. What is left is the heat at constant pressure</td></tr>
+  </table></div>
+
+  <div class="fig" id="f-deriv"><img src="img/9c-deriv.jpg" alt="Her slide: delta H equals delta E plus delta of PV equals delta E plus delta P V plus P delta V. If the pressure is constant then delta P V equals 0. Delta H equals delta E plus 0 plus P delta V. By definition delta E equals q plus w and w equals minus P delta V. Delta H equals q plus w minus w equals q sub P"><div class="cap">Her version of the same derivation. Red is the first law, blue is the PV work. The work appears twice with opposite signs and cancels.</div></div>
+
+  <div class="says">"The enthalpy (H) of a substance is defined as the sum of its internal energy and its pressure-volume product. H = E + PV. Since U, P and V are state functions, enthalpy is also a state function." In her red box: "Enthalpy is the heat (flow) at constant pressure."</div>
+
+  <div class="going"><b class="lab">Why a coffee cup measures ΔH and a bomb measures ΔE</b><div class="tql">
+    <p><b>Coffee-cup calorimeter.</b> The lid is loose and the cup is open to the room, so the contents stay at atmospheric pressure the whole time. Constant pressure means the heat you calculate from the temperature change is q<sub>p</sub>, and q<sub>p</sub> is ΔH. On page 9B you found q<sub>rxn</sub> = −q<sub>soln</sub> in a coffee cup. That q<sub>rxn</sub> is the ΔH for the amount that reacted.</p>
+    <p><b>Bomb calorimeter.</b> The bomb is a sealed, rigid steel container. Its volume cannot change, so ΔV = 0 and w = 0. Then the first law gives ΔE = q + 0, so the heat you measure is ΔE: <span class="m">q<sub>v</sub> = ΔE</span>. The pressure inside is not constant (it jumps when the sample burns), so this heat is not ΔH. That is her red "ΔH ≠ q".</p>
+    <p><b>How different are the two numbers?</b> They differ by PΔV, the work term. That is small, usually a few kJ out of hundreds, and it is only non-zero when the number of moles of gas changes. For reactions that involve only solids, liquids and solutions, ΔH and ΔE are practically equal.</p></div></div>
+
+  <div class="fig" id="f-dhq"><img src="img/9c-dhq.jpg" alt="Her slide figures side by side: a styrofoam coffee-cup calorimeter with green label delta H equals q, and a bomb calorimeter with red label delta H not equal to q"><div class="cap">From her slide. Left: open cup, constant pressure, so the measured heat is ΔH (green). Right: sealed rigid bomb, constant volume, so the measured heat is ΔE and ΔH ≠ q (red).</div></div>
+
+  <div class="fig" id="f-bars"><svg viewBox="0 0 520 210" role="img" aria-label="Bar picture: in a rigid bomb all of delta E leaves as heat; in an open cup with gas produced, part leaves as heat equal to delta H and part as work">
+    <text x="20" y="24" class="t-b">Rigid sealed bomb (constant V): w = 0</text>
+    <rect x="20" y="34" width="460" height="36" class="s-ink f-teal"/><text x="250" y="57" text-anchor="middle">all of ΔE leaves as heat: q = ΔE</text>
+    <text x="20" y="108" class="t-b">Open cup (constant P), reaction makes gas</text>
+    <rect x="20" y="118" width="380" height="36" class="s-ink f-teal"/><text x="210" y="141" text-anchor="middle">leaves as heat: q = ΔH</text>
+    <rect x="400" y="118" width="80" height="36" class="s-ink f-amber"/><text x="440" y="141" text-anchor="middle" class="t-amber t-b">work</text>
+    <text x="20" y="184">same ΔE in both rows. In the cup a slice of it</text><text x="20" y="202">goes to pushing back the air, so q is smaller.</text>
+  </svg><div class="cap">The same exothermic, gas-producing reaction run two ways. The total energy lost (the full bar) is ΔE. The heat you measure is the teal part. Only at constant pressure is that teal part called ΔH.</div></div>
+
+  <div class="going"><b class="lab">The sign of ΔH and the enthalpy diagram</b><div class="tql">
+    <p>For a reaction, <span class="m">ΔH = H<sub>products</sub> − H<sub>reactants</sub></span>. It carries the same sign rule as q, because at constant pressure it is q.</p>
+    <ul class="tight"><li><b>ΔH &lt; 0, exothermic.</b> The products have less enthalpy than the reactants. The difference flows out as heat. The surroundings (the solution, the thermometer, your hand) warm up.</li>
+      <li><b>ΔH &gt; 0, endothermic.</b> The products have more enthalpy than the reactants. The difference has to flow in as heat. The surroundings cool down.</li></ul>
+    <p>An enthalpy diagram is a pair of horizontal levels on a vertical H axis. Reactants on one level, products on the other, and an arrow from reactants to products labelled with ΔH. Arrow down means exothermic. Arrow up means endothermic. The length of the arrow is the size of ΔH. Your teacher writes a positive ΔH with no plus sign ("ΔH = 206 kJ"): no sign means positive, which means endothermic.</p></div></div>
+
+  <div class="fig" id="f-levels"><svg viewBox="0 0 520 260" role="img" aria-label="Two enthalpy level diagrams. Exothermic: 2 H2 plus O2 above 2 H2O liquid, arrow down, delta H minus 572 kilojoules. Endothermic: N2 plus O2 below 2 NO, arrow up, delta H plus 181 kilojoules">
+    <line x1="14" y1="240" x2="14" y2="24" class="g-axis"/><polygon points="14,14 9,26 19,26" class="dot"/><text x="24" y="22" class="t-muted">H</text>
+    <text x="60" y="22" class="t-b">EXOTHERMIC</text>
+    <line x1="34" y1="70" x2="150" y2="70" class="s-ink"/><text x="34" y="60">2 H₂ + O₂</text>
+    <line x1="120" y1="210" x2="240" y2="210" class="s-ink"/><text x="150" y="230">2 H₂O(l)</text>
+    <line x1="135" y1="72" x2="135" y2="194" class="s-amber"/><polygon points="135,208 128,192 142,192" fill="var(--amber)"/>
+    <text x="146" y="134" class="t-amber t-b">ΔH =</text><text x="146" y="152" class="t-amber t-b">−572 kJ</text><text x="146" y="170" class="t-amber">heat out</text>
+    <line x1="262" y1="30" x2="262" y2="244" class="g-grid"/>
+    <text x="300" y="22" class="t-b">ENDOTHERMIC</text>
+    <line x1="280" y1="210" x2="400" y2="210" class="s-ink"/><text x="282" y="230">N₂ + O₂</text>
+    <line x1="370" y1="70" x2="500" y2="70" class="s-ink"/><text x="420" y="60">2 NO</text>
+    <line x1="385" y1="208" x2="385" y2="86" class="s-teal"/><polygon points="385,72 378,88 392,88" fill="var(--teal)"/>
+    <text x="396" y="134" class="t-teal t-b">ΔH =</text><text x="396" y="152" class="t-teal t-b">+181 kJ</text><text x="396" y="170" class="t-teal">heat in</text>
+  </svg><div class="cap">Two reactions from her slides. Left: burning hydrogen drops 572 kJ in enthalpy, released as heat. Right: making NO climbs 181 kJ, absorbed as heat.</div></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Read the conditions.</b> Open container, coffee cup, "at constant pressure", "at 1 atm": the heat is ΔH. Sealed rigid container, bomb, "constant volume": the heat is ΔE.</li>
+    <li><b>Sign the heat from the system's point of view.</b> Released or solution warms: negative. Absorbed or solution cools: positive.</li>
+    <li><b>To go between ΔH and ΔE,</b> use <span class="m">ΔH = ΔE + PΔV</span> (or the same thing in words: ΔE = q<sub>p</sub> + w). Work out PΔV in L·atm, convert with 101.3 J per L·atm, then to kJ, and only then combine.</li>
+    <li><b>For a diagram,</b> draw two levels, put the higher-enthalpy side on top, draw the arrow from reactants to products and label it with ΔH and its sign.</li>
+    <li><b>For a definition,</b> always attach the condition: "ΔH is the heat absorbed or released <i>at constant pressure</i>."</li></ol></div>
+
+  <div class="why">ΔH = ΔE + PΔV and ΔE = q<sub>p</sub> + w are the same equation, because ΔH = q<sub>p</sub> and PΔV = −w. Use whichever matches the words in the problem. If the problem talks about heat and work, think first law. If it hands you ΔH or ΔE and a volume change, use the PΔV form.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Heat measured at constant pressure: name ΔH and its sign</b><span>Spot it: a heat measured in a coffee cup or open container, and "what is ΔH?" or "is it endothermic or exothermic?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>When 0.100 mol of NH<sub>4</sub>NO<sub>3</sub> dissolves in water in a coffee-cup calorimeter, the water gives up 2.57 kJ of heat and its temperature falls. What is ΔH for this amount, and per mole? Is the process endothermic or exothermic?</span>
+        <ol class="wk"><li>System: the dissolving NH<sub>4</sub>NO<sub>3</sub>. Surroundings: the water. The water lost 2.57 kJ, so the system gained it: q = +2.57 kJ.<span class="y">q<sub>rxn</sub> = −q<sub>soln</sub>, from page 9B.</span></li>
+        <li>Coffee cup means constant pressure, so ΔH = q<sub>p</sub> = +2.57 kJ for 0.100 mol.</li>
+        <li>Per mole: (+2.57 kJ) / (0.100 mol) = +25.7 kJ/mol.</li>
+        <li>ΔH is positive: endothermic. The system absorbed heat, which is why the water (the surroundings) got colder.</li></ol>
+        <span class="ans">Answer: ΔH = +2.57 kJ for this amount, +25.7 kJ/mol; endothermic</span><span class="chk">Check: thermometer went down, so the surroundings lost heat, so the system gained it: positive.</span></div></div>
+
+    <div class="type"><b>ΔE from the heat and volume change at constant pressure</b><span>Spot it: "at a constant pressure of … atm", a heat, and "the volume increases/decreases by … L". Asked for ΔH, ΔE or both.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>A reaction at a constant pressure of 1.00 atm absorbs 15.8 kJ of heat, and the volume of the system decreases by 4.50 L. Find ΔH and ΔE.</span>
+        <ol class="wk"><li>Constant pressure: ΔH = q<sub>p</sub> = +15.8 kJ (absorbed).</li>
+        <li>ΔV = −4.50 L (decreases). w = −PΔV = −(1.00 atm)(−4.50 L) = +4.50 L·atm.<span class="y">The system shrank, so the atmosphere did work on it.</span></li>
+        <li>Convert: 4.50 L·atm × (101.3 J / 1 L·atm) = 455.9 J = +0.456 kJ.</li>
+        <li>ΔE = q + w = (+15.8 kJ) + (+0.456 kJ) = +16.256 kJ → +16.3 kJ.</li></ol>
+        <span class="ans">Answer: ΔH = +15.8 kJ; ΔE = +16.3 kJ</span><span class="chk">Check with ΔH = ΔE + PΔV: 16.256 + (−0.456) = 15.8. Both forms agree.</span></div></div>
+
+    <div class="type"><b>ΔE from ΔH for a reaction that changes the moles of gas</b><span>Spot it: a thermochemical equation, a temperature and pressure, and "what is ΔE?" or "how much heat would a bomb calorimeter measure?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · links to Chapter 8</span>2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ at 25.0 °C and 1.00 atm. Find the work and ΔE when the reaction runs as written at constant pressure.</span>
+        <ol class="wk"><li>Gas before: 2 + 1 = 3 mol. Gas after: 0 mol (the water is liquid). The gas volume that disappears is V = nRT/P = (3 mol)(0.08206 L·atm/mol·K)(298.15 K) / (1.00 atm) = 73.40 L. So ΔV = −73.40 L.<span class="y">Liquid water takes up 0.036 L, which is nothing next to 73 L.</span></li>
+        <li>w = −PΔV = −(1.00 atm)(−73.40 L) = +73.40 L·atm × (101.3 J / 1 L·atm) = +7435 J = +7.44 kJ.<span class="y">The atmosphere pushes in as the gases vanish: work done on the system.</span></li>
+        <li>q<sub>p</sub> = ΔH = −572 kJ.</li>
+        <li>ΔE = q + w = (−572 kJ) + (+7.44 kJ) = −564.56 kJ → −565 kJ.</li></ol>
+        <span class="ans">Answer: w = +7.44 kJ; ΔE = −565 kJ</span><span class="chk">Check the meaning: in a sealed bomb (no work) this reaction would release 565 kJ. In the open it releases 572 kJ, because the 7 kJ of work the atmosphere does on the system also has to leave as heat. A difference of about 1%, which is typical.</span></div></div>
+
+    <div class="type"><b>Which calorimeter measures which quantity (explain)</b><span>Spot it: "why does a coffee-cup calorimeter give ΔH?" or "is the heat from a bomb calorimeter equal to ΔH?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · model answer</span>A student burns a sample in a bomb calorimeter and reports "ΔH = −2050 J". What is wrong with that label, and what would be right?</span>
+        <ol class="wk"><li>A bomb is rigid and sealed, so the volume is constant, ΔV = 0 and no PV work is done: w = 0.</li>
+        <li>With w = 0 the first law gives ΔE = q. So the −2050 J is q<sub>v</sub> = ΔE.</li>
+        <li>ΔH equals the heat only at constant pressure. Inside a bomb the pressure changes, so here ΔH ≠ q.</li>
+        <li>Correct label: "ΔE = −2050 J". To get ΔH you would add the PΔV correction, ΔH = ΔE + Δ(PV), which matters only if the moles of gas change.</li></ol>
+        <span class="ans">Key words to have: constant volume, w = 0, q<sub>v</sub> = ΔE; ΔH = q only at constant pressure (coffee cup).</span></div></div>
+
+    <div class="type"><b>Draw or read an enthalpy diagram</b><span>Spot it: "sketch an enthalpy diagram", or a diagram with two levels and questions about it.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>For N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 NO(g), ΔH = 181 kJ. (a) Draw the enthalpy diagram. (b) Which has more enthalpy, the reactants or the products, and by how much? (c) If this reaction ran in a container you were holding, would it feel warm or cold?</span>
+        <ol class="wk"><li>(a) No sign on 181 means +181 kJ: endothermic. Draw the level for N<sub>2</sub> + O<sub>2</sub> low and the level for 2 NO high. Arrow from the low level up to the high one, labelled ΔH = +181 kJ. This is the right-hand diagram above.</li>
+        <li>(b) ΔH = H<sub>products</sub> − H<sub>reactants</sub> = +181 kJ, so the products (2 mol NO) have 181 kJ more enthalpy than the reactants (1 mol N<sub>2</sub> and 1 mol O<sub>2</sub>).</li>
+        <li>(c) Cold. The reaction must absorb 181 kJ of heat to climb to the higher level, and it takes that heat from the surroundings, which include your hand.</li></ol>
+        <span class="ans">Answer: products are 181 kJ higher; arrow points up; surroundings cool</span><span class="chk">Check: endothermic = arrow up = heat in = surroundings colder. All four go together.</span></div></div>
+
+    <div class="type"><b>Define it (free response)</b><span>Spot it: "what is enthalpy?", "what does ΔH mean?", "how is ΔH different from ΔE?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · model answer</span>Define enthalpy and the enthalpy change, and state how ΔH differs from ΔE.</span>
+        <ol class="wk"><li>Enthalpy is a state function defined as H = E + PV: the internal energy of the system plus the product of its pressure and volume.</li>
+        <li>The enthalpy change ΔH of a process equals the heat absorbed or released by the system when the process takes place at constant pressure: ΔH = q<sub>p</sub>.</li>
+        <li>ΔE is the total energy change of the system, heat plus work: ΔE = q + w. It equals the heat only at constant volume.</li>
+        <li>The two differ by the pressure-volume work: ΔH = ΔE + PΔV. The difference is small unless the number of moles of gas changes.</li></ol>
+        <span class="ans">Key words to have: state function, H = E + PV, heat at constant pressure, differs from ΔE by PΔV.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"The solution got hotter, so heat was gained, so ΔH is positive."</div>
+    <div class="ok"><span class="lab">Right</span>"The solution is the surroundings. It gained heat, so the reaction (the system) lost it. ΔH is negative: exothermic."</div></div>
+
+  <div class="trap">"Enthalpy is another form of energy the system contains, alongside internal energy." The system stores only internal energy. H = E + PV is a defined combination whose change happens to equal the heat at constant pressure. When asked what ΔH is, answer "the heat exchanged at constant pressure", never "the enthalpy energy of the molecules".</div>
+  <div class="trap">"ΔH is the heat at constant volume." Backwards. Constant pressure: q = ΔH (coffee cup). Constant volume: q = ΔE (bomb). Link each to its container and you will not swap them.</div>
+  <div class="trap">Writing "ΔH = q" with no condition. It is true only at constant pressure with no work other than PV work. On a definition question the words "at constant pressure" are where the marks are.</div>
+  <div class="trap">Adding PΔV in L·atm to a ΔH in kJ. 12.4 L·atm is 1.26 kJ, not 12.4 kJ. Convert L·atm → J → kJ first.</div>
+  <div class="trap">"Exothermic means ΔH is positive because heat is produced." The sign is the system's. Producing heat means the system loses enthalpy: ΔH &lt; 0.</div>
+
+  <div class="back">Without looking: write H = E + PV and walk through why ΔH = q at constant pressure. Then say which calorimeter gives ΔH, which gives ΔE, and why.</div>
+
+  <div class="pset" id="practice-enthalpy"><div class="psh"><b>Now you: enthalpy</b><span>Before each calculation, write "constant P" or "constant V" at the top of your work.</span></div>
+    <article class="p" id="9c-29" data-ans="-43.7" data-unit="kJ" data-tol="0.5" data-topic="enthalpy · ΔE when the system shrinks" data-src="new">
+      <div class="pq"><p>A reaction at a constant pressure of 1.00 atm releases 46.2 kJ of heat, and the volume of the system decreases by 24.5 L. What is ΔE, in kJ?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>The system shrinks. Is the work done on it or by it? What sign does that give w?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>p</sub> = ΔH = −46.2 kJ (released).</li>
+        <li>ΔV = −24.5 L. w = −PΔV = −(1.00 atm)(−24.5 L) = +24.5 L·atm × (101.3 J / 1 L·atm) = +2482 J = +2.482 kJ.</li>
+        <li>ΔE = q + w = (−46.2 kJ) + (+2.482 kJ) = −43.718 kJ → −43.7 kJ.</li></ol>
+        <div class="eq">ΔE = (−46.2 kJ) + [−(1.00 atm)(−24.5 L)(0.1013 kJ/L·atm)] = −43.7 kJ</div>
+        <span class="ans">Answer: ΔE = −43.7 kJ</span><span class="chk">Check: heat left (−46.2) but work came in (+2.5), so the net loss is smaller than 46.2 kJ.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-30" data-ans="171.2" data-unit="kJ" data-tol="0.5" data-topic="enthalpy · ΔE from ΔH, gas made (Ch 8)" data-src="new">
+      <div class="pq"><p>NH<sub>4</sub>Cl(s) → NH<sub>3</sub>(g) + HCl(g), ΔH = +176.2 kJ. Take the reaction to occur as written at 25.0 °C and a constant pressure of 1.00 atm. What is ΔE, in kJ?</p></div>
+      <div class="given"><b>Look-up data:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15; 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint 1</summary><div>ΔH = ΔE + PΔV. The volume change is the volume of the gas that appears. How many moles of gas form?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>V = nRT/P for 2 mol of gas, then PΔV in L·atm → J → kJ, then ΔE = ΔH − PΔV.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Gas: 0 mol before, 2 mol after (1 NH<sub>3</sub> + 1 HCl). V = nRT/P = (2 mol)(0.08206 L·atm/mol·K)(298.15 K) / (1.00 atm) = 48.93 L. ΔV = +48.93 L.</li>
+        <li>PΔV = (1.00 atm)(48.93 L) = 48.93 L·atm × (101.3 J / 1 L·atm) = 4957 J = 4.957 kJ.</li>
+        <li>ΔE = ΔH − PΔV = 176.2 kJ − 4.957 kJ = 171.243 kJ → 171.2 kJ.</li></ol>
+        <div class="eq">ΔE = ΔH − PΔV = 176.2 kJ − (1.00 atm)(48.93 L)(0.1013 kJ/L·atm) = 171.2 kJ</div>
+        <span class="ans">Answer: ΔE = +171.2 kJ</span><span class="chk">Check the meaning: 176.2 kJ of heat goes in at constant pressure. About 5 kJ of that is spent pushing back the air to make room for 49 L of new gas, so the system keeps only 171.2 kJ.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-31" data-ans="B" data-topic="enthalpy · which calorimeter" data-src="new">
+      <div class="pq"><p>In which experiment is the measured heat of reaction equal to ΔH?</p>
+        <ol class="choices" type="A"><li>A combustion in a sealed, rigid bomb calorimeter.</li><li>A reaction in solution in a coffee-cup calorimeter open to the atmosphere.</li><li>Both.</li><li>Neither.</li></ol></div>
+      <div class="sol"><p>ΔH = q only at constant pressure. The coffee cup is open to the atmosphere, so its pressure is constant: her green "ΔH = q". The bomb is at constant volume, where the heat equals ΔE: her red "ΔH ≠ q".</p><span class="ans">Answer: B</span></div>
+    </article>
+
+    <article class="p" id="9c-32" data-topic="enthalpy · define and explain" data-src="new">
+      <div class="pq"><p>(a) Define enthalpy, and say in one sentence what ΔH measures. (b) Your teacher's slide shows a coffee-cup calorimeter labelled "ΔH = q" and a bomb calorimeter labelled "ΔH ≠ q". Explain both labels. (c) What does the heat from the bomb equal instead?</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>(a) Enthalpy is the state function H = E + PV (internal energy plus pressure × volume). ΔH is the heat absorbed or released by the system at constant pressure.</li>
+        <li>(b) Coffee cup: open to the atmosphere, so the pressure is constant. At constant pressure ΔH = ΔE + PΔV, and since ΔE = q + w with w = −PΔV, the work terms cancel and ΔH = q. So the heat found from the temperature change is ΔH.</li>
+        <li>(b) Bomb: sealed and rigid, so the volume is constant but the pressure is not. The condition for ΔH = q is not met, so ΔH ≠ q.</li>
+        <li>(c) At constant volume no PV work is done (ΔV = 0, w = 0), so ΔE = q. The bomb's heat is ΔE.</li></ol>
+        <span class="ans">Key words to have: H = E + PV, constant pressure gives q = ΔH, constant volume gives w = 0 and q = ΔE.</span></div>
+    </article>
+
+    <article class="p" id="9c-33" data-topic="enthalpy · draw a diagram" data-src="new">
+      <div class="pq"><p>CaO(s) + H<sub>2</sub>O(l) → Ca(OH)<sub>2</sub>(s), ΔH = −64.5 kJ. (a) Sketch the enthalpy diagram, with both levels and the arrow labelled. (b) Which has more enthalpy, the reactants or the product, and by how much? (c) A self-heating food can uses this reaction. Explain in terms of system and surroundings why the food gets hot.</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>(a) Vertical axis labelled H. Upper level: CaO(s) + H<sub>2</sub>O(l). Lower level: Ca(OH)<sub>2</sub>(s). Arrow pointing down from the upper level to the lower, labelled ΔH = −64.5 kJ. It looks like the left-hand diagram in this section.</li>
+        <li>(b) ΔH = H<sub>products</sub> − H<sub>reactants</sub> is negative, so the reactants are higher: 1 mol CaO plus 1 mol H<sub>2</sub>O has 64.5 kJ more enthalpy than 1 mol Ca(OH)<sub>2</sub>.</li>
+        <li>(c) The system is the reacting CaO and water. As it drops to the lower enthalpy level at constant pressure, 64.5 kJ per mole of reaction flows out as heat (q<sub>p</sub> = ΔH &lt; 0). The surroundings, which include the food, absorb that heat and their temperature rises.</li></ol>
+        <span class="ans">Key points: reactants on top, arrow down, −64.5 kJ, heat flows from system to surroundings.</span></div>
+    </article>
+
+    <article class="p" id="9c-34" data-ans="-4.05" data-unit="kJ" data-tol="1" data-topic="enthalpy · from coffee-cup data (9B link)" data-src="new">
+      <div class="pq"><p>A reaction is run in a coffee-cup calorimeter. The 150.0 g of solution warms from 21.40 °C to 27.85 °C. Taking the specific heat of the solution as 4.184 J/g·°C and ignoring the cup, what is ΔH for the amount of reaction that took place, in kJ? Give the sign.</p></div>
+      <div class="given"><b>Look-up data:</b> c(solution) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Find the heat the solution gained with q = mcΔT. The reaction is the system. And why is this heat a ΔH at all?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT = 27.85 °C − 21.40 °C = +6.45 °C.</li>
+        <li>q<sub>soln</sub> = mcΔT = (150.0 g)(4.184 J/g·°C)(6.45 °C) = +4048 J.</li>
+        <li>q<sub>rxn</sub> = −q<sub>soln</sub> = −4048 J = −4.05 kJ.<span class="y">The solution gained what the reaction lost.</span></li>
+        <li>The cup is open to the air, so the pressure is constant and q<sub>rxn</sub> = ΔH. ΔH = −4.05 kJ.</li></ol>
+        <div class="eq">ΔH = q<sub>p</sub> = −(150.0 g)(4.184 J/g·°C)(27.85 − 21.40 °C) = −4048 J = −4.05 kJ</div>
+        <span class="ans">Answer: ΔH = −4.05 kJ (exothermic)</span><span class="chk">Check: the temperature rose, so the reaction released heat: negative. Three sig figs, set by ΔT = 6.45 °C.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-35" data-ans="-123.1" data-unit="kJ" data-tol="0.5" data-topic="enthalpy · ΔH from a bomb's ΔE" data-src="new">
+      <div class="pq"><p>A bomb-calorimeter measurement gives ΔE = −125.0 kJ for a reaction. When the same reaction is run in the open at a constant pressure of 1.00 atm, the volume of the system increases by 18.6 L. What is ΔH, in kJ?</p></div>
+      <div class="given"><b>Look-up data:</b> 1 L·atm = 101.3 J.</div>
+      <details class="hint"><summary>Hint</summary><div>ΔH = ΔE + PΔV. Watch the units of the PΔV term.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>PΔV = (1.00 atm)(+18.6 L) = 18.6 L·atm × (101.3 J / 1 L·atm) = 1884 J = +1.884 kJ.</li>
+        <li>ΔH = ΔE + PΔV = (−125.0 kJ) + (+1.884 kJ) = −123.116 kJ → −123.1 kJ.</li></ol>
+        <div class="eq">ΔH = ΔE + PΔV = (−125.0 kJ) + (1.00 atm)(18.6 L)(0.1013 kJ/L·atm) = −123.1 kJ</div>
+        <span class="ans">Answer: ΔH = −123.1 kJ</span><span class="chk">Check the meaning: the reaction loses 125.0 kJ in total. In the open, 1.9 kJ of that goes out as expansion work, so only 123.1 kJ comes out as heat.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-36" data-ans="A" data-topic="enthalpy · compare ΔH and ΔE" data-src="new">
+      <div class="pq"><p>A reaction run at constant pressure releases heat and also produces gas, so the system expands. How do the sizes of ΔE and ΔH compare?</p>
+        <ol class="choices" type="A"><li>|ΔE| is larger than |ΔH|.</li><li>|ΔE| is smaller than |ΔH|.</li><li>They are equal.</li><li>It cannot be decided.</li></ol></div>
+      <div class="sol"><p>ΔH = q<sub>p</sub>, which is negative. The system expands, so w is negative too. ΔE = q<sub>p</sub> + w is a negative number plus another negative number, so it is more negative than ΔH. The system loses energy by two routes, and ΔH counts only the heat route. This is the cold-attempt problem: ΔH = −84.5 kJ, ΔE = −85.8 kJ.</p><span class="ans">Answer: A</span></div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>H = E + PV. At constant pressure ΔH = q (coffee cup). At constant volume ΔE = q (bomb). They differ by the work: ΔH = ΔE + PΔV. ΔH &lt; 0 exothermic, arrow down. ΔH &gt; 0 endothermic, arrow up.</div>
+
+  <!-- ============================================================ FAMILY 5 -->
+  <h2 id="thermo-eq">5 · Thermochemical equations</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Then read on either way.</span></div>
+    <article class="p" id="9c-37" data-ans="137.7" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · reverse and scale" data-src="new">
+      <div class="pq"><p>Given: N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g), ΔH = −91.8 kJ. What is ΔH for the reaction below? Give the sign.</p>
+        <div class="eq">3 NH<sub>3</sub>(g) → <span class="fr"><span>3</span><span>2</span></span> N<sub>2</sub>(g) + <span class="fr"><span>9</span><span>2</span></span> H<sub>2</sub>(g)</div></div>
+      <details class="hint"><summary>Hint</summary><div>Two things were done to the given equation. Compare where NH<sub>3</sub> sits, and compare its coefficient.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Direction: NH<sub>3</sub> is a product in the given equation and a reactant in the target. The target runs backwards, so the sign flips: +91.8 kJ for 2 NH<sub>3</sub> → N<sub>2</sub> + 3 H<sub>2</sub>.<span class="y">Going back up the hill costs exactly what coming down released.</span></li>
+        <li>Amount: the target has 3 NH<sub>3</sub> where the reversed equation has 2. Factor = 3/2. Check the others: 1 × 3/2 = 3/2 N<sub>2</sub> and 3 × 3/2 = 9/2 H<sub>2</sub>. It matches.</li>
+        <li>ΔH = (3/2)(+91.8 kJ) = +137.7 kJ.<span class="y">One and a half times as much reaction needs one and a half times the heat.</span></li></ol>
+        <div class="eq">ΔH = −<span class="fr"><span>3</span><span>2</span></span>(−91.8 kJ) = +137.7 kJ</div>
+        <span class="ans">Answer: ΔH = +137.7 kJ</span><span class="chk">Check: making ammonia is exothermic, so breaking it up must be endothermic: positive.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">A thermochemical equation is a balanced equation with a ΔH attached, and that ΔH is the heat for exactly the number of moles written. Change the amounts and ΔH scales with them. Run it backwards and ΔH changes sign.</div>
+
+  <div class="going"><b class="lab">What is going on</b><div class="tql">
+    <p><b>How to read one.</b> Take her example:</p>
+    <div class="eq">2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l) &nbsp;&nbsp; ΔH = −572 kJ</div>
+    <p>In words: when 2 moles of hydrogen gas react with 1 mole of oxygen gas to make 2 moles of liquid water at constant pressure, 572 kJ of heat is released. The coefficients are mole amounts, and the ΔH belongs to that whole set of amounts. The unit is kJ, not kJ/mol, because the "per" is the equation as written.</p>
+    <p><b>Why multiplying the equation multiplies ΔH.</b> ΔH is an amount of heat, and heat depends on how much stuff reacts. Burn two logs and you get twice the heat of one log. Double every coefficient and you have described twice as much reaction, so the heat doubles. Halve them and it halves. Enthalpy is an extensive property: it scales with amount.</p>
+    <p><b>Why reversing flips the sign.</b> ΔH = H<sub>products</sub> − H<sub>reactants</sub>, and H is a state function. Reversing the equation swaps which side is the products. The two levels have not moved, so the difference keeps its size and changes sign. If forming water from its elements releases 286 kJ, splitting that water back into its elements must absorb 286 kJ. Otherwise you could run the loop round and round and create energy from nothing.</p>
+    <p><b>Why fractions are allowed.</b> Coefficients here count moles, not single molecules. Half a mole of O<sub>2</sub> is a perfectly real amount (16.00 g), so H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l) is a legitimate thermochemical equation. Fractions show up whenever you want exactly 1 mol of one particular substance.</p>
+    <p><b>Why the state symbols matter.</b> H<sub>2</sub>O(l) and H<sub>2</sub>O(g) are the same molecules in different states, and it takes heat to turn the liquid into the gas (44 kJ per mole at 25 °C). So they sit at different enthalpy levels, and a reaction that ends at steam releases less heat than one that ends at liquid water: −484 kJ instead of −572 kJ for 2 mol. A ΔH is only valid for the states written beside it.</p></div></div>
+
+  <div class="fig" id="f-h2o"><svg viewBox="0 0 520 262" role="img" aria-label="Enthalpy levels: H2 gas plus half O2 gas at the top; H2O gas 242 kilojoules lower; H2O liquid 286 kilojoules lower. Forward arrow minus 286, reverse arrow plus 286">
+    <line x1="14" y1="246" x2="14" y2="24" class="g-axis"/><polygon points="14,14 9,26 19,26" class="dot"/><text x="24" y="22" class="t-muted">H</text>
+    <line x1="34" y1="54" x2="490" y2="54" class="s-ink"/><text x="60" y="44">H₂(g) + ½ O₂(g)</text>
+    <line x1="290" y1="189" x2="490" y2="189" class="s-ink"/><text x="408" y="180">H₂O(g)</text>
+    <line x1="34" y1="214" x2="490" y2="214" class="s-ink"/><text x="408" y="234">H₂O(l)</text>
+    <line x1="70" y1="56" x2="70" y2="198" class="s-amber"/><polygon points="70,212 63,196 77,196" fill="var(--amber)"/><text x="80" y="120" class="t-amber t-b">−286 kJ</text><text x="80" y="138" class="t-amber">forward</text>
+    <line x1="190" y1="212" x2="190" y2="70" class="s-teal"/><polygon points="190,56 183,72 197,72" fill="var(--teal)"/><text x="200" y="120" class="t-teal t-b">+286 kJ</text><text x="200" y="138" class="t-teal">reverse</text>
+    <line x1="330" y1="56" x2="330" y2="173" class="s-blue"/><polygon points="330,187 323,171 337,171" fill="var(--blue)"/><text x="340" y="120" class="t-blue t-b">−242 kJ</text><text x="340" y="138" class="t-blue">to steam</text>
+    <text x="300" y="206" class="t-muted">44 kJ gap</text>
+  </svg><div class="cap">One mole of water formed from its elements. Forward and reverse are the same gap with opposite signs. Stopping at steam is a shorter drop, because steam sits 44 kJ above liquid water.</div></div>
+
+  <div class="says">"Thermochemical equations show changes in both matter and energy. The energy corresponds to the equation as it is written. If the equation is changed, the energy term changes."
+    <div class="eq">H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l) &nbsp; ΔH&nbsp;=&nbsp;−286&nbsp;kJ</div>
+    Green box, "Change in coefficients: apply a multiplier":
+    <div class="eq">2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l) &nbsp; ΔH&nbsp;=&nbsp;−572&nbsp;kJ</div>
+    Blue box, "Reverse reaction: change the sign":
+    <div class="eq">H<sub>2</sub>O(l) → H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) &nbsp; ΔH&nbsp;=&nbsp;+286&nbsp;kJ</div></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Write the given equation and the target one above the other.</b></li>
+    <li><b>Direction.</b> Pick one substance and see whether it is on the same side in both. If it switched sides, the reaction is reversed: change the sign of ΔH.</li>
+    <li><b>Amount.</b> Factor = (coefficient in target) ÷ (coefficient in given), for that same substance. Confirm the factor works for every other substance. Multiply ΔH by it. Fractions are fine.</li>
+    <li><b>States.</b> Confirm every state symbol matches. If one differs, the given ΔH does not apply.</li>
+    <li><b>Write the new equation and its new ΔH on one line,</b> with sign and unit.</li>
+    <li><b>"Per mole of X":</b> divide the equation's ΔH by the coefficient of X.</li></ol></div>
+
+  <div class="why">Both rules come from one fact: ΔH is the difference in enthalpy between a stated amount of products and a stated amount of reactants. Scale the amounts and the difference scales. Swap which side is final and the difference changes sign.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>The same reaction multiplied, or reversed</b><span>Spot it: one equation with its ΔH, then the same reaction shown with bigger coefficients or written backwards.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>Consider the following reaction: CH<sub>4</sub>(g) + H<sub>2</sub>O(g) → CO(g) + 3 H<sub>2</sub>(g), ΔH = 206 kJ. What is the enthalpy for the following reactions: (a) 2 CH<sub>4</sub>(g) + 2 H<sub>2</sub>O(g) → 2 CO(g) + 6 H<sub>2</sub>(g); (b) CO(g) + 3 H<sub>2</sub>(g) → CH<sub>4</sub>(g) + H<sub>2</sub>O(g)? Extension, harder than her slide: (c) 3 CO(g) + 9 H<sub>2</sub>(g) → 3 CH<sub>4</sub>(g) + 3 H<sub>2</sub>O(g).</span>
+        <ol class="wk"><li>Read the given: ΔH = 206 kJ has no sign, so it is +206 kJ. Endothermic.</li>
+        <li>(a) CH<sub>4</sub> is still on the left: same direction. Coefficient 2 against 1: factor 2. Every other coefficient is doubled too. ΔH = 2(+206 kJ) = +412 kJ.<span class="y">Twice the moles react, so twice the heat is absorbed.</span></li>
+        <li>(b) CH<sub>4</sub> moved to the right: reversed. Coefficients unchanged: factor 1. ΔH = −(+206 kJ) = −206 kJ.<span class="y">The forward reaction absorbs 206 kJ, so undoing it gives the same 206 kJ back.</span></li>
+        <li>(c) CH<sub>4</sub> is on the right: reversed. Coefficient 3 against 1: factor 3. ΔH = −3(+206 kJ) = −618 kJ.<span class="y">Both changes at once: flip the sign and multiply.</span></li></ol>
+        <div class="eq">(a) ΔH = 2(206 kJ) = +412 kJ &nbsp;&nbsp; (b) ΔH = −(206 kJ) = −206 kJ &nbsp;&nbsp; (c) ΔH = −3(206 kJ) = −618 kJ</div>
+        <span class="ans">Answer: (a) +412 kJ; (b) −206 kJ; (c) −618 kJ</span><span class="chk">Check: the original is endothermic. Doubling keeps it endothermic. Either reversal makes it exothermic.</span></div></div>
+
+    <div class="type"><b>Reversed and cut to a fraction</b><span>Spot it: the target has a ½ or 3/2 in it, usually because it shows exactly 1 mol of one substance.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>2 SO<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 SO<sub>3</sub>(g), ΔH = −198 kJ. Find ΔH for SO<sub>3</sub>(g) → SO<sub>2</sub>(g) + ½ O<sub>2</sub>(g).</span>
+        <ol class="wk"><li>Direction: SO<sub>3</sub> was a product and is now the reactant. Reversed: sign flips to +198 kJ (for 2 SO<sub>3</sub>).</li>
+        <li>Amount: 1 SO<sub>3</sub> against 2. Factor = ½. Check: 2 SO<sub>2</sub> × ½ = 1 SO<sub>2</sub>, and 1 O<sub>2</sub> × ½ = ½ O<sub>2</sub>. It matches.</li>
+        <li>ΔH = ½(+198 kJ) = +99.0 kJ.</li></ol>
+        <span class="ans">Answer: ΔH = +99.0 kJ</span><span class="chk">Check: half the amount, opposite direction. Half the size, opposite sign.</span></div></div>
+
+    <div class="type"><b>ΔH per mole of one particular substance</b><span>Spot it: "per mole of Al", "kJ/mol of O<sub>2</sub> consumed", "for each mole of product formed".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>4 Al(s) + 3 O<sub>2</sub>(g) → 2 Al<sub>2</sub>O<sub>3</sub>(s), ΔH = −3352 kJ. What is the enthalpy change (a) per mole of Al that reacts, (b) per mole of Al<sub>2</sub>O<sub>3</sub> formed, (c) per mole of O<sub>2</sub> consumed?</span>
+        <ol class="wk"><li>The −3352 kJ goes with 4 mol Al, 3 mol O<sub>2</sub> and 2 mol Al<sub>2</sub>O<sub>3</sub>, all at once.<span class="y">One "batch" of the equation as written.</span></li>
+        <li>(a) −3352 kJ / 4 mol Al = −838 kJ per mol Al.</li>
+        <li>(b) −3352 kJ / 2 mol Al<sub>2</sub>O<sub>3</sub> = −1676 kJ per mol Al<sub>2</sub>O<sub>3</sub>.</li>
+        <li>(c) −3352 kJ / 3 mol O<sub>2</sub> = −1117.3 → −1117 kJ per mol O<sub>2</sub>.</li></ol>
+        <span class="ans">Answer: (a) −838 kJ/mol Al; (b) −1676 kJ/mol Al<sub>2</sub>O<sub>3</sub>; (c) −1117 kJ/mol O<sub>2</sub></span><span class="chk">Check: the same reaction gives three different "per mole" numbers. So "kJ/mol" means nothing until you say per mole of what. (The −1676 is the value for Al<sub>2</sub>O<sub>3</sub> in her Table 6.1 on page 9D.)</span></div></div>
+
+    <div class="type"><b>Write the thermochemical equation from a description or from data</b><span>Spot it: a sentence like "when … mol of X reacts, … kJ of heat is released", and "write the thermochemical equation".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>When 0.250 mol of methane gas, CH<sub>4</sub>, burns in oxygen at constant pressure to give carbon dioxide gas and liquid water, 222.7 kJ of heat is released. Write the thermochemical equation for the combustion of 1 mol of methane.</span>
+        <ol class="wk"><li>Balance the equation with states: CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l).<span class="y">C: 1 and 1. H: 4 and 4. O: 4 and 2 + 2.</span></li>
+        <li>Heat released at constant pressure: q<sub>p</sub> = ΔH = −222.7 kJ for 0.250 mol CH<sub>4</sub>.<span class="y">Released, so negative.</span></li>
+        <li>The equation shows 1 mol CH<sub>4</sub>. Scale: (−222.7 kJ) × (1 mol / 0.250 mol) = −890.8 kJ.<span class="y">Four times the amount, four times the heat.</span></li>
+        <li>Write them together on one line.</li></ol>
+        <div class="eq">CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l) &nbsp;&nbsp; ΔH = −890.8 kJ</div>
+        <span class="ans">Answer: CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −890.8 kJ</span><span class="chk">Check: balanced, every state shown, sign negative for a combustion, and the kJ matches the 1 mol of CH<sub>4</sub> written.</span></div></div>
+
+    <div class="type"><b>The state symbols changed</b><span>Spot it: two equations that look identical until you read (l) against (g).</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ. A student says ΔH for 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(g) is also −572 kJ, "because it is the same reaction". Is that right? Is the true value more or less negative?</span>
+        <ol class="wk"><li>Not right. The product is in a different state, so the final enthalpy level is different. ΔH belongs to the equation as written, states included.</li>
+        <li>Steam has more enthalpy than liquid water at the same temperature, because turning liquid into gas absorbs heat (44 kJ per mole).</li>
+        <li>So a reaction that ends at steam does not drop as far: it releases less heat. ΔH is less negative than −572 kJ. The actual value is −484 kJ, and the difference, 88 kJ, is the heat needed to vaporise 2 mol of water.</li></ol>
+        <span class="ans">Answer: no. Ending at H<sub>2</sub>O(g) gives a less negative ΔH (−484 kJ).</span><span class="chk">Check with the level diagram above: the H<sub>2</sub>O(g) level sits between the top and the H<sub>2</sub>O(l) level.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"CH<sub>4</sub> + H<sub>2</sub>O → CO + 3 H<sub>2</sub> has ΔH = 206 kJ, so the reaction absorbs 206 kJ per mole of H<sub>2</sub> made."</div>
+    <div class="ok"><span class="lab">Right</span>"206 kJ goes with the whole equation: 1 mol CH<sub>4</sub>, 1 mol H<sub>2</sub>O, 1 mol CO and 3 mol H<sub>2</sub>. Per mole of H<sub>2</sub> it is 206 ÷ 3 = 68.7 kJ."</div></div>
+
+  <div class="trap">Changing the equation and forgetting ΔH, or doing only one of two changes. When a reaction is both reversed and scaled, ΔH needs both: new sign and new size. Write the new ΔH on the same line as the new equation before you move on.</div>
+  <div class="trap">Reading "ΔH = 206 kJ" as unsigned. No sign means positive, and positive means endothermic. When you write your own answers, always show the sign, including the plus.</div>
+  <div class="trap">"You cannot have half a molecule of O<sub>2</sub>, so ½ O<sub>2</sub> is wrong." In a thermochemical equation the coefficients are moles. Half a mole is fine. Do not "fix" her equation by doubling it unless you double ΔH too.</div>
+  <div class="trap">Ignoring (l) and (g). The same reaction ending at steam instead of liquid water has a different ΔH. Copy the state symbols every time you rewrite an equation.</div>
+  <div class="trap">"Exothermic means it happens fast" or "endothermic reactions cannot happen". ΔH says how much heat is exchanged. It says nothing about speed, and endothermic changes such as NH<sub>4</sub>NO<sub>3</sub> dissolving happen readily.</div>
+
+  <div class="back">Without looking: say what the −572 kJ in 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l) refers to, and give the reason for each rule: multiply the equation, multiply ΔH; reverse the equation, flip the sign.</div>
+
+  <div class="pset" id="practice-thermo-eq"><div class="psh"><b>Now you: thermochemical equations</b><span>For each one write "direction: same / reversed" and "factor: …" before the arithmetic.</span></div>
+    <article class="p" id="9c-38" data-ans="4440" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · reverse and double" data-src="new">
+      <div class="pq"><p>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(l), ΔH = −2220. kJ. What is ΔH for 6 CO<sub>2</sub>(g) + 8 H<sub>2</sub>O(l) → 2 C<sub>3</sub>H<sub>8</sub>(g) + 10 O<sub>2</sub>(g), in kJ? Give the sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Find C<sub>3</sub>H<sub>8</sub> in both equations. Which side is it on, and with what coefficient?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Direction: C<sub>3</sub>H<sub>8</sub> moved from the left to the right. Reversed: sign flips.</li>
+        <li>Factor: 2 C<sub>3</sub>H<sub>8</sub> against 1, so × 2. Check: 3 CO<sub>2</sub> × 2 = 6, 4 H<sub>2</sub>O × 2 = 8, 5 O<sub>2</sub> × 2 = 10.</li>
+        <li>ΔH = −2(−2220. kJ) = +4440. kJ.</li></ol>
+        <div class="eq">ΔH = −2 × (−2220. kJ) = +4440. kJ</div>
+        <span class="ans">Answer: ΔH = +4440. kJ</span><span class="chk">Check: un-burning propane would have to absorb everything that burning it released, and for twice the amount.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-39" data-ans="57.05|57.1" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · reverse and halve" data-src="new">
+      <div class="pq"><p>2 NO(g) + O<sub>2</sub>(g) → 2 NO<sub>2</sub>(g), ΔH = −114.1 kJ. What is ΔH for NO<sub>2</sub>(g) → NO(g) + ½ O<sub>2</sub>(g), in kJ? Give the sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Reversed, and each coefficient is half of what it was.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Direction: NO<sub>2</sub> was a product, now it is the reactant. Reversed: sign flips to +114.1 kJ.</li>
+        <li>Factor: 1 NO<sub>2</sub> against 2, so × ½.</li>
+        <li>ΔH = ½(+114.1 kJ) = +57.05 kJ.</li></ol>
+        <div class="eq">ΔH = −½ × (−114.1 kJ) = +57.05 kJ</div>
+        <span class="ans">Answer: ΔH = +57.05 kJ</span><span class="chk">Check: the ½ is an exact number, so it does not limit the sig figs: four, the same as 114.1.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-40" data-ans="-181" data-unit="kJ per mol O₂" data-tol="1" data-topic="thermochemical equations · per mole of a species" data-src="new">
+      <div class="pq"><p>4 NH<sub>3</sub>(g) + 5 O<sub>2</sub>(g) → 4 NO(g) + 6 H<sub>2</sub>O(g), ΔH = −906 kJ. What is the enthalpy change per mole of O<sub>2</sub> consumed?</p></div>
+      <details class="hint"><summary>Hint</summary><div>The −906 kJ goes with all 5 mol of O<sub>2</sub> in the equation.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>−906 kJ is released for every 5 mol of O<sub>2</sub> that reacts.</li>
+        <li>Per mole of O<sub>2</sub>: (−906 kJ) / (5 mol O<sub>2</sub>) = −181.2 → −181 kJ per mol O<sub>2</sub>.</li></ol>
+        <div class="eq"><span class="fr"><span>−906 kJ</span><span>5 mol O<sub>2</sub></span></span> = −181 kJ/mol O<sub>2</sub></div>
+        <span class="ans">Answer: −181 kJ per mol O<sub>2</sub></span><span class="chk">Check: per mole of NH<sub>3</sub> it would be −906 ÷ 4 = −226.5 kJ, and per mole of H<sub>2</sub>O −151 kJ. Always name the substance.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-41" data-ans="55.2" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · write one from data" data-src="new">
+      <div class="pq"><p>When 0.250 mol of N<sub>2</sub>O<sub>4</sub>(g) decomposes to NO<sub>2</sub>(g) at constant pressure, 13.8 kJ of heat is absorbed. On paper, write the thermochemical equation for the decomposition of 1 mol of N<sub>2</sub>O<sub>4</sub>, and the one for forming 1 mol of N<sub>2</sub>O<sub>4</sub> from NO<sub>2</sub>. Enter ΔH for the decomposition equation, in kJ.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Balance first: how many NO<sub>2</sub> does one N<sub>2</sub>O<sub>4</sub> give? Then scale the heat from 0.250 mol up to 1 mol.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Balanced: N<sub>2</sub>O<sub>4</sub>(g) → 2 NO<sub>2</sub>(g).</li>
+        <li>Heat absorbed at constant pressure: ΔH = +13.8 kJ for 0.250 mol.</li>
+        <li>For 1 mol: (+13.8 kJ) × (1 mol / 0.250 mol) = +55.2 kJ.</li>
+        <li>Formation from NO<sub>2</sub> is the reverse: flip the sign.</li></ol>
+        <div class="eq">N<sub>2</sub>O<sub>4</sub>(g) → 2 NO<sub>2</sub>(g) &nbsp; ΔH = +55.2 kJ<br>2 NO<sub>2</sub>(g) → N<sub>2</sub>O<sub>4</sub>(g) &nbsp; ΔH = −55.2 kJ</div>
+        <span class="ans">Answer: ΔH = +55.2 kJ for the decomposition; −55.2 kJ for the reverse</span><span class="chk">Check: heat was absorbed, so the decomposition is endothermic and positive.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-42" data-ans="C" data-topic="thermochemical equations · state symbols" data-src="new">
+      <div class="pq"><p>Given 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ. Compared with that, ΔH for 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(g) is</p>
+        <ol class="choices" type="A"><li>exactly −572 kJ, because the reaction is the same.</li><li>more negative than −572 kJ.</li><li>less negative than −572 kJ (less heat released).</li><li>+572 kJ.</li></ol></div>
+      <div class="sol"><p>Water vapour has more enthalpy than liquid water, because vaporising absorbs heat. A reaction that ends at H<sub>2</sub>O(g) ends at a higher level, so the drop from the reactants is smaller and less heat is released. The value is −484 kJ. The 88 kJ difference is the heat that would come out if the 2 mol of steam then condensed.</p><span class="ans">Answer: C</span></div>
+    </article>
+
+    <article class="p" id="9c-43" data-ans="287" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · quarter and reverse" data-src="new">
+      <div class="pq"><p>P<sub>4</sub>(s) + 6 Cl<sub>2</sub>(g) → 4 PCl<sub>3</sub>(g), ΔH = −1148 kJ. What is ΔH for PCl<sub>3</sub>(g) → ¼ P<sub>4</sub>(s) + <span class="fr"><span>3</span><span>2</span></span> Cl<sub>2</sub>(g), in kJ? Give the sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>The target has 1 PCl<sub>3</sub> where the given has 4, and it is on the other side.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Direction: PCl<sub>3</sub> moved from product to reactant. Reversed: sign flips.</li>
+        <li>Factor: 1 PCl<sub>3</sub> against 4, so × ¼. Check: 1 P<sub>4</sub> × ¼ = ¼ P<sub>4</sub>, and 6 Cl<sub>2</sub> × ¼ = 3/2 Cl<sub>2</sub>.</li>
+        <li>ΔH = −¼(−1148 kJ) = +287.0 kJ.</li></ol>
+        <div class="eq">ΔH = −¼ × (−1148 kJ) = +287.0 kJ</div>
+        <span class="ans">Answer: ΔH = +287.0 kJ</span><span class="chk">Check: one quarter of the amount, opposite direction: one quarter of the size, opposite sign.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-44" data-topic="thermochemical equations · explain the two rules" data-src="new">
+      <div class="pq"><p>Explain, in two or three sentences each, (a) why doubling the coefficients of a thermochemical equation doubles ΔH, and (b) why reversing the equation changes the sign of ΔH but not its size.</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>(a) ΔH is the heat exchanged at constant pressure for the mole amounts written in the equation. Enthalpy is an extensive property: it depends on the amount of substance. Twice as many moles reacting release or absorb twice as much heat, so ΔH doubles.</li>
+        <li>(b) ΔH = H<sub>products</sub> − H<sub>reactants</sub>, and enthalpy is a state function, so each side has a fixed enthalpy. Reversing the reaction swaps which side is "products", so the difference changes sign. The two levels are unchanged, so the size is the same. This is conservation of energy: whatever is released going one way must be absorbed going back.</li></ol>
+        <span class="ans">Key words to have: ΔH is for the amounts as written, extensive, state function, H<sub>final</sub> − H<sub>initial</sub>, conservation of energy.</span></div>
+    </article>
+
+    <article class="p" id="9c-45" data-ans="1144" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · her base equation" data-src="new">
+      <div class="pq"><p>Your teacher's base equation is H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l), ΔH = −286 kJ. What is ΔH for 4 H<sub>2</sub>O(l) → 4 H<sub>2</sub>(g) + 2 O<sub>2</sub>(g), in kJ? Give the sign.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Her slide does the × 2 and the reverse separately. This one needs a reverse and a × 4 together.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Direction: H<sub>2</sub>O moved from product to reactant. Reversed: sign flips.</li>
+        <li>Factor: 4 H<sub>2</sub>O against 1, so × 4. Check: ½ O<sub>2</sub> × 4 = 2 O<sub>2</sub>.</li>
+        <li>ΔH = −4(−286 kJ) = +1144 kJ.</li></ol>
+        <div class="eq">ΔH = −4 × (−286 kJ) = +1144 kJ</div>
+        <span class="ans">Answer: ΔH = +1144 kJ</span><span class="chk">Check: splitting water needs energy put in (positive), and 4 mol needs 4 × 286 kJ.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>ΔH belongs to the equation as written, in moles, with its state symbols. Multiply the equation by n: multiply ΔH by n. Reverse it: change the sign. Per mole of X: divide by the coefficient of X.</div>
+
+  <!-- ============================================================ FAMILY 6 -->
+  <h2 id="stoich">6 · Stoichiometry with ΔH</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>This one is straight off her slides. Try it on paper first. Then read on either way.</span></div>
+    <article class="p" id="9c-46" data-ans="2120|2130" data-unit="kJ released" data-tol="1" data-topic="ΔH stoichiometry · grams to kJ" data-src="slide">
+      <div class="pq"><p>How much energy would you release from the combustion of 15.0 g of hydrogen with excess oxygen according to the equation below? Enter the heat released as a positive number of kJ.</p>
+        <div class="eq">2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l) &nbsp;&nbsp; ΔH = −572 kJ</div></div>
+      <div class="given"><b>Look-up data:</b> molar mass H<sub>2</sub> = 2.02 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The −572 kJ is for the equation as written. How many moles of H<sub>2</sub> does the equation as written contain?</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Grams H<sub>2</sub> → moles H<sub>2</sub> → kJ, using (−572 kJ / 2 mol H<sub>2</sub>).</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Grams to moles: 15.0 g H<sub>2</sub> × (1 mol H<sub>2</sub> / 2.02 g H<sub>2</sub>) = 7.426 mol H<sub>2</sub>.<span class="y">The equation speaks in moles. Hydrogen gas is H<sub>2</sub>: 2 × 1.008 = 2.02 g/mol, not 1.008.</span></li>
+        <li>Build the conversion factor from the equation: −572 kJ goes with 2 mol H<sub>2</sub>.<span class="y">The coefficient of H<sub>2</sub> is 2, so the factor is −572 kJ per 2 mol H<sub>2</sub>.</span></li>
+        <li>Moles to kJ: 7.426 mol H<sub>2</sub> × (−572 kJ / 2 mol H<sub>2</sub>) = −2124 kJ.</li>
+        <li>Round to 3 sig figs (from 15.0 g): −2.12 × 10<sup>3</sup> kJ. The negative sign means released, so the energy released is 2.12 × 10<sup>3</sup> kJ.</li></ol>
+        <div class="eq">15.0 <span class="x">g H<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol H<sub>2</sub></span></span><span>2.02 <span class="x">g H<sub>2</sub></span></span></span> × <span class="fr"><span>−572 kJ</span><span>2 <span class="x">mol H<sub>2</sub></span></span></span> = −2.12 × 10<sup>3</sup> kJ</div>
+        <span class="ans">Answer: 2.12 × 10<sup>3</sup> kJ released (q = −2.12 × 10<sup>3</sup> kJ)</span><span class="chk">Check: 7.4 mol is a bit less than four "batches" of 2 mol, and 4 × 572 ≈ 2300, so about 2100 kJ is right. If you used 2.016 g/mol you got 2128 kJ, or 2.13 × 10<sup>3</sup> kJ: also accepted. If you got 4250 kJ, you forgot the 2 under the 572.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">The ΔH beside a balanced equation is one more conversion factor. It ties a number of kJ to the moles of every substance in the equation, so heat can be converted to and from moles exactly like any other reactant or product.</div>
+
+  <div class="going"><b class="lab">What is going on</b><div class="tql">
+    <p>Read her equation as a recipe: 2 mol H<sub>2</sub> + 1 mol O<sub>2</sub> gives 2 mol H<sub>2</sub>O and 572 kJ of heat out. Run the recipe twice and everything doubles, heat included. Run a tenth of it and you get a tenth of the heat. Heat is proportional to how much reaction happens, because every set of molecules that reacts drops down the same enthalpy step.</p>
+    <p>So heat behaves like a product of an exothermic reaction and like a reactant of an endothermic one:</p>
+    <div class="eq">2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l) + 572 kJ<br>N<sub>2</sub>(g) + O<sub>2</sub>(g) + 181 kJ → 2 NO(g)</div>
+    <p>And just as the first equation gives the mole ratio "2 mol H<sub>2</sub>O per 1 mol O<sub>2</sub>", it gives these heat ratios:</p>
+    <div class="eq"><span class="fr"><span>−572 kJ</span><span>2 mol H<sub>2</sub></span></span> &nbsp; <span class="fr"><span>−572 kJ</span><span>1 mol O<sub>2</sub></span></span> &nbsp; <span class="fr"><span>−572 kJ</span><span>2 mol H<sub>2</sub>O</span></span></div>
+    <p>Pick the one for the substance the problem talks about. Use it right way up to go from moles to kJ, and upside down to go from kJ to moles. The numbers 2, 1 and 2 are counted, so they are exact and never limit sig figs.</p>
+    <p><b>Sign and wording.</b> Keep ΔH's sign in the factor and the answer's sign tells you the direction: negative means released, positive means absorbed. When the question asks "how much energy is released?", answer with the size and the word: "1144 kJ released". Do not write "−1144 kJ released", which says it twice.</p></div></div>
+
+  <div class="fig" id="f-map"><svg viewBox="0 0 520 170" role="img" aria-label="Set-up map: grams of A divided by molar mass gives moles of A, times delta H over the coefficient of A gives kilojoules; the same path runs backwards from kilojoules to grams">
+    <rect x="10" y="40" width="112" height="44" class="s-ink f-blue"/><text x="66" y="67" text-anchor="middle" class="t-b">grams of A</text>
+    <rect x="204" y="40" width="112" height="44" class="s-ink f-teal"/><text x="260" y="67" text-anchor="middle" class="t-b">moles of A</text>
+    <rect x="398" y="40" width="112" height="44" class="s-ink f-amber"/><text x="454" y="67" text-anchor="middle" class="t-b">kJ of heat</text>
+    <line x1="124" y1="62" x2="190" y2="62" class="s-ink"/><polygon points="202,62 188,55 188,69" class="dot"/><text x="163" y="30" text-anchor="middle">÷ molar mass</text>
+    <line x1="318" y1="62" x2="384" y2="62" class="s-ink"/><polygon points="396,62 382,55 382,69" class="dot"/><text x="357" y="30" text-anchor="middle">× ΔH/coef. of A</text>
+    <text x="260" y="112" text-anchor="middle" class="t-muted">backwards: kJ ÷ (ΔH/coef.) → moles → × molar mass → grams</text>
+    <text x="260" y="140" text-anchor="middle" class="t-muted">other doors into moles: n = PV/RT (gas),</text><text x="260" y="158" text-anchor="middle" class="t-muted">n = M × L (solution)</text>
+  </svg><div class="cap">Every problem in this section is a walk along this line. Moles sit in the middle, because the equation and its ΔH are written in moles.</div></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Write the thermochemical equation</b> and circle the substance the problem gives or asks about. Note its coefficient.</li>
+    <li><b>Write the conversion factor:</b> (ΔH in kJ) over (coefficient) mol of that substance, sign included.</li>
+    <li><b>Get to moles</b> of that substance from whatever you were given: grams ÷ molar mass, or PV/RT for a gas, or molarity × litres for a solution.</li>
+    <li><b>Moles to kJ:</b> multiply by the factor. <b>kJ to moles:</b> multiply by the factor upside down, then go on to grams if asked.</li>
+    <li><b>Two reactant amounts given?</b> Work out the kJ each one could produce. The smaller is the answer, and that reactant is limiting.</li>
+    <li><b>Units cancel?</b> Sig figs from the measured data. Then state the answer with "released" or "absorbed".</li>
+    <li><b>If the heat then warms water,</b> change kJ to J and hand it to q = mcΔT as a positive q for the water.</li></ol></div>
+
+  <div class="why">Dividing by the coefficient is the step people skip. The −572 kJ is the heat for 2 mol of H<sub>2</sub>. Using it as if it were per 1 mol doubles your answer. Writing the factor as a fraction with "2 mol H<sub>2</sub>" underneath makes the units police it for you: mol H<sub>2</sub> must cancel.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Moles to kJ</b><span>Spot it: an amount in moles and "how much energy / heat".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>How much energy would you release from the combustion of 4.0 mol of hydrogen with excess oxygen according to the equation below? 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ.</span>
+        <ol class="wk"><li>The substance is H<sub>2</sub>. Its coefficient is 2. Factor: −572 kJ / 2 mol H<sub>2</sub>.<span class="y">"Excess oxygen" tells you H<sub>2</sub> is the limiting reactant, so H<sub>2</sub> decides the heat.</span></li>
+        <li>4.0 mol H<sub>2</sub> × (−572 kJ / 2 mol H<sub>2</sub>) = −1144 kJ.<span class="y">4.0 mol is two batches of the equation as written: 2 × 572.</span></li>
+        <li>Sig figs: 4.0 mol has two, so −1.1 × 10<sup>3</sup> kJ. Negative means released.</li></ol>
+        <div class="eq">4.0 <span class="x">mol H<sub>2</sub></span> × <span class="fr"><span>−572 kJ</span><span>2 <span class="x">mol H<sub>2</sub></span></span></span> = −1144 kJ → −1.1 × 10<sup>3</sup> kJ</div>
+        <span class="ans">Answer: 1.1 × 10<sup>3</sup> kJ released (1144 kJ before rounding)</span><span class="chk">Check: the answer must be a whole number of 572s when the moles are a whole number of 2s. Show the 1144 line in your work, then round.</span></div></div>
+
+    <div class="type"><b>Grams to kJ</b><span>Spot it: a mass of one substance and "how much heat". Her 15.0 g H<sub>2</sub> slide, which you tried cold above, is this type.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>Methanol burns according to 2 CH<sub>3</sub>OH(l) + 3 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(l), ΔH = −1452 kJ. How much heat is released when 25.0 g of methanol burns in excess oxygen? (Molar mass CH<sub>3</sub>OH = 32.04 g/mol.)</span>
+        <ol class="wk"><li>Grams to moles: 25.0 g × (1 mol / 32.04 g) = 0.7803 mol CH<sub>3</sub>OH.</li>
+        <li>Factor: −1452 kJ / 2 mol CH<sub>3</sub>OH.<span class="y">The coefficient of methanol is 2.</span></li>
+        <li>0.7803 mol × (−1452 kJ / 2 mol) = −566.5 kJ → −566 kJ.</li></ol>
+        <div class="eq">25.0 <span class="x">g</span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>32.04 <span class="x">g</span></span></span> × <span class="fr"><span>−1452 kJ</span><span>2 <span class="x">mol</span></span></span> = −566 kJ</div>
+        <span class="ans">Answer: 566 kJ released</span><span class="chk">Check: 25 g is about 0.78 mol, and each mole gives 726 kJ. 0.78 × 726 ≈ 570.</span></div></div>
+
+    <div class="type"><b>kJ to grams</b><span>Spot it: a heat is given and a mass is asked. Run the map backwards.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>Consider the following equation: N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 NO(g), ΔH = 181 kJ. How many grams of N<sub>2</sub>(g) would be made to react if the enthalpy change is 49.2 kJ?</span>
+        <ol class="wk"><li>Read it: 181 kJ with no sign is +181 kJ, absorbed when 1 mol N<sub>2</sub> reacts. The question is "what mass of N<sub>2</sub> reacts when 49.2 kJ is absorbed?"<span class="y">Her wording "would be made to react" just means "reacts".</span></li>
+        <li>Factor, upside down because we start from kJ: 1 mol N<sub>2</sub> / 181 kJ.</li>
+        <li>kJ to moles: 49.2 kJ × (1 mol N<sub>2</sub> / 181 kJ) = 0.2718 mol N<sub>2</sub>.</li>
+        <li>Moles to grams: 0.2718 mol × (28.02 g / 1 mol) = 7.616 g → 7.62 g.<span class="y">N<sub>2</sub> is diatomic: 2 × 14.01 = 28.02 g/mol.</span></li></ol>
+        <div class="eq">49.2 <span class="x">kJ</span> × <span class="fr"><span>1 <span class="x">mol N<sub>2</sub></span></span><span>181 <span class="x">kJ</span></span></span> × <span class="fr"><span>28.02 g N<sub>2</sub></span><span>1 <span class="x">mol N<sub>2</sub></span></span></span> = 7.62 g N<sub>2</sub></div>
+        <span class="ans">Answer: 7.62 g N<sub>2</sub></span><span class="chk">Check: 49.2 kJ is a bit over a quarter of 181 kJ, so a bit over a quarter of a mole of N<sub>2</sub> reacts: a quarter of 28 g is 7 g.</span></div></div>
+
+    <div class="type"><b>kJ to grams of a different substance (a product)</b><span>Spot it: the heat is given and the mass asked is of a product, or of any substance whose coefficient is not 1.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(l), ΔH = −2220. kJ. What mass of CO<sub>2</sub> is produced for every 1.00 × 10<sup>3</sup> kJ of heat released? (Molar mass CO<sub>2</sub> = 44.01 g/mol.)</span>
+        <ol class="wk"><li>The substance is CO<sub>2</sub>, coefficient 3. Factor upside down: 3 mol CO<sub>2</sub> / 2220. kJ released.<span class="y">Every 2220 kJ released comes with 3 mol of CO<sub>2</sub>.</span></li>
+        <li>1.00 × 10<sup>3</sup> kJ × (3 mol CO<sub>2</sub> / 2220. kJ) = 1.351 mol CO<sub>2</sub>.</li>
+        <li>1.351 mol × (44.01 g / 1 mol) = 59.47 g → 59.5 g.</li></ol>
+        <div class="eq">1.00 × 10<sup>3</sup> <span class="x">kJ</span> × <span class="fr"><span>3 <span class="x">mol CO<sub>2</sub></span></span><span>2220. <span class="x">kJ</span></span></span> × <span class="fr"><span>44.01 g CO<sub>2</sub></span><span>1 <span class="x">mol CO<sub>2</sub></span></span></span> = 59.5 g CO<sub>2</sub></div>
+        <span class="ans">Answer: 59.5 g CO<sub>2</sub></span><span class="chk">Check: 1000 kJ is a bit under half of 2220 kJ, so a bit under half of 3 mol (1.35 mol) of CO<sub>2</sub>. Here the released heat is treated as a positive amount, so the signs cancel in the ratio.</span></div></div>
+
+    <div class="type"><b>Limiting reactant</b><span>Spot it: amounts of two reactants are given and nothing is called "excess".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · links to Chapter 7</span>10.0 g of H<sub>2</sub> and 64.0 g of O<sub>2</sub> are ignited together. 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ. How much heat is released? (Molar masses: H<sub>2</sub> = 2.02 g/mol, O<sub>2</sub> = 32.00 g/mol.)</span>
+        <ol class="wk"><li>Heat if H<sub>2</sub> ran out first: 10.0 g × (1 mol / 2.02 g) = 4.950 mol H<sub>2</sub>. Then 4.950 mol × (−572 kJ / 2 mol H<sub>2</sub>) = −1416 kJ.</li>
+        <li>Heat if O<sub>2</sub> ran out first: 64.0 g × (1 mol / 32.00 g) = 2.000 mol O<sub>2</sub>. Then 2.000 mol × (−572 kJ / 1 mol O<sub>2</sub>) = −1144 kJ.<span class="y">Each reactant gets its own factor, with its own coefficient underneath.</span></li>
+        <li>The reaction stops when the first reactant is gone, so the smaller amount of heat is what you get: 1144 kJ. O<sub>2</sub> is limiting.</li>
+        <li>Three sig figs: 1.14 × 10<sup>3</sup> kJ released.</li></ol>
+        <span class="ans">Answer: 1.14 × 10<sup>3</sup> kJ released; O<sub>2</sub> is the limiting reactant</span><span class="chk">Check: 2.000 mol O<sub>2</sub> needs 4.000 mol H<sub>2</sub>, and 4.950 mol is available, so H<sub>2</sub> is in excess. Do not add the two heats, and do not add the moles of the two reactants.</span></div></div>
+
+    <div class="type"><b>The heat warms water (calorimetry link)</b><span>Spot it: a reaction's heat "is used to heat … g of water", or "what is the final temperature of the water?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · links to pages 9A and 9B</span>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −890.8 kJ. What mass of methane must burn to heat 1000. g of water from 20.0 °C to 100.0 °C, if all the heat goes into the water? (c of water = 4.184 J/g·°C; molar mass CH<sub>4</sub> = 16.04 g/mol.)</span>
+        <ol class="wk"><li>Heat the water needs: q<sub>water</sub> = mcΔT = (1000. g)(4.184 J/g·°C)(100.0 − 20.0 °C) = 334 720 J = 334.72 kJ.<span class="y">ΔT = +80.0 °C. The water absorbs, so its q is positive.</span></li>
+        <li>The reaction must release that much: q<sub>rxn</sub> = −334.72 kJ.<span class="y">q<sub>rxn</sub> = −q<sub>water</sub>.</span></li>
+        <li>kJ to moles: −334.72 kJ × (1 mol CH<sub>4</sub> / −890.8 kJ) = 0.3758 mol CH<sub>4</sub>.<span class="y">Negative over negative: a positive amount of methane.</span></li>
+        <li>Moles to grams: 0.3758 mol × (16.04 g / 1 mol) = 6.027 g → 6.03 g.</li></ol>
+        <div class="eq">334.72 <span class="x">kJ</span> × <span class="fr"><span>1 <span class="x">mol CH<sub>4</sub></span></span><span>890.8 <span class="x">kJ</span></span></span> × <span class="fr"><span>16.04 g CH<sub>4</sub></span><span>1 <span class="x">mol CH<sub>4</sub></span></span></span> = 6.03 g CH<sub>4</sub></div>
+        <span class="ans">Answer: 6.03 g CH<sub>4</sub></span><span class="chk">Check: q = mcΔT comes out in J and ΔH is in kJ. The J → kJ step in line 1 is where this problem is usually lost. Three sig figs from ΔT = 80.0 °C.</span></div></div>
+
+    <div class="type"><b>Backwards: lab data to the ΔH of the equation</b><span>Spot it: "burning … g releases … kJ. What is ΔH for the reaction as written?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>When 2.50 g of magnesium burns in oxygen at constant pressure, 61.9 kJ of heat is released. Find ΔH for 2 Mg(s) + O<sub>2</sub>(g) → 2 MgO(s). (Molar mass Mg = 24.31 g/mol.)</span>
+        <ol class="wk"><li>Moles burned: 2.50 g × (1 mol / 24.31 g) = 0.1028 mol Mg.</li>
+        <li>Heat per mole of Mg: (−61.9 kJ) / (0.1028 mol) = −601.9 kJ per mol Mg.<span class="y">Released, so negative.</span></li>
+        <li>The equation as written has 2 mol Mg: ΔH = 2 mol × (−601.9 kJ/mol) = −1203.8 kJ → −1.20 × 10<sup>3</sup> kJ.<span class="y">ΔH belongs to the amounts written, so scale to the coefficient.</span></li></ol>
+        <div class="eq">ΔH = <span class="fr"><span>−61.9 kJ</span><span>2.50 g × (1 mol / 24.31 g)</span></span> × 2 mol Mg = −1.20 × 10<sup>3</sup> kJ</div>
+        <span class="ans">Answer: ΔH = −1.20 × 10<sup>3</sup> kJ</span><span class="chk">Check: this is the same factor used the other way. Three sig figs from 2.50 g and 61.9 kJ.</span></div></div>
+
+    <div class="type"><b>The amount is hidden in a gas volume</b><span>Spot it: litres of a gas at a stated temperature and pressure (or at STP) in place of grams.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · links to Chapter 8</span>What volume of H<sub>2</sub> gas, measured at STP, must burn to release 500. kJ? 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ. (At STP, 1 mol of gas = 22.4 L.)</span>
+        <ol class="wk"><li>kJ to moles: 500. kJ released × (2 mol H<sub>2</sub> / 572 kJ released) = 1.748 mol H<sub>2</sub>.</li>
+        <li>Moles to litres at STP: 1.748 mol × (22.4 L / 1 mol) = 39.16 L → 39.2 L.</li></ol>
+        <div class="eq">500. <span class="x">kJ</span> × <span class="fr"><span>2 <span class="x">mol H<sub>2</sub></span></span><span>572 <span class="x">kJ</span></span></span> × <span class="fr"><span>22.4 L</span><span>1 <span class="x">mol</span></span></span> = 39.2 L H<sub>2</sub></div>
+        <span class="ans">Answer: 39.2 L of H<sub>2</sub> at STP</span><span class="chk">Check: 500 kJ is a little less than 572 kJ, so a little less than 2 mol, which is a little less than 44.8 L. Away from STP, use n = PV/RT in place of 22.4 L/mol.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"4.0 mol H<sub>2</sub> × 572 kJ = 2288 kJ released."</div>
+    <div class="ok"><span class="lab">Right</span>"4.0 mol H<sub>2</sub> × (572 kJ / 2 mol H<sub>2</sub>) = 1144 kJ released. The 572 kJ is for the 2 mol of H<sub>2</sub> written in the equation."</div></div>
+
+  <div class="trap">Multiplying grams straight by ΔH. The equation is written in moles. 15.0 g × 572 means nothing. Go through moles every time.</div>
+  <div class="trap">Using 1.008 g/mol for hydrogen or 14.01 g/mol for nitrogen. The equations say H<sub>2</sub> and N<sub>2</sub>: 2.02 and 28.02 g/mol. The same goes for O<sub>2</sub> (32.00).</div>
+  <div class="trap">With two reactant amounts, using whichever comes first, or adding the moles of both. Work out the heat from each separately. The smaller one is real.</div>
+  <div class="trap">Feeding kJ into q = mcΔT, which works in J when c is in J/g·°C. 62.9 kJ is 62 900 J. Forgetting this gives a temperature change a thousand times too small.</div>
+  <div class="trap">Saying "−1144 kJ is released". Either give the signed quantity (q = −1144 kJ) or the size with the word (1144 kJ released). Not both.</div>
+
+  <div class="back">Without looking: explain why the ΔH of a thermochemical equation can be used as a conversion factor, and say exactly what goes on the bottom of the factor.</div>
+
+  <div class="pset" id="practice-stoich"><div class="psh"><b>Now you: stoichiometry with ΔH</b><span>Write the factor as a fraction with its units before you multiply. Mixed types, in no particular order.</span></div>
+    <article class="p" id="9c-47" data-ans="32.6" data-unit="kJ absorbed" data-tol="1" data-topic="ΔH stoichiometry · moles of product to kJ" data-src="new">
+      <div class="pq"><p>N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 NO(g), ΔH = +181 kJ. How much heat is absorbed when 0.360 mol of NO forms? Enter kJ as a positive number.</p></div>
+      <details class="hint"><summary>Hint</summary><div>The amount given is of NO, not N<sub>2</sub>. What is the coefficient of NO?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Substance: NO, coefficient 2. Factor: +181 kJ / 2 mol NO.</li>
+        <li>0.360 mol NO × (181 kJ / 2 mol NO) = 32.58 kJ → 32.6 kJ.</li></ol>
+        <div class="eq">0.360 <span class="x">mol NO</span> × <span class="fr"><span>+181 kJ</span><span>2 <span class="x">mol NO</span></span></span> = +32.6 kJ</div>
+        <span class="ans">Answer: 32.6 kJ absorbed</span><span class="chk">Check: 0.360 mol is 18% of the 2 mol in the equation, and 18% of 181 kJ is about 33 kJ.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-48" data-ans="325" data-unit="kJ released" data-tol="1" data-topic="ΔH stoichiometry · grams to kJ" data-src="new">
+      <div class="pq"><p>Acetylene burns in a welding torch: 2 C<sub>2</sub>H<sub>2</sub>(g) + 5 O<sub>2</sub>(g) → 4 CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −2602 kJ. How much heat is released when 6.50 g of acetylene burns in excess oxygen? Enter kJ as a positive number.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>2</sub>H<sub>2</sub> = 26.04 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Grams → moles → kJ, with 2 mol C<sub>2</sub>H<sub>2</sub> under the −2602 kJ.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>6.50 g × (1 mol / 26.04 g) = 0.2496 mol C<sub>2</sub>H<sub>2</sub>.</li>
+        <li>0.2496 mol × (−2602 kJ / 2 mol C<sub>2</sub>H<sub>2</sub>) = −324.8 kJ → −325 kJ.</li></ol>
+        <div class="eq">6.50 <span class="x">g</span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>26.04 <span class="x">g</span></span></span> × <span class="fr"><span>−2602 kJ</span><span>2 <span class="x">mol</span></span></span> = −325 kJ</div>
+        <span class="ans">Answer: 325 kJ released</span><span class="chk">Check: a quarter of a mole at about 1300 kJ per mole is about 325 kJ. If you got 650 kJ, the 2 was left out.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-49" data-ans="33.1" data-unit="g H₂O" data-tol="1" data-topic="ΔH stoichiometry · kJ to grams (endothermic)" data-src="new">
+      <div class="pq"><p>Water can be split into its elements: 2 H<sub>2</sub>O(l) → 2 H<sub>2</sub>(g) + O<sub>2</sub>(g), ΔH = +572 kJ. What mass of water is decomposed when 525 kJ of energy is absorbed?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass H<sub>2</sub>O = 18.02 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Start from the kJ. Put the factor upside down: 2 mol H<sub>2</sub>O per 572 kJ.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>525 kJ × (2 mol H<sub>2</sub>O / 572 kJ) = 1.836 mol H<sub>2</sub>O.</li>
+        <li>1.836 mol × (18.02 g / 1 mol) = 33.08 g → 33.1 g.</li></ol>
+        <div class="eq">525 <span class="x">kJ</span> × <span class="fr"><span>2 <span class="x">mol H<sub>2</sub>O</span></span><span>572 <span class="x">kJ</span></span></span> × <span class="fr"><span>18.02 g H<sub>2</sub>O</span><span>1 <span class="x">mol H<sub>2</sub>O</span></span></span> = 33.1 g H<sub>2</sub>O</div>
+        <span class="ans">Answer: 33.1 g H<sub>2</sub>O</span><span class="chk">Check: 525 kJ is a little less than 572 kJ, so a little less than 2 mol of water (36 g).</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-50" data-ans="14.5" data-unit="g Fe₂O₃" data-tol="1" data-topic="ΔH stoichiometry · kJ to grams of product" data-src="new">
+      <div class="pq"><p>A hand warmer works by letting iron rust: 4 Fe(s) + 3 O<sub>2</sub>(g) → 2 Fe<sub>2</sub>O<sub>3</sub>(s), ΔH = −1648 kJ. What mass of Fe<sub>2</sub>O<sub>3</sub> has formed by the time the warmer has released 75.0 kJ of heat?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Fe<sub>2</sub>O<sub>3</sub> = 159.70 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Every 1648 kJ released comes with 2 mol of Fe<sub>2</sub>O<sub>3</sub>.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>75.0 kJ released × (2 mol Fe<sub>2</sub>O<sub>3</sub> / 1648 kJ released) = 0.09102 mol Fe<sub>2</sub>O<sub>3</sub>.</li>
+        <li>0.09102 mol × (159.70 g / 1 mol) = 14.54 g → 14.5 g.</li></ol>
+        <div class="eq">75.0 <span class="x">kJ</span> × <span class="fr"><span>2 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span><span>1648 <span class="x">kJ</span></span></span> × <span class="fr"><span>159.70 g</span><span>1 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span></span> = 14.5 g Fe<sub>2</sub>O<sub>3</sub></div>
+        <span class="ans">Answer: 14.5 g Fe<sub>2</sub>O<sub>3</sub></span><span class="chk">Check: 75 kJ is about 4.6% of 1648 kJ, and 4.6% of 2 mol (319 g) is about 14.5 g.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-51" data-ans="267" data-unit="kJ released" data-tol="1" data-topic="ΔH stoichiometry · limiting reactant" data-src="new">
+      <div class="pq"><p>The thermite reaction is 2 Al(s) + Fe<sub>2</sub>O<sub>3</sub>(s) → Al<sub>2</sub>O<sub>3</sub>(s) + 2 Fe(s), ΔH = −852 kJ. A mixture of 20.0 g of Al and 50.0 g of Fe<sub>2</sub>O<sub>3</sub> is ignited. How much heat is released? Enter kJ as a positive number.</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses: Al = 26.98 g/mol; Fe<sub>2</sub>O<sub>3</sub> = 159.70 g/mol.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Neither reactant is called "excess", so one of them runs out first.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Calculate the heat from each reactant separately. Al has coefficient 2, Fe<sub>2</sub>O<sub>3</sub> has coefficient 1.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>From Al: 20.0 g × (1 mol / 26.98 g) = 0.7413 mol Al. Then 0.7413 mol × (−852 kJ / 2 mol Al) = −315.8 kJ.</li>
+        <li>From Fe<sub>2</sub>O<sub>3</sub>: 50.0 g × (1 mol / 159.70 g) = 0.3131 mol. Then 0.3131 mol × (−852 kJ / 1 mol Fe<sub>2</sub>O<sub>3</sub>) = −266.8 kJ.</li>
+        <li>The smaller amount of heat is the real one: Fe<sub>2</sub>O<sub>3</sub> is limiting. 267 kJ released.</li></ol>
+        <div class="eq">50.0 <span class="x">g Fe<sub>2</sub>O<sub>3</sub></span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>159.70 <span class="x">g</span></span></span> × <span class="fr"><span>−852 kJ</span><span>1 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span></span> = −267 kJ</div>
+        <span class="ans">Answer: 267 kJ released; Fe<sub>2</sub>O<sub>3</sub> is limiting</span><span class="chk">Check: 0.3131 mol Fe<sub>2</sub>O<sub>3</sub> needs 0.6262 mol Al, and 0.7413 mol is on hand, so Al is in excess.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-52" data-ans="-791" data-unit="kJ" data-tol="1" data-topic="ΔH stoichiometry · lab data to ΔH" data-src="new">
+      <div class="pq"><p>When 3.00 g of sulfur is converted completely to SO<sub>3</sub>(g) at constant pressure, 37.0 kJ of heat is released. What is ΔH for the equation 2 S(s) + 3 O<sub>2</sub>(g) → 2 SO<sub>3</sub>(g), in kJ? Give the sign.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass S = 32.07 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Find the heat per mole of S first. Then look at how many moles of S the equation has.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>3.00 g × (1 mol / 32.07 g) = 0.09355 mol S.</li>
+        <li>Per mole of S: (−37.0 kJ) / (0.09355 mol) = −395.5 kJ/mol S.<span class="y">Released, so negative.</span></li>
+        <li>The equation has 2 mol S: ΔH = 2 mol × (−395.5 kJ/mol) = −791.1 kJ → −791 kJ.</li></ol>
+        <div class="eq">ΔH = <span class="fr"><span>−37.0 kJ</span><span>3.00 g × (1 mol / 32.07 g)</span></span> × 2 mol S = −791 kJ</div>
+        <span class="ans">Answer: ΔH = −791 kJ</span><span class="chk">Check: constant pressure, so the measured heat is a ΔH. Sign negative because heat was released.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-53" data-ans="51.1" data-unit="°C" data-tol="1" data-topic="ΔH stoichiometry · heat warms water, find T" data-src="new">
+      <div class="pq"><p>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(l), ΔH = −2220. kJ. A camp stove burns 1.25 g of propane, and all of the heat goes into 500. g of water that starts at 21.0 °C. What is the final temperature of the water?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>3</sub>H<sub>8</sub> = 44.09 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Two stages: stoichiometry gives the kJ released, then q = mcΔT gives the water's temperature change.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The water gains what the reaction releases. Change kJ to J before using c in J/g·°C.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>1.25 g × (1 mol / 44.09 g) = 0.02835 mol C<sub>3</sub>H<sub>8</sub>.</li>
+        <li>q<sub>rxn</sub> = 0.02835 mol × (−2220. kJ / 1 mol C<sub>3</sub>H<sub>8</sub>) = −62.94 kJ.</li>
+        <li>q<sub>water</sub> = −q<sub>rxn</sub> = +62.94 kJ = +62 940 J.</li>
+        <li>ΔT = q / (mc) = (62 940 J) / [(500. g)(4.184 J/g·°C)] = 30.09 °C.</li>
+        <li>T<sub>f</sub> = 21.0 °C + 30.09 °C = 51.09 °C → 51.1 °C.</li></ol>
+        <div class="eq">ΔT = <span class="fr"><span>(1.25 g)(1 mol / 44.09 g)(2220. kJ/mol)(1000 J/kJ)</span><span>(500. g)(4.184 J/g·°C)</span></span> = 30.1 °C; T<sub>f</sub> = 51.1 °C</div>
+        <span class="ans">Answer: T<sub>f</sub> = 51.1 °C</span><span class="chk">Check: the water must end hotter than 21.0 °C and below 100 °C. A ΔT of 0.03 °C means the kJ were never changed to J.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-54" data-ans="3.01" data-unit="kJ released" data-tol="1" data-topic="ΔH stoichiometry · solutions, limiting (part a)" data-src="new">
+      <div class="pq"><p>HCl(aq) + NaOH(aq) → NaCl(aq) + H<sub>2</sub>O(l), ΔH = −55.8 kJ. In a coffee-cup calorimeter, 75.0 mL of 0.800 M HCl is mixed with 60.0 mL of 0.900 M NaOH. (a) How much heat is released? Enter kJ as a positive number.</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>Moles of each = molarity × litres (Chapter 6). The ratio is 1 : 1, so the smaller number of moles is limiting.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Do not add the moles of acid and base. The moles of reaction equal the moles of the limiting one.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>mol HCl = (0.800 mol/L)(0.0750 L) = 0.0600 mol.</li>
+        <li>mol NaOH = (0.900 mol/L)(0.0600 L) = 0.0540 mol.</li>
+        <li>They react 1 : 1, so NaOH (the smaller) is limiting. 0.0540 mol of reaction occurs.</li>
+        <li>q = 0.0540 mol NaOH × (−55.8 kJ / 1 mol NaOH) = −3.013 kJ → −3.01 kJ.</li></ol>
+        <div class="eq">(0.900 <span class="x">mol</span>/<span class="x">L</span>)(0.0600 <span class="x">L</span>) × <span class="fr"><span>−55.8 kJ</span><span>1 <span class="x">mol NaOH</span></span></span> = −3.01 kJ</div>
+        <span class="ans">Answer: 3.01 kJ released; NaOH is limiting</span><span class="chk">Check: using HCl's 0.0600 mol would give 3.35 kJ, but there is not enough NaOH for that. Adding the moles (0.114) would be wrong twice over.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-55" data-ans="27.3" data-unit="°C" data-tol="1" data-topic="ΔH stoichiometry · solutions (part b), final T" data-src="new">
+      <div class="pq"><p>(b) Both solutions in part (a) started at 22.0 °C. Treat the mixture as 135.0 g of water (density 1.00 g/mL, c = 4.184 J/g·°C) and assume no heat is lost. What is the final temperature of the mixture?</p></div>
+      <div class="given"><b>Look-up data:</b> heat released in part (a) = 3.013 kJ (unrounded); c = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>The solution absorbs the 3.013 kJ. Convert to J, then ΔT = q / (mc).</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>soln</sub> = −q<sub>rxn</sub> = +3.013 kJ = +3013 J.</li>
+        <li>Mass of solution: 75.0 mL + 60.0 mL = 135.0 mL, × 1.00 g/mL = 135.0 g.<span class="y">The whole mixture warms up, so the whole mixture's mass goes in.</span></li>
+        <li>ΔT = q / (mc) = (3013 J) / [(135.0 g)(4.184 J/g·°C)] = 5.33 °C.</li>
+        <li>T<sub>f</sub> = 22.0 °C + 5.33 °C = 27.33 °C → 27.3 °C.</li></ol>
+        <div class="eq">T<sub>f</sub> = 22.0 °C + <span class="fr"><span>3013 J</span><span>(135.0 g)(4.184 J/g·°C)</span></span> = 27.3 °C</div>
+        <span class="ans">Answer: T<sub>f</sub> = 27.3 °C</span><span class="chk">Check: exothermic, so the mixture ends warmer than 22.0 °C. This is page 9B's HCl + NaOH slide run backwards: there you measured ΔT to find the heat, here ΔH predicts ΔT.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-56" data-ans="136" data-unit="kJ released" data-tol="1.5" data-topic="ΔH stoichiometry · gas volume (Ch 8)" data-src="new">
+      <div class="pq"><p>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −890.8 kJ. How much heat is released when 3.75 L of methane, measured at 22.0 °C and 0.985 atm, burns in excess oxygen? Enter kJ as a positive number.</p></div>
+      <div class="given"><b>Look-up data:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint</summary><div>Not at STP, so 22.4 L/mol does not apply. Use n = PV/RT to get moles of CH<sub>4</sub>.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>T = 22.0 + 273.15 = 295.15 K.</li>
+        <li>n = PV/RT = (0.985 atm)(3.75 L) / [(0.08206 L·atm/mol·K)(295.15 K)] = 0.1525 mol CH<sub>4</sub>.</li>
+        <li>q = 0.1525 mol × (−890.8 kJ / 1 mol CH<sub>4</sub>) = −135.9 kJ → −136 kJ.</li></ol>
+        <div class="eq"><span class="fr"><span>(0.985 atm)(3.75 L)</span><span>(0.08206 L·atm/mol·K)(295.15 K)</span></span> × <span class="fr"><span>−890.8 kJ</span><span>1 mol CH<sub>4</sub></span></span> = −136 kJ</div>
+        <span class="ans">Answer: 136 kJ released</span><span class="chk">Check: at room conditions a mole of gas is about 24 L, so 3.75 L is about 0.15 mol, and 0.15 × 891 ≈ 135 kJ.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-57" data-topic="ΔH stoichiometry · explain and find the error" data-src="new">
+      <div class="pq"><p>(a) Explain why the ΔH of a thermochemical equation can be used as a conversion factor between kJ and moles. (b) For "How much energy is released by burning 4.0 mol of H<sub>2</sub>? 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ", a classmate writes "4.0 × 572 = 2288 kJ". Say what is wrong and give the correct work.</p></div>
+      <div class="sol"><p>A full-credit answer has these points:</p>
+        <ol class="wk"><li>(a) ΔH is the heat exchanged at constant pressure when the mole amounts written in the equation react. Heat is proportional to the amount that reacts, so the equation fixes a ratio between kJ and the moles of each substance, for example −572 kJ per 2 mol H<sub>2</sub>. A fixed ratio between two quantities is a conversion factor.</li>
+        <li>(b) The classmate treated −572 kJ as the heat per 1 mol of H<sub>2</sub>. It is the heat for the 2 mol of H<sub>2</sub> in the equation as written.</li>
+        <li>Correct: 4.0 mol H<sub>2</sub> × (−572 kJ / 2 mol H<sub>2</sub>) = −1144 kJ, so 1.1 × 10<sup>3</sup> kJ is released (two sig figs).</li></ol>
+        <span class="ans">Key words to have: ΔH is for the moles as written, heat is proportional to amount, divide by the coefficient.</span></div>
+    </article>
+
+    <article class="p" id="9c-58" data-ans="26.1" data-unit="g NH₄NO₃" data-tol="1" data-topic="ΔH stoichiometry · cold pack (9B link)" data-src="new">
+      <div class="pq"><p>An instant cold pack works by dissolving ammonium nitrate: NH<sub>4</sub>NO<sub>3</sub>(s) → NH<sub>4</sub><sup>+</sup>(aq) + NO<sub>3</sub><sup>−</sup>(aq), ΔH = +25.7 kJ. What mass of NH<sub>4</sub>NO<sub>3</sub> must dissolve to cool 100.0 g of water from 25.0 °C to 5.0 °C? Count only the water's mass and assume no heat comes in from outside.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NH<sub>4</sub>NO<sub>3</sub> = 80.05 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>First find how much heat the water has to lose (q = mcΔT, negative). The dissolving absorbs exactly that much.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Then kJ absorbed → moles of NH<sub>4</sub>NO<sub>3</sub> (1 mol per 25.7 kJ) → grams.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>water</sub> = mcΔT = (100.0 g)(4.184 J/g·°C)(5.0 − 25.0 °C) = −8368 J = −8.368 kJ.<span class="y">The water cools, so it loses heat.</span></li>
+        <li>q<sub>rxn</sub> = −q<sub>water</sub> = +8.368 kJ.<span class="y">The dissolving salt is the system. It absorbs what the water loses.</span></li>
+        <li>8.368 kJ × (1 mol NH<sub>4</sub>NO<sub>3</sub> / 25.7 kJ) = 0.3256 mol.</li>
+        <li>0.3256 mol × (80.05 g / 1 mol) = 26.06 g → 26.1 g.</li></ol>
+        <div class="eq">8.368 <span class="x">kJ</span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>25.7 <span class="x">kJ</span></span></span> × <span class="fr"><span>80.05 g</span><span>1 <span class="x">mol</span></span></span> = 26.1 g NH<sub>4</sub>NO<sub>3</sub></div>
+        <span class="ans">Answer: 26.1 g NH<sub>4</sub>NO<sub>3</sub></span><span class="chk">Check: endothermic system, colder surroundings: the signs are consistent. Three sig figs from ΔT = −20.0 °C and 25.7 kJ.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-59" data-ans="16.3" data-unit="g NO" data-tol="1" data-topic="ΔH stoichiometry · kJ to grams of product" data-src="new">
+      <div class="pq"><p>N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 NO(g), ΔH = 181 kJ. Her slide asks for the grams of N<sub>2</sub> that react when the enthalpy change is 49.2 kJ. Now find the mass of NO that forms for that same 49.2 kJ.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NO = 30.01 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>The factor now has 2 mol NO on top of 181 kJ.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>49.2 kJ × (2 mol NO / 181 kJ) = 0.5436 mol NO.</li>
+        <li>0.5436 mol × (30.01 g / 1 mol) = 16.31 g → 16.3 g.</li></ol>
+        <div class="eq">49.2 <span class="x">kJ</span> × <span class="fr"><span>2 <span class="x">mol NO</span></span><span>181 <span class="x">kJ</span></span></span> × <span class="fr"><span>30.01 g NO</span><span>1 <span class="x">mol NO</span></span></span> = 16.3 g NO</div>
+        <span class="ans">Answer: 16.3 g NO</span><span class="chk">Check with conservation of mass: 0.2718 mol N<sub>2</sub> (7.62 g) plus 0.2718 mol O<sub>2</sub> (8.70 g) is 16.3 g of reactants. It matches.</span>
+      </div>
+    </article>
+
+    <article class="p" id="9c-60" data-ans="142" data-unit="kJ per g H₂" data-tol="1" data-topic="ΔH stoichiometry · heat per gram of fuel" data-src="new">
+      <div class="pq"><p>Fuels are compared by the heat released per gram. Using 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −572 kJ, how many kJ are released per gram of H<sub>2</sub> burned? Then, on paper, compare with methane: CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −890.8 kJ.</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses: H<sub>2</sub> = 2.02 g/mol; CH<sub>4</sub> = 16.04 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>This is grams → kJ with exactly 1 g. Or: kJ per mole of fuel ÷ grams per mole of fuel.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>H<sub>2</sub>: per mole, 572 kJ / 2 mol = 286 kJ/mol. Per gram: (286 kJ/mol) / (2.02 g/mol) = 141.6 → 142 kJ/g.</li>
+        <li>CH<sub>4</sub>: per mole, 890.8 kJ / 1 mol. Per gram: (890.8 kJ/mol) / (16.04 g/mol) = 55.5 kJ/g.</li>
+        <li>Per gram, hydrogen releases about 2.5 times as much heat as methane, even though per mole it releases far less.</li></ol>
+        <div class="eq">1 <span class="x">g H<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol H<sub>2</sub></span></span><span>2.02 <span class="x">g H<sub>2</sub></span></span></span> × <span class="fr"><span>572 kJ</span><span>2 <span class="x">mol H<sub>2</sub></span></span></span> = 142 kJ per gram</div>
+        <span class="ans">Answer: 142 kJ per g H<sub>2</sub> (methane: 55.5 kJ per g)</span><span class="chk">Check: H<sub>2</sub> molecules are very light, so a gram holds a great many moles. That is why hydrogen is used as a rocket fuel.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>ΔH is a conversion factor: (ΔH kJ) per (coefficient) mol of each substance in the equation. Always pass through moles. Two reactants given: the smaller heat wins. Negative = released, positive = absorbed. Change kJ to J before q = mcΔT.</div>
+
+  <div class="spot"><b class="lab">What comes next</b>Every ΔH on this page was handed to you. Page 9D shows where the numbers come from: standard enthalpies of formation, Hess's law (adding equations, which works because H is a state function) and bond energies.</div>
+
+  <h2 id="results">Your results on this page</h2>
+  <div class="summary" id="summary" aria-live="polite"></div>
+</main></div>
+<script src="pages.js"></script><script src="app.js"></script>
+</body></html>
