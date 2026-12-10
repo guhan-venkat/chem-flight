@@ -45,7 +45,7 @@
       const strip = t => String(t).replace(/[−–]/g, "-").replace(/[\s_·.]/g, "");
       let caps = "";
       if (ok) { const hit = keys.filter(t => !numLike(t) && norm(t) === norm(raw)); if (hit.length && hit.every(isFormula) && !hit.some(t => strip(t) === strip(raw))) caps = hit[0]; }
-      return { ok, caps, msg: ok ? "" : "Not a match. Check spelling, charges and subscripts, or open the solution." };
+      return { ok, caps, msg: ok ? "" : keys.every(numLike) ? "Not a match. This one is graded on the exact digits: check the value, the number of significant figures, and the decimal point." : "Not a match. Check spelling, charges and subscripts, or open the solution." };
     }
     const ans = a.dataset.ans;
     if (/^[A-F]$/.test(ans)) return { ok: raw.trim().toUpperCase() === ans, msg: "Not that one. Think about which idea each choice is testing." };
