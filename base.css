@@ -325,3 +325,6 @@ body.printing .hintp{font-size:14px;color:var(--muted)}
 body.printing .sol{display:grid!important;border:0;padding:0;background:none}
 @page{size:6in 10.5in;margin:0.35in 0.32in}
 @media print{article.p,.ex,.type{break-inside:auto} figure,svg,img,.eq,tr{break-inside:avoid} h2,h3{break-after:avoid}}
+
+/* narrow phones: keep the page name readable in the top bar */
+@media (max-width:440px){.topbar{gap:4px;padding-left:max(6px,env(safe-area-inset-left));padding-right:max(6px,env(safe-area-inset-right))} .topbar a,.topbar button{padding:4px 8px;font-size:11.5px} .topbar .ttl{font-size:12.5px;padding-left:2px}}
