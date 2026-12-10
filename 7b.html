@@ -1,1 +1,417 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>7B · Stoichiometry</title><link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="7b"><div class="wrap"><main class="sheet"><span class="eyebrow">Not ready yet</span><h1>7B · Stoichiometry</h1><div class="trap">This page is still being written and checked. It will appear here in a later version; reload the home page on Wi-Fi to get it.</div></main></div><script src="pages.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>7B · Stoichiometry</title>
+<link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="7b">
+<div class="wrap"><main class="sheet">
+  <span class="eyebrow">Chapter 7 · Stoichiometry of Chemical Reactions · part 2 of 2</span>
+  <h1>Stoichiometry</h1>
+  <p class="lede">After this page you can take any amount of one substance in a reaction (grams, molecules, or milliliters of a solution) and turn it into the amount of any other substance in that reaction. You can find which reactant runs out, how much of the other is left, the percent yield, the concentration from a titration, and a formula from a combustion analysis. Every one of these is the same three-move calculation, and every solution here is laid out the way a free-response grader wants to see it.</p>
+  <nav class="toc"><a href="#ratios">1 · Mole ratios</a><a href="#roadmap">2 · The road map</a><a href="#limiting">3 · Limiting reactant</a><a href="#yield">4 · Percent yield</a><a href="#titration">5 · Titration</a><a href="#combustion">6 · Combustion analysis</a><a href="#chains">7 · Multi-step problems</a><a href="#results">Results</a></nav>
+
+  <div class="spot"><b class="lab">What this page assumes from earlier pages</b>
+    Three tools, each taught before: grams ÷ molar mass = moles (Chapter 2), moles = molarity × liters of solution (Chapter 6), and balancing an equation (page 7A). Check them once before you start.
+    <details class="try"><summary>How many moles are in 20.0 g of C<sub>3</sub>H<sub>8</sub> (44.09 g/mol)?</summary><div><span>20.0 g ÷ 44.09 g/mol = 0.454 mol. Grams on top cancel grams in the molar mass.</span></div></details>
+    <details class="try"><summary>How many moles of NaOH are in 25.0 mL of 0.100 M NaOH?</summary><div><span>0.100 mol/L × 0.0250 L = 0.00250 mol. Molarity means moles per liter, so the volume must be in liters.</span></div></details>
+    <details class="try"><summary>Balance: C<sub>3</sub>H<sub>8</sub> + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O</summary><div><span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. Three C need 3 CO<sub>2</sub>, eight H need 4 H<sub>2</sub>O, and that makes 6 + 4 = 10 O atoms on the right, so 5 O<sub>2</sub>.</span></div></details>
+  </div>
+
+  <!-- ===================================================== FAMILY 1 -->
+  <h2 id="ratios">1 · What a balanced equation tells you</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Getting it wrong is fine and makes the section stick. Then read on either way.</span></div>
+    <article class="p" id="7b-01" data-ans="4.2" data-unit="mol H₂O" data-topic="mole ratio · product from reactant" data-src="new">
+      <div class="pq"><p>Ammonia burns on a platinum catalyst: 4 NH<sub>3</sub>(g) + 5 O<sub>2</sub>(g) → 4 NO(g) + 6 H<sub>2</sub>O(g). How many moles of water form when 3.5 mol of O<sub>2</sub> reacts completely?</p></div>
+      <details class="hint"><summary>Hint</summary><div>The equation says 5 mol O<sub>2</sub> always goes with 6 mol H<sub>2</sub>O. Write that as a fraction with mol O<sub>2</sub> on the bottom.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Given: 3.5 mol O<sub>2</sub>. Wanted: mol H<sub>2</sub>O. Coefficients: 5 O<sub>2</sub> and 6 H<sub>2</sub>O.<span class="y">The coefficients are the only link between two different substances.</span></li>
+        <li>Multiply by the ratio with the wanted substance on top.<span class="y">mol O<sub>2</sub> must sit on the bottom so it cancels.</span></li></ol>
+        <div class="eq">3.5 <span class="x">mol O<sub>2</sub></span> × <span class="fr"><span>6 mol H<sub>2</sub>O</span><span>5 <span class="x">mol O<sub>2</sub></span></span></span> = 4.2 mol H<sub>2</sub>O</div>
+        <span class="ans">Answer: 4.2 mol H<sub>2</sub>O</span><span class="chk">Check: 6 is a bit more than 5, so you get a bit more water than oxygen. Two sig figs, from 3.5. The 6 and 5 are exact counts.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">A coefficient counts particles. So a balanced equation is a recipe written in moles, and the ratio of two coefficients is the one conversion factor that turns moles of one substance into moles of another.</div>
+
+  <div class="going"><b class="lab">What is going on</b>
+    <p>Read N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub> at the particle level. One N<sub>2</sub> molecule reacts with three H<sub>2</sub> molecules. Their two N atoms and six H atoms come back out as two NH<sub>3</sub> molecules. No atom appears or disappears, which is why the equation has to be balanced before you use it.</p>
+    <p>Now scale it up. If one N<sub>2</sub> needs three H<sub>2</sub>, then a dozen N<sub>2</sub> need three dozen H<sub>2</sub>, and 6.022 × 10<sup>23</sup> N<sub>2</sub> need 3 × 6.022 × 10<sup>23</sup> H<sub>2</sub>. A mole is just that fixed count, so the same sentence reads: 1 mol N<sub>2</sub> reacts with 3 mol H<sub>2</sub> to give 2 mol NH<sub>3</sub>. The coefficients are mole ratios because they are particle ratios.</p>
+    <p>They are not gram ratios, because molecules do not all weigh the same. An N<sub>2</sub> molecule is about 14 times heavier than an H<sub>2</sub> molecule, so "1 to 3 by count" comes out very differently by mass:</p>
+    <div class="tw"><table class="t"><tr><th class="l">Read it in…</th><th>N<sub>2</sub></th><th>3 H<sub>2</sub></th><th>2 NH<sub>3</sub></th></tr>
+      <tr><td class="l">molecules</td><td>1</td><td>3</td><td>2</td></tr>
+      <tr><td class="l">moles</td><td>1</td><td>3</td><td>2</td></tr>
+      <tr><td class="l">grams</td><td>28.02</td><td>3 × 2.016 = 6.05</td><td>2 × 17.034 = 34.07</td></tr></table></div>
+    <p>Two things to read from the table. First, the gram row is 28.02 : 6.05, nothing like 1 : 3, so you can never multiply grams by a coefficient ratio. Second, total mass is the same on both sides (28.02 + 6.05 = 34.07 g) because the same atoms are on both sides, but total moles are not (4 mol of molecules become 2 mol) because those atoms are regrouped into fewer, heavier molecules. Mass is conserved. Moles of molecules are not.</p></div>
+
+  <div class="says">"Stoichiometry: calculations of the quantitative relationships between reactants and products in a chemical reaction. Stoichiometry uses balanced chemical equations like recipes: 1 cup mix + ¾ cup milk + 1 egg → 8 pancakes." She then uses the recipe both ways: 2 eggs × (8 pancakes / 1 egg) = 16 pancakes, and 24 pancakes × (1 egg / 8 pancakes) = 3 eggs. "A chemical equation serves as the basis for <b>mole</b> computations by using <b>stoichiometric ratios</b>."</div>
+
+  <div class="eq">? pancakes = 2 <span class="x">eggs</span> × <span class="fr"><span>8 pancakes</span><span>1 <span class="x">egg</span></span></span> = 16 pancakes &nbsp;&nbsp;&nbsp; ? eggs = 24 <span class="x">pancakes</span> × <span class="fr"><span>1 egg</span><span>8 <span class="x">pancakes</span></span></span> = 3 eggs</div>
+
+  <p>The pancake line is the whole method. The recipe gives a fixed ratio, "1 egg per 8 pancakes". You write it as a fraction, either way up, and you choose the way up that cancels the unit you start with. In chemistry "egg" and "pancake" become "mol H<sub>2</sub>" and "mol NH<sub>3</sub>", and the recipe numbers become the coefficients.</p>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Get a balanced equation.</b> If she gives it unbalanced, or only in words, balance it first. The coefficients are your data, so a wrong coefficient makes every later number wrong.</li>
+    <li><b>Mark the two substances.</b> Underline the one you are given, circle the one you want, and write each one's coefficient under it. Ignore everything else in the equation.</li>
+    <li><b>Write the given amount with its full label:</b> number, unit and formula, such as "6.0 mol H<sub>2</sub>". The formula is part of the unit. "mol" alone cannot be cancelled correctly.</li>
+    <li><b>Multiply by the mole ratio:</b> coefficient of the wanted substance on top, coefficient of the given substance on the bottom.</li>
+    <li><b>Cancel and round.</b> Strike through "mol given" top and bottom. Round to the sig figs of the measured number. Coefficients are exact counts and never limit sig figs.</li></ol></div>
+
+  <div class="eq big">mol wanted = mol given × <span class="fr"><span>coefficient of wanted</span><span>coefficient of given</span></span></div>
+
+  <div class="why">The ratio goes "wanted over given" because of the units, not because of a rule to memorize. You start with mol of the given substance. The only way that unit disappears is if the same unit sits in the bottom of the next fraction. Whatever is left on top is then the unit of your answer. If your units do not cancel, the fraction is upside down.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Product from a reactant</b><span>Spot it: "How many moles of (product) can you form / will you produce from … mol of (reactant)?"</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g). How many moles of ammonia can you form from 6.0 moles of hydrogen?</span>
+        <ol class="wk"><li>Given 6.0 mol H<sub>2</sub> (coefficient 3). Wanted mol NH<sub>3</sub> (coefficient 2).<span class="y">N<sub>2</sub> is not part of the question, so its coefficient is not used.</span></li>
+        <li>Ratio: 2 mol NH<sub>3</sub> on top, 3 mol H<sub>2</sub> on the bottom.<span class="y">mol H<sub>2</sub> has to cancel.</span></li></ol>
+        <div class="eq">6.0 <span class="x">mol H<sub>2</sub></span> × <span class="fr"><span>2 mol NH<sub>3</sub></span><span>3 <span class="x">mol H<sub>2</sub></span></span></span> = 4.0 mol NH<sub>3</sub></div>
+        <span class="ans">Answer: 4.0 mol NH<sub>3</sub></span><span class="chk">Check: three H<sub>2</sub> make only two NH<sub>3</sub>, so the answer must be smaller than 6.0. It is.</span></div>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane 1)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many moles of carbon dioxide will you produce from 0.75 mol of propane?</span>
+        <ol class="wk"><li>Given 0.75 mol C<sub>3</sub>H<sub>8</sub> (coefficient 1). Wanted mol CO<sub>2</sub> (coefficient 3).<span class="y">Each propane molecule holds three C atoms, so each one makes three CO<sub>2</sub>.</span></li></ol>
+        <div class="eq">0.75 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>3 mol CO<sub>2</sub></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span> = 2.25 → 2.3 mol CO<sub>2</sub></div>
+        <span class="ans">Answer: 2.3 mol CO<sub>2</sub></span><span class="chk">Check: 0.75 has two sig figs. The dropped digit is 5, and her rounding rule is "dropped digit ≥ 5, round up", so 2.25 becomes 2.3.</span></div>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane 2)</span>Same equation. How many moles of water will you produce from 3.0 mol of propane?</span>
+        <div class="eq">3.0 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>4 mol H<sub>2</sub>O</span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span> = 12 mol H<sub>2</sub>O</div>
+        <span class="ans">Answer: 12 mol H<sub>2</sub>O</span><span class="chk">Check: eight H atoms per propane make four H<sub>2</sub>O per propane. 3.0 × 4 = 12, two sig figs.</span></div></div>
+
+    <div class="type"><b>Reactant needed for a wanted amount of product</b><span>Spot it: "How many moles of (reactant) will you need to make / produce … mol of (product)?" The given substance is now on the right side of the arrow. Nothing else changes.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g). How many moles of nitrogen will you need to make 10. mol of ammonia?</span>
+        <ol class="wk"><li>Given 10. mol NH<sub>3</sub> (coefficient 2). Wanted mol N<sub>2</sub> (coefficient 1).<span class="y">The recipe works backwards exactly like "24 pancakes need 3 eggs".</span></li></ol>
+        <div class="eq">10. <span class="x">mol NH<sub>3</sub></span> × <span class="fr"><span>1 mol N<sub>2</sub></span><span>2 <span class="x">mol NH<sub>3</sub></span></span></span> = 5.0 mol N<sub>2</sub></div>
+        <span class="ans">Answer: 5.0 mol N<sub>2</sub></span><span class="chk">Check: "10." with a decimal point has two sig figs, so the answer is 5.0, not 5.</span></div>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane 3)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many moles of propane will you need to produce 7.0 mol of carbon dioxide?</span>
+        <div class="eq">7.0 <span class="x">mol CO<sub>2</sub></span> × <span class="fr"><span>1 mol C<sub>3</sub>H<sub>8</sub></span><span>3 <span class="x">mol CO<sub>2</sub></span></span></span> = 2.33 → 2.3 mol C<sub>3</sub>H<sub>8</sub></div>
+        <span class="ans">Answer: 2.3 mol C<sub>3</sub>H<sub>8</sub></span><span class="chk">Check: one propane gives three CO<sub>2</sub>, so you need a third as many moles of propane as of CO<sub>2</sub>. 7.0 ÷ 3 ≈ 2.3.</span></div></div>
+
+    <div class="type"><b>Reactant with reactant</b><span>Spot it: "How many moles of (reactant B) will you need to react with … mol of (reactant A)?" Both substances are on the left. The ratio is still just their two coefficients.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane 4)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many moles of oxygen will you need to react with 6.0 mol of propane?</span>
+        <div class="eq">6.0 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>5 mol O<sub>2</sub></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span> = 30. mol O<sub>2</sub></div>
+        <span class="ans">Answer: 30. mol O<sub>2</sub></span><span class="chk">Check: two sig figs, so write "30." with the decimal point (or 3.0 × 10<sup>1</sup>). A bare "30" reads as one sig fig.</span></div></div>
+
+    <div class="type"><b>The equation is not balanced yet</b><span>Spot it: blanks in front of the formulas, the word "unbalanced", or a reaction described in words. Balance first, then use the ratio.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>Aluminum reacts with oxygen: Al + O<sub>2</sub> → Al<sub>2</sub>O<sub>3</sub> (unbalanced). How many moles of Al<sub>2</sub>O<sub>3</sub> form from 0.90 mol of O<sub>2</sub>?</span>
+        <ol class="wk"><li>Balance. O: 2 on the left, 3 on the right. The smallest number both go into is 6, so 3 O<sub>2</sub> and 2 Al<sub>2</sub>O<sub>3</sub>. That makes 4 Al on the right, so 4 Al.<span class="y">Only coefficients may change. Changing a subscript would change what the substance is.</span></li>
+        <li>4 Al + 3 O<sub>2</sub> → 2 Al<sub>2</sub>O<sub>3</sub>. Given 0.90 mol O<sub>2</sub> (coefficient 3). Wanted mol Al<sub>2</sub>O<sub>3</sub> (coefficient 2).</li></ol>
+        <div class="eq">0.90 <span class="x">mol O<sub>2</sub></span> × <span class="fr"><span>2 mol Al<sub>2</sub>O<sub>3</sub></span><span>3 <span class="x">mol O<sub>2</sub></span></span></span> = 0.60 mol Al<sub>2</sub>O<sub>3</sub></div>
+        <span class="ans">Answer: 0.60 mol Al<sub>2</sub>O<sub>3</sub></span><span class="chk">Check: with the unbalanced 1 : 1 "ratio" you would have written 0.90 mol, which is wrong by 50%. Balancing is not optional.</span></div></div>
+
+    <div class="type"><b>The concept question: what does the equation say?</b><span>Spot it: "Which statement is true about this equation?", "Is mass / are moles conserved?", or a request to interpret the equation in molecules, moles and grams.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>For 2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(g), decide whether each statement is true: (a) 2 g of H<sub>2</sub> reacts with 1 g of O<sub>2</sub>. (b) 2 molecules of H<sub>2</sub> react with 1 molecule of O<sub>2</sub>. (c) The total number of moles is the same before and after. (d) The total mass is the same before and after.</span>
+        <ol class="wk"><li>(a) False. Coefficients are counts, not masses. In grams the equation reads 2(2.016) = 4.03 g H<sub>2</sub> with 32.00 g O<sub>2</sub>.<span class="y">An O<sub>2</sub> molecule is about 16 times heavier than an H<sub>2</sub> molecule.</span></li>
+        <li>(b) True. This is exactly what the coefficients mean.</li>
+        <li>(c) False. 3 mol of gas molecules become 2 mol.<span class="y">The atoms are regrouped into fewer molecules. Nothing says the number of molecules has to stay the same.</span></li>
+        <li>(d) True. 4.03 g + 32.00 g = 36.03 g, and 2 mol of H<sub>2</sub>O is 2 × 18.016 g = 36.03 g.<span class="y">Same atoms on both sides, so same mass. That is the law of conservation of mass, the reason equations are balanced at all.</span></li></ol>
+        <span class="ans">Answer: (b) and (d) are true. Atoms and mass are conserved. Molecules and moles of molecules are not.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>"N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub>, so 10 g of N<sub>2</sub> needs 30 g of H<sub>2</sub>." This treats the 1 : 3 as a ratio of grams.</div>
+    <div class="ok"><span class="lab">Right</span>"1 : 3 is a ratio of moles. 10 g of N<sub>2</sub> is 0.357 mol, which needs 1.07 mol of H<sub>2</sub>, which is only 2.16 g." Grams must be turned into moles before the ratio is used (family 2).</div></div>
+
+  <div class="trap">"The ratio comes from the subscripts." No. Subscripts say what is inside one molecule (C<sub>3</sub>H<sub>8</sub> has 3 C and 8 H). Coefficients say how many molecules react. The mole ratio between two substances always uses coefficients. If a substance has no written coefficient, its coefficient is 1.</div>
+  <div class="trap">Writing the ratio upside down. 6.0 mol H<sub>2</sub> × (3 mol H<sub>2</sub> / 2 mol NH<sub>3</sub>) gives 9.0 "mol² H<sub>2</sub> per mol NH<sub>3</sub>", which is nonsense. If you carry the formula with every "mol" and cancel on paper, this mistake shows itself.</div>
+
+  <div class="back">Without looking: explain to a classmate why the coefficients in a balanced equation can be read as moles but not as grams. Use N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub> and the words "count" and "mass of one molecule".</div>
+
+  <div class="pset" id="practice-ratios"><div class="psh"><b>Now you: mole ratios</b><span>Paper out. Write the given amount with its formula, then the ratio, then cancel.</span></div>
+    <article class="p" id="7b-02" data-ans="2.3" data-unit="mol O₂" data-tol="3" data-topic="mole ratio · reactant with reactant" data-src="new">
+      <div class="pq"><p>Butane burns: 2 C<sub>4</sub>H<sub>10</sub> + 13 O<sub>2</sub> → 8 CO<sub>2</sub> + 10 H<sub>2</sub>O. How many moles of O<sub>2</sub> are needed to burn 0.36 mol of butane?</p></div>
+      <div class="sol">
+        <div class="eq">0.36 <span class="x">mol C<sub>4</sub>H<sub>10</sub></span> × <span class="fr"><span>13 mol O<sub>2</sub></span><span>2 <span class="x">mol C<sub>4</sub>H<sub>10</sub></span></span></span> = 2.34 → 2.3 mol O<sub>2</sub></div>
+        <span class="ans">Answer: 2.3 mol O<sub>2</sub></span><span class="chk">Check: each butane needs 6.5 O<sub>2</sub>, so the answer is 6.5 times 0.36. Two sig figs.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-03" data-ans="0.300" data-unit="mol C₄H₁₀" data-topic="mole ratio · reactant needed for product" data-src="new">
+      <div class="pq"><p>Same reaction: 2 C<sub>4</sub>H<sub>10</sub> + 13 O<sub>2</sub> → 8 CO<sub>2</sub> + 10 H<sub>2</sub>O. How many moles of butane must burn to produce 1.50 mol of water?</p></div>
+      <div class="sol">
+        <div class="eq">1.50 <span class="x">mol H<sub>2</sub>O</span> × <span class="fr"><span>2 mol C<sub>4</sub>H<sub>10</sub></span><span>10 <span class="x">mol H<sub>2</sub>O</span></span></span> = 0.300 mol C<sub>4</sub>H<sub>10</sub></div>
+        <span class="ans">Answer: 0.300 mol C<sub>4</sub>H<sub>10</sub></span><span class="chk">Check: one butane makes five waters, so you need a fifth as many moles of butane. Three sig figs.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-04" data-ans="1.3" data-unit="mol Cl₂" data-tol="4" data-topic="mole ratio · balance first" data-src="new">
+      <div class="pq"><p>Iron reacts with chlorine gas: Fe + Cl<sub>2</sub> → FeCl<sub>3</sub> (unbalanced). How many moles of Cl<sub>2</sub> react with 0.84 mol of Fe?</p></div>
+      <details class="hint"><summary>Hint</summary><div>Balance Cl first: 2 on the left, 3 on the right. What is the smallest number both 2 and 3 go into?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Balance: 6 Cl on each side needs 3 Cl<sub>2</sub> and 2 FeCl<sub>3</sub>, then 2 Fe. 2 Fe + 3 Cl<sub>2</sub> → 2 FeCl<sub>3</sub>.<span class="y">The ratio you need, Fe to Cl<sub>2</sub>, does not exist until the equation is balanced.</span></li></ol>
+        <div class="eq">0.84 <span class="x">mol Fe</span> × <span class="fr"><span>3 mol Cl<sub>2</sub></span><span>2 <span class="x">mol Fe</span></span></span> = 1.26 → 1.3 mol Cl<sub>2</sub></div>
+        <span class="ans">Answer: 1.3 mol Cl<sub>2</sub></span><span class="chk">Check: 1.5 times as many moles of Cl<sub>2</sub> as Fe. Two sig figs.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-05" data-ans="C" data-topic="mole ratio · what the equation says" data-src="new">
+      <div class="pq"><p>For C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(g), which statement is correct?</p>
+        <ol class="choices" type="A"><li>1 g of C<sub>3</sub>H<sub>8</sub> reacts with 5 g of O<sub>2</sub>.</li><li>The number of moles of gas is the same before and after the reaction.</li><li>The mass of C<sub>3</sub>H<sub>8</sub> and O<sub>2</sub> that react equals the mass of CO<sub>2</sub> and H<sub>2</sub>O that form.</li><li>Burning 1 mol of C<sub>3</sub>H<sub>8</sub> gives 8 mol of H<sub>2</sub>O because propane has 8 hydrogen atoms.</li></ol></div>
+      <div class="sol"><p>A reads the coefficients as grams. In grams it is 44.09 g of propane with 5(32.00) = 160.0 g of oxygen. B is false: 6 mol of gas becomes 7 mol. D uses a subscript as a ratio: 8 H atoms make 4 H<sub>2</sub>O, and the coefficient 4 already says so. C is conservation of mass: 44.09 + 160.0 = 204.1 g, and 3(44.01) + 4(18.02) = 204.1 g.</p><span class="ans">Answer: C</span></div>
+    </article>
+    <article class="p" id="7b-06" data-ans="3.6" data-unit="mol H₂O" data-topic="mole ratio · balance first, reactant for product" data-src="new">
+      <div class="pq"><p>P<sub>4</sub>O<sub>10</sub> + H<sub>2</sub>O → H<sub>3</sub>PO<sub>4</sub> (unbalanced; it is one of her balancing drills). How many moles of water are needed to make 2.4 mol of phosphoric acid?</p></div>
+      <div class="sol">
+        <ol class="wk"><li>Balance: 4 P on the left needs 4 H<sub>3</sub>PO<sub>4</sub>. That is 12 H, so 6 H<sub>2</sub>O. Oxygen check: 10 + 6 = 16 on the left, 4 × 4 = 16 on the right. P<sub>4</sub>O<sub>10</sub> + 6 H<sub>2</sub>O → 4 H<sub>3</sub>PO<sub>4</sub>.</li></ol>
+        <div class="eq">2.4 <span class="x">mol H<sub>3</sub>PO<sub>4</sub></span> × <span class="fr"><span>6 mol H<sub>2</sub>O</span><span>4 <span class="x">mol H<sub>3</sub>PO<sub>4</sub></span></span></span> = 3.6 mol H<sub>2</sub>O</div>
+        <span class="ans">Answer: 3.6 mol H<sub>2</sub>O</span><span class="chk">Check: 6/4 = 1.5 waters per acid. 2.4 × 1.5 = 3.6.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-07" data-topic="mole ratio · explain" data-src="new">
+      <div class="pq"><p>A student looks at N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub> and writes: "1 g of nitrogen reacts with 3 g of hydrogen to make 2 g of ammonia." Give two separate reasons this cannot be right, and state what the three coefficients do mean.</p></div>
+      <div class="sol"><p>A full-credit answer says: (1) The coefficients count molecules (or moles of molecules), not grams. One N<sub>2</sub> molecule reacts with three H<sub>2</sub> molecules to form two NH<sub>3</sub> molecules. Because an N<sub>2</sub> molecule (28.02 u) is much heavier than an H<sub>2</sub> molecule (2.016 u), equal counts are not equal masses. (2) The student's version breaks conservation of mass: 1 g + 3 g = 4 g of reactants cannot become 2 g of product. In real grams the equation reads 28.02 g N<sub>2</sub> + 6.05 g H<sub>2</sub> → 34.07 g NH<sub>3</sub>, and the two sides match.</p><span class="ans">Key points: coefficients = particle (mole) ratios; molecules have different masses; mass must balance (4 g ≠ 2 g).</span></div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>Coefficients are mole ratios, never gram ratios. mol wanted = mol given × (coefficient wanted / coefficient given), from a balanced equation, with the formula written next to every "mol".</div>
+
+
+  <!-- ===================================================== FAMILY 2 -->
+  <h2 id="roadmap">2 · The stoichiometry road map</h2>
+
+  <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>On paper first. Then read on either way.</span></div>
+    <article class="p" id="7b-08" data-ans="53.7" data-unit="g O₂" data-topic="grams to grams · two reactants" data-src="new">
+      <div class="pq"><p>Butane burns: 2 C<sub>4</sub>H<sub>10</sub> + 13 O<sub>2</sub> → 8 CO<sub>2</sub> + 10 H<sub>2</sub>O. How many grams of O<sub>2</sub> are needed to burn 15.0 g of butane?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>4</sub>H<sub>10</sub> = 58.12 g/mol; O<sub>2</sub> = 32.00 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>The 2 : 13 ratio only works on moles. Turn grams of butane into moles first, cross to moles of O<sub>2</sub>, then go back to grams.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Grams of butane → moles of butane, with butane's molar mass.<span class="y">The equation counts particles, and moles are the count.</span></li>
+        <li>Moles of butane → moles of O<sub>2</sub>, with the coefficients 13 and 2.</li>
+        <li>Moles of O<sub>2</sub> → grams of O<sub>2</sub>, with oxygen's molar mass.</li></ol>
+        <div class="eq">15.0 <span class="x">g C<sub>4</sub>H<sub>10</sub></span> × <span class="fr"><span>1 <span class="x">mol C<sub>4</sub>H<sub>10</sub></span></span><span>58.12 <span class="x">g C<sub>4</sub>H<sub>10</sub></span></span></span> × <span class="fr"><span>13 <span class="x">mol O<sub>2</sub></span></span><span>2 <span class="x">mol C<sub>4</sub>H<sub>10</sub></span></span></span><br>× <span class="fr"><span>32.00 g O<sub>2</sub></span><span>1 <span class="x">mol O<sub>2</sub></span></span></span> = 53.7 g O<sub>2</sub></div>
+        <span class="ans">Answer: 53.7 g O<sub>2</sub></span><span class="chk">Check: every unit cancels except g O<sub>2</sub>. The mass of oxygen is more than three times the mass of butane, which fits 6.5 heavy-ish O<sub>2</sub> per butane. If you got 97.5 g you multiplied grams by 13/2 directly.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="idea">Only moles can cross from one substance to another. So every stoichiometry problem is three moves: get into moles of what you are given, cross the mole-ratio bridge, get out into the unit you were asked for.</div>
+
+  <div class="going"><b class="lab">What is going on</b>
+    <p>The balanced equation speaks in counts of particles. A balance in the lab speaks in grams, and a buret speaks in milliliters. None of those instruments counts particles, so before the equation can be used, the measurement has to be translated into moles. After the equation has done its one job (the mole ratio), the answer is translated back out into whatever the question asked for.</p>
+    <p>There are three ways into moles and the same three ways out. Each is a fact about <i>one</i> substance, which is why each can only move you up and down one side of the map:</p>
+    <ul class="tight"><li><b>Mass:</b> molar mass, g per mol. Grams ÷ molar mass = moles. Moles × molar mass = grams.</li>
+      <li><b>Particles:</b> Avogadro's number, 6.022 × 10<sup>23</sup> per mol. Particles ÷ 6.022 × 10<sup>23</sup> = moles. Moles × 6.022 × 10<sup>23</sup> = particles.</li>
+      <li><b>Solution:</b> molarity, mol per L. Liters × molarity = moles. Moles ÷ molarity = liters.</li></ul>
+    <p>The only thing that connects substance A to substance B is the mole ratio from the coefficients. That is the bridge in the middle. There is no bridge from grams of A to grams of B, and none from liters of A to liters of B.</p></div>
+
+  <div class="fig"><svg viewBox="0 0 340 364" role="img" aria-label="Road map: grams A to moles A to moles B to grams B, with side ramps for particles and solution volume">
+    <rect x="120" y="10" width="100" height="36" rx="4" class="s-ink f-amber"/><text x="170" y="33" text-anchor="middle" class="t-b">grams A</text>
+    <text x="232" y="33" class="t-muted">A: given</text>
+    <line x1="170" y1="48" x2="170" y2="98" class="s-ink"/><polygon points="170,109 164,97 176,97" class="dot"/>
+    <text x="180" y="72">÷ molar mass A</text>
+    <rect x="120" y="110" width="100" height="36" rx="4" class="s-ink f-blue"/><text x="170" y="133" text-anchor="middle" class="t-b">moles A</text>
+    <line x1="170" y1="148" x2="170" y2="201" class="s-blue"/><polygon points="170,213 163,200 177,200" fill="var(--blue)"/>
+    <text x="180" y="177" class="t-blue t-b">× mole ratio</text><text x="180" y="193" class="t-blue">(coefficients)</text>
+    <rect x="120" y="214" width="100" height="36" rx="4" class="s-ink f-blue"/><text x="170" y="237" text-anchor="middle" class="t-b">moles B</text>
+    <line x1="170" y1="252" x2="170" y2="306" class="s-ink"/><polygon points="170,317 164,305 176,305" class="dot"/>
+    <text x="180" y="298">× molar mass B</text>
+    <rect x="120" y="318" width="100" height="36" rx="4" class="s-ink f-amber"/><text x="170" y="341" text-anchor="middle" class="t-b">grams B</text>
+    <text x="232" y="341" class="t-muted">B: wanted</text>
+    <rect x="4" y="110" width="92" height="36" rx="4" class="s-ink f-teal"/><text x="50" y="133" text-anchor="middle">particles A</text>
+    <line x1="98" y1="128" x2="110" y2="128" class="s-teal"/><polygon points="119,128 109,122 109,134" fill="var(--teal)"/>
+    <text x="4" y="101" class="t-teal">÷ 6.022×10²³</text>
+    <rect x="4" y="214" width="92" height="36" rx="4" class="s-ink f-teal"/><text x="50" y="237" text-anchor="middle">particles B</text>
+    <line x1="118" y1="232" x2="107" y2="232" class="s-teal"/><polygon points="97,232 108,226 108,238" fill="var(--teal)"/>
+    <text x="4" y="269" class="t-teal">× 6.022×10²³</text>
+    <rect x="244" y="106" width="92" height="44" rx="4" class="s-ink f-teal"/><text x="290" y="124" text-anchor="middle">liters of</text><text x="290" y="140" text-anchor="middle">solution A</text>
+    <line x1="242" y1="128" x2="231" y2="128" class="s-teal"/><polygon points="221,128 232,122 232,134" fill="var(--teal)"/>
+    <text x="336" y="97" text-anchor="end" class="t-teal">× molarity A</text>
+    <rect x="244" y="210" width="92" height="44" rx="4" class="s-ink f-teal"/><text x="290" y="228" text-anchor="middle">liters of</text><text x="290" y="244" text-anchor="middle">solution B</text>
+    <line x1="222" y1="232" x2="233" y2="232" class="s-teal"/><polygon points="243,232 232,226 232,238" fill="var(--teal)"/>
+    <text x="336" y="272" text-anchor="end" class="t-teal">÷ molarity B</text>
+  </svg><div class="cap">The road map. The main road runs top to bottom: grams A → moles A → moles B → grams B. The teal ramps let you enter from particles or from a solution volume, and leave to particles or to a solution volume. Whatever ramp you use, you must pass through both blue boxes, and the only way between them is the mole ratio.</div></div>
+
+  <div class="fig"><img src="img/7b-molemap.jpg" alt="Her slide: the mole is tied to other quantities. Moles of A connect to moles of B through the stoichiometric factor; each connects to mass, particles and solution volume."><div class="cap">Her version of the same map ("The Mole is Tied to Other Quantities"). The double arrows mean each link works in both directions. It has one more ramp than the map above: volume of a pure liquid or solid ↔ mass, through density. Notice that A and B touch only at "Moles of A ↔ stoichiometric factor ↔ Moles of B".</div></div>
+
+  <div class="says">"Stoichiometric (mole) ratios: <b>mole to mole</b> conversion factors. Molar masses: <b>gram to mole</b> conversion factors."</div>
+
+  <div class="fig"><img src="img/7b-factors.jpg" alt="Her slide: the propane equation with four mole ratios boxed above it and four molar masses boxed below it."><div class="cap">Her "conversion factors in an equation" slide. The orange boxes are mole ratios and each one links two different substances. The blue boxes are molar masses and each one belongs to a single substance. (She writes propane as 44.10 and water as 18.016 g/mol. From her periodic table you get 44.09 and 18.02. The difference never changes a three-sig-fig answer.)</div></div>
+
+  <div class="steps2"><b class="lab">The method, every time</b><ol>
+    <li><b>Balanced equation</b> at the top of your work. Write it and balance it yourself if she does not give it.</li>
+    <li><b>Label given and wanted</b> under the equation: the number with its unit under the substance you know, a "?" with its unit under the substance you want.</li>
+    <li><b>Plan the route on the map</b> in words: for example "g A → mol A → mol B → g B". Count the arrows. That is how many fractions your chain will have.</li>
+    <li><b>Write one chain.</b> Start with the given quantity. Each fraction's bottom unit cancels the unit before it: molar mass of A (upside down), then the mole ratio, then molar mass of B.</li>
+    <li><b>Cancel every unit on paper,</b> then calculate once at the end. Do not round in the middle.</li>
+    <li><b>Round and label:</b> sig figs from the measured data, and the answer carries its unit and formula.</li></ol></div>
+
+  <div class="eq big">g A × <span class="fr"><span>1 mol A</span><span>g A</span></span> × <span class="fr"><span>mol B</span><span>mol A</span></span> × <span class="fr"><span>g B</span><span>1 mol B</span></span> = g B</div>
+
+  <div class="why">Each fraction is a true statement written as a ratio, so multiplying by it changes the units without changing the amount of stuff. "1 mol C<sub>3</sub>H<sub>8</sub> / 44.09 g C<sub>3</sub>H<sub>8</sub>" is true because 44.09 g of propane <i>is</i> one mole of propane. "4 mol H<sub>2</sub>O / 1 mol C<sub>3</sub>H<sub>8</sub>" is true because the balanced equation says so. A chain of true ratios whose units cancel down to the unit you want cannot give a wrong kind of answer, which is why graders look for the chain.</div>
+
+  <h3>Every way she asks it</h3>
+  <div class="types">
+    <div class="type"><b>Moles in, grams out</b><span>Spot it: the given amount is already in moles and the question asks "how many grams". You enter the map at "moles A", so the chain has two fractions.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane, grams 1)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many grams of carbon dioxide will you produce from 0.75 mol of propane?</span>
+        <ol class="wk"><li>Route: mol C<sub>3</sub>H<sub>8</sub> → mol CO<sub>2</sub> → g CO<sub>2</sub>.<span class="y">The given is already in moles, so skip the first box.</span></li>
+        <li>Molar mass of CO<sub>2</sub> = 12.01 + 2(16.00) = 44.01 g/mol.</li></ol>
+        <div class="eq">0.75 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>3 <span class="x">mol CO<sub>2</sub></span></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span> × <span class="fr"><span>44.01 g CO<sub>2</sub></span><span>1 <span class="x">mol CO<sub>2</sub></span></span></span> = 99.0 → 99 g CO<sub>2</sub></div>
+        <span class="ans">Answer: 99 g CO<sub>2</sub></span><span class="chk">Check: family 1 found 2.25 mol CO<sub>2</sub>. 2.25 mol × 44 g/mol ≈ 99 g. Two sig figs, from 0.75.</span></div></div>
+
+    <div class="type"><b>Grams in, grams out</b><span>Spot it: grams of one substance given, grams of another asked. This is the full main road, three fractions, and the most common stoichiometry question there is.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane, grams 2)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many grams of water will you produce from 20.0 g of propane?</span>
+        <ol class="wk"><li>Route: g C<sub>3</sub>H<sub>8</sub> → mol C<sub>3</sub>H<sub>8</sub> → mol H<sub>2</sub>O → g H<sub>2</sub>O.</li>
+        <li>Molar masses: C<sub>3</sub>H<sub>8</sub> = 3(12.01) + 8(1.008) = 44.09 g/mol. H<sub>2</sub>O = 2(1.008) + 16.00 = 18.02 g/mol.<span class="y">Molar mass is for one mole of the formula. Do not multiply it by the coefficient. The coefficient is used once, in the mole ratio.</span></li></ol>
+        <div class="eq">20.0 <span class="x">g C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span><span>44.09 <span class="x">g C<sub>3</sub>H<sub>8</sub></span></span></span> × <span class="fr"><span>4 <span class="x">mol H<sub>2</sub>O</span></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span><br>× <span class="fr"><span>18.02 g H<sub>2</sub>O</span><span>1 <span class="x">mol H<sub>2</sub>O</span></span></span> = 32.7 g H<sub>2</sub>O</div>
+        <span class="ans">Answer: 32.7 g H<sub>2</sub>O</span><span class="chk">Check: 20.0 g is a little under half a mole of propane (0.454 mol). Four times that is 1.81 mol of water, and 1.81 × 18 ≈ 33 g. Three sig figs.</span></div></div>
+
+    <div class="type"><b>Backwards: grams of reactant needed for a target mass of product</b><span>Spot it: "How many grams of (reactant) will you need to produce … grams of (product)?" The road is the same. You just drive it from the product side: the product is "A" and the reactant is "B".</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane, grams 3)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many grams of propane will you need to produce 70.0 grams of carbon dioxide?</span>
+        <ol class="wk"><li>Route: g CO<sub>2</sub> → mol CO<sub>2</sub> → mol C<sub>3</sub>H<sub>8</sub> → g C<sub>3</sub>H<sub>8</sub>.<span class="y">Start from the substance whose amount you know, even though it is a product.</span></li>
+        <li>Mole ratio: 1 mol C<sub>3</sub>H<sub>8</sub> on top, 3 mol CO<sub>2</sub> on the bottom.</li></ol>
+        <div class="eq">70.0 <span class="x">g CO<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol CO<sub>2</sub></span></span><span>44.01 <span class="x">g CO<sub>2</sub></span></span></span> × <span class="fr"><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span><span>3 <span class="x">mol CO<sub>2</sub></span></span></span><br>× <span class="fr"><span>44.09 g C<sub>3</sub>H<sub>8</sub></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span> = 23.4 g C<sub>3</sub>H<sub>8</sub></div>
+        <span class="ans">Answer: 23.4 g C<sub>3</sub>H<sub>8</sub></span><span class="chk">Check: CO<sub>2</sub> and C<sub>3</sub>H<sub>8</sub> have almost the same molar mass, and you need one third as many moles of propane, so the answer should be about a third of 70 g. It is.</span></div></div>
+
+    <div class="type"><b>Grams in, particles out (or particles in)</b><span>Spot it: the question says "molecules", "atoms" or "formula units". Use the particle ramp: Avogadro's number takes the place of a molar mass on that side.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide (propane, grams 4)</span>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many molecules of water will you produce from 20.0 g of propane?</span>
+        <ol class="wk"><li>Route: g C<sub>3</sub>H<sub>8</sub> → mol C<sub>3</sub>H<sub>8</sub> → mol H<sub>2</sub>O → molecules H<sub>2</sub>O.<span class="y">The first two steps are identical to the last example. Only the exit ramp changes.</span></li>
+        <li>Exit with 6.022 × 10<sup>23</sup> molecules per 1 mol.<span class="y">Avogadro's number converts moles of H<sub>2</sub>O to molecules of H<sub>2</sub>O. It never converts one substance into another.</span></li></ol>
+        <div class="eq">20.0 <span class="x">g C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span><span>44.09 <span class="x">g C<sub>3</sub>H<sub>8</sub></span></span></span> × <span class="fr"><span>4 <span class="x">mol H<sub>2</sub>O</span></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span><br>× <span class="fr"><span>6.022 × 10<sup>23</sup> molecules H<sub>2</sub>O</span><span>1 <span class="x">mol H<sub>2</sub>O</span></span></span> = 1.09 × 10<sup>24</sup> molecules H<sub>2</sub>O</div>
+        <span class="ans">Answer: 1.09 × 10<sup>24</sup> molecules H<sub>2</sub>O</span><span class="chk">Check: 1.81 mol of water is nearly two moles, so the count should be nearly 2 × 6 × 10<sup>23</sup> = 1.2 × 10<sup>24</sup>. Three sig figs.</span></div></div>
+
+    <div class="type"><b>Write and balance the equation first; asked for moles and mass</b><span>Spot it: the reaction is described in words ("decomposes to…") and she adds "Write a balanced equation first." Often two answers are wanted, moles and then grams. The moles answer is just the chain stopped one step early.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>Determine the number of moles and the mass of sodium nitrate, NaNO<sub>3</sub>, required to produce 128 g of oxygen when sodium nitrate decomposes to NaNO<sub>2</sub> and O<sub>2</sub>. Write a balanced equation first.</span>
+        <ol class="wk"><li>Skeleton: NaNO<sub>3</sub> → NaNO<sub>2</sub> + O<sub>2</sub>. Na and N are fine. Oxygen: 3 on the left, 2 + 2 = 4 on the right.<span class="y">Each NaNO<sub>3</sub> gives up one O atom, and it takes two O atoms to make one O<sub>2</sub>.</span></li>
+        <li>Balanced: 2 NaNO<sub>3</sub> → 2 NaNO<sub>2</sub> + O<sub>2</sub>. Oxygen check: 6 on the left, 4 + 2 = 6 on the right.</li>
+        <li>Route: g O<sub>2</sub> → mol O<sub>2</sub> → mol NaNO<sub>3</sub> (first answer) → g NaNO<sub>3</sub> (second answer). Molar masses: O<sub>2</sub> = 32.00 g/mol. NaNO<sub>3</sub> = 22.99 + 14.01 + 3(16.00) = 85.00 g/mol.</li></ol>
+        <div class="eq">128 <span class="x">g O<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol O<sub>2</sub></span></span><span>32.00 <span class="x">g O<sub>2</sub></span></span></span> × <span class="fr"><span>2 mol NaNO<sub>3</sub></span><span>1 <span class="x">mol O<sub>2</sub></span></span></span> = 8.00 mol NaNO<sub>3</sub><br>8.00 <span class="x">mol NaNO<sub>3</sub></span> × <span class="fr"><span>85.00 g NaNO<sub>3</sub></span><span>1 <span class="x">mol NaNO<sub>3</sub></span></span></span> = 680. g NaNO<sub>3</sub></div>
+        <span class="ans">Answer: 8.00 mol NaNO<sub>3</sub>, which is 680. g NaNO<sub>3</sub></span><span class="chk">Check: 128 g is exactly 4.00 mol of O<sub>2</sub>, and each O<sub>2</sub> needs two NaNO<sub>3</sub>. Three sig figs: write 680. with the decimal point or 6.80 × 10<sup>2</sup> g. Note that 85.00 is the mass of one mole of NaNO<sub>3</sub>. The 2 in "2 NaNO<sub>3</sub>" was used in the mole ratio and nowhere else.</span></div></div>
+
+    <div class="type"><b>Solution out: what volume of a solution is needed</b><span>Spot it: a molarity appears and the question asks "what volume of … M solution". Leave by the solution ramp: moles ÷ molarity = liters. Written as a fraction, 0.100 M is "0.100 mol per 1 L", and you put liters on top.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example · her slide</span>What volume of 0.100 M NaOH will you need to react with 1.60 g of MgCl<sub>2</sub>?</span>
+        <ol class="wk"><li>No equation is given, so write it. Two ionic compounds in water swap partners (double displacement, page 7A): MgCl<sub>2</sub>(aq) + NaOH(aq) → Mg(OH)<sub>2</sub>(s) + NaCl(aq). Mg<sup>2+</sup> needs two OH<sup>−</sup>, so Mg(OH)<sub>2</sub> is the formula, and it is insoluble by her solubility table (hydroxides are insoluble).</li>
+        <li>Balance: MgCl<sub>2</sub>(aq) + 2 NaOH(aq) → Mg(OH)<sub>2</sub>(s) + 2 NaCl(aq).<span class="y">Two OH<sup>−</sup> are needed per Mg<sup>2+</sup>, so two NaOH per MgCl<sub>2</sub>. This 2 is the whole point of the problem.</span></li>
+        <li>Route: g MgCl<sub>2</sub> → mol MgCl<sub>2</sub> → mol NaOH → L NaOH solution. Molar mass MgCl<sub>2</sub> = 24.31 + 2(35.45) = 95.21 g/mol.</li></ol>
+        <div class="eq">1.60 <span class="x">g MgCl<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol MgCl<sub>2</sub></span></span><span>95.21 <span class="x">g MgCl<sub>2</sub></span></span></span> × <span class="fr"><span>2 <span class="x">mol NaOH</span></span><span>1 <span class="x">mol MgCl<sub>2</sub></span></span></span><br>× <span class="fr"><span>1 L NaOH solution</span><span>0.100 <span class="x">mol NaOH</span></span></span> = 0.336 L = 336 mL</div>
+        <span class="ans">Answer: 0.336 L (336 mL) of 0.100 M NaOH</span><span class="chk">Check: 1.60 g is 0.0168 mol of MgCl<sub>2</sub>, which needs 0.0336 mol of NaOH. At 0.100 mol in every liter, that takes about a third of a liter. If you got 168 mL you used a 1 : 1 ratio.</span></div></div>
+
+    <div class="type"><b>Solution in: a volume and molarity are the given amount</b><span>Spot it: the only amount given is "… mL of … M solution". Enter by the solution ramp: liters × molarity = moles. Convert mL to L first, because molarity is moles per <i>liter</i>.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>CaCO<sub>3</sub>(s) + 2 HCl(aq) → CaCl<sub>2</sub>(aq) + H<sub>2</sub>O(l) + CO<sub>2</sub>(g). What mass of CaCO<sub>3</sub> will react completely with 35.0 mL of 0.150 M HCl?</span>
+        <ol class="wk"><li>Route: mL HCl → L HCl → mol HCl → mol CaCO<sub>3</sub> → g CaCO<sub>3</sub>. Molar mass CaCO<sub>3</sub> = 40.08 + 12.01 + 3(16.00) = 100.09 g/mol.</li>
+        <li>Write 0.150 M as 0.150 mol HCl / 1 L.<span class="y">Liters on the bottom cancel the liters you start with, leaving moles of HCl.</span></li></ol>
+        <div class="eq">35.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.150 <span class="x">mol HCl</span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 <span class="x">mol CaCO<sub>3</sub></span></span><span>2 <span class="x">mol HCl</span></span></span><br>× <span class="fr"><span>100.09 g CaCO<sub>3</sub></span><span>1 <span class="x">mol CaCO<sub>3</sub></span></span></span> = 0.263 g CaCO<sub>3</sub></div>
+        <span class="ans">Answer: 0.263 g CaCO<sub>3</sub></span><span class="chk">Check: 0.0350 L × 0.150 mol/L = 0.00525 mol HCl. Half that many moles of CaCO<sub>3</sub>, times about 100 g/mol, is about 0.26 g.</span></div></div>
+
+    <div class="type"><b>Volume of a pure liquid: density first</b><span>Spot it: a volume of a pure substance (not a solution) with a density in g/mL. Her map shows this ramp: volume ↔ mass through density. One extra fraction at the start or the end.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>Ethanol burns: C<sub>2</sub>H<sub>5</sub>OH(l) + 3 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 3 H<sub>2</sub>O(g). What mass of CO<sub>2</sub> forms when 25.0 mL of ethanol (density 0.789 g/mL) burns?</span>
+        <ol class="wk"><li>Route: mL ethanol → g ethanol → mol ethanol → mol CO<sub>2</sub> → g CO<sub>2</sub>. Molar mass C<sub>2</sub>H<sub>5</sub>OH = 2(12.01) + 6(1.008) + 16.00 = 46.07 g/mol.<span class="y">Density turns volume into mass. It does not give moles. Only molarity (for a solution) goes from volume straight to moles.</span></li></ol>
+        <div class="eq">25.0 <span class="x">mL</span> × <span class="fr"><span>0.789 <span class="x">g C<sub>2</sub>H<sub>5</sub>OH</span></span><span>1 <span class="x">mL</span></span></span> × <span class="fr"><span>1 <span class="x">mol C<sub>2</sub>H<sub>5</sub>OH</span></span><span>46.07 <span class="x">g C<sub>2</sub>H<sub>5</sub>OH</span></span></span> × <span class="fr"><span>2 <span class="x">mol CO<sub>2</sub></span></span><span>1 <span class="x">mol C<sub>2</sub>H<sub>5</sub>OH</span></span></span><br>× <span class="fr"><span>44.01 g CO<sub>2</sub></span><span>1 <span class="x">mol CO<sub>2</sub></span></span></span> = 37.7 g CO<sub>2</sub></div>
+        <span class="ans">Answer: 37.7 g CO<sub>2</sub></span><span class="chk">Check: 25.0 mL is 19.7 g, a little under half a mole. Twice that is 0.86 mol CO<sub>2</sub>, about 38 g.</span></div></div>
+  </div>
+
+  <div class="pair"><div class="bad"><span class="lab">Looks right, is wrong</span>20.0 g C<sub>3</sub>H<sub>8</sub> × (4 H<sub>2</sub>O / 1 C<sub>3</sub>H<sub>8</sub>) = 80.0 g H<sub>2</sub>O. The mole ratio was applied to grams. The units "g C<sub>3</sub>H<sub>8</sub>" and "mol C<sub>3</sub>H<sub>8</sub>" do not cancel.</div>
+    <div class="ok"><span class="lab">Right</span>20.0 g C<sub>3</sub>H<sub>8</sub> → 0.4536 mol C<sub>3</sub>H<sub>8</sub> → 1.814 mol H<sub>2</sub>O → 32.7 g H<sub>2</sub>O. Grams become moles before the ratio, and moles become grams after it.</div></div>
+
+  <div class="trap">Multiplying the molar mass by the coefficient: "2 NaNO<sub>3</sub> weighs 170.0 g/mol". Molar mass belongs to the formula and is always per one mole. If you fold the coefficient into the molar mass <i>and</i> use it in the mole ratio, you have used it twice.</div>
+  <div class="trap">Leaving milliliters in a molarity step. 35.0 mL × 0.150 mol/L is not 5.25 mol. Convert to liters first, or keep "mL × M = millimoles" and stay in millimoles for the whole chain. Mixing the two is where the factor of 1000 goes missing.</div>
+  <div class="trap">Rounding the moles in the middle and then carrying the rounded number forward. Write intermediate values with at least one extra digit (0.4536 mol, not 0.45 mol), or better, type the whole chain into the calculator once.</div>
+
+  <div class="back">Without looking: draw the road map from memory, with all six outer boxes and the operation on each arrow. Then say in one sentence why there is no arrow straight from grams of A to grams of B.</div>
+
+  <div class="pset" id="practice-roadmap"><div class="psh"><b>Now you: the road map</b><span>For each one write the route in words first, then one chain with every unit cancelled.</span></div>
+    <article class="p" id="7b-09" data-ans="175" data-unit="g Fe" data-topic="grams to grams" data-src="new">
+      <div class="pq"><p>Iron ore is reduced in a blast furnace: Fe<sub>2</sub>O<sub>3</sub>(s) + 3 CO(g) → 2 Fe(s) + 3 CO<sub>2</sub>(g). What mass of iron can be made from 250. g of Fe<sub>2</sub>O<sub>3</sub>?</p></div>
+      <div class="given"><b>Look-up data:</b> Fe<sub>2</sub>O<sub>3</sub> = 159.70 g/mol; Fe = 55.85 g/mol.</div>
+      <div class="sol">
+        <ol class="wk"><li>Route: g Fe<sub>2</sub>O<sub>3</sub> → mol Fe<sub>2</sub>O<sub>3</sub> → mol Fe → g Fe.</li></ol>
+        <div class="eq">250. <span class="x">g Fe<sub>2</sub>O<sub>3</sub></span> × <span class="fr"><span>1 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span><span>159.70 <span class="x">g Fe<sub>2</sub>O<sub>3</sub></span></span></span> × <span class="fr"><span>2 <span class="x">mol Fe</span></span><span>1 <span class="x">mol Fe<sub>2</sub>O<sub>3</sub></span></span></span><br>× <span class="fr"><span>55.85 g Fe</span><span>1 <span class="x">mol Fe</span></span></span> = 175 g Fe</div>
+        <span class="ans">Answer: 175 g Fe</span><span class="chk">Check: the answer must be less than 250 g, because the iron is only part of the oxide. 175/250 = 70%, which is the mass percent of Fe in Fe<sub>2</sub>O<sub>3</sub>.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-10" data-ans="5.29" data-unit="g Al" data-topic="grams to grams · backwards" data-src="new">
+      <div class="pq"><p>4 Al(s) + 3 O<sub>2</sub>(g) → 2 Al<sub>2</sub>O<sub>3</sub>(s). How many grams of aluminum must react to produce 10.0 g of Al<sub>2</sub>O<sub>3</sub>?</p></div>
+      <div class="given"><b>Look-up data:</b> Al = 26.98 g/mol; Al<sub>2</sub>O<sub>3</sub> = 101.96 g/mol.</div>
+      <div class="sol">
+        <ol class="wk"><li>Route: g Al<sub>2</sub>O<sub>3</sub> → mol Al<sub>2</sub>O<sub>3</sub> → mol Al → g Al. The mole ratio is 4 Al to 2 Al<sub>2</sub>O<sub>3</sub>.</li></ol>
+        <div class="eq">10.0 <span class="x">g Al<sub>2</sub>O<sub>3</sub></span> × <span class="fr"><span>1 <span class="x">mol Al<sub>2</sub>O<sub>3</sub></span></span><span>101.96 <span class="x">g Al<sub>2</sub>O<sub>3</sub></span></span></span> × <span class="fr"><span>4 <span class="x">mol Al</span></span><span>2 <span class="x">mol Al<sub>2</sub>O<sub>3</sub></span></span></span><br>× <span class="fr"><span>26.98 g Al</span><span>1 <span class="x">mol Al</span></span></span> = 5.29 g Al</div>
+        <span class="ans">Answer: 5.29 g Al</span><span class="chk">Check: less than 10.0 g, since the rest of the oxide's mass is oxygen.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-11" data-ans="7.21" data-unit="g H₂O" data-topic="particles in, grams out" data-src="new">
+      <div class="pq"><p>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. If 3.01 × 10<sup>23</sup> molecules of O<sub>2</sub> are consumed, how many grams of water form?</p></div>
+      <div class="given"><b>Look-up data:</b> H<sub>2</sub>O = 18.02 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Enter by the particle ramp: molecules ÷ Avogadro's number = moles of O<sub>2</sub>.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Route: molecules O<sub>2</sub> → mol O<sub>2</sub> → mol H<sub>2</sub>O → g H<sub>2</sub>O.</li></ol>
+        <div class="eq">3.01 × 10<sup>23</sup> <span class="x">molecules O<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol O<sub>2</sub></span></span><span>6.022 × 10<sup>23</sup> <span class="x">molecules O<sub>2</sub></span></span></span> × <span class="fr"><span>4 <span class="x">mol H<sub>2</sub>O</span></span><span>5 <span class="x">mol O<sub>2</sub></span></span></span><br>× <span class="fr"><span>18.02 g H<sub>2</sub>O</span><span>1 <span class="x">mol H<sub>2</sub>O</span></span></span> = 7.21 g H<sub>2</sub>O</div>
+        <span class="ans">Answer: 7.21 g H<sub>2</sub>O</span><span class="chk">Check: 3.01 × 10<sup>23</sup> is half a mole. 0.5 × 4/5 = 0.4 mol of water, about 7.2 g.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-12" data-ans="3.41e23" data-unit="molecules O₂" data-topic="grams in, particles out" data-src="new">
+      <div class="pq"><p>C<sub>3</sub>H<sub>8</sub> + 5 O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. How many molecules of O<sub>2</sub> are consumed when 5.00 g of propane burns? (Type it like 3.41e23.)</p></div>
+      <div class="given"><b>Look-up data:</b> C<sub>3</sub>H<sub>8</sub> = 44.09 g/mol; N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mol.</div>
+      <div class="sol">
+        <ol class="wk"><li>Route: g C<sub>3</sub>H<sub>8</sub> → mol C<sub>3</sub>H<sub>8</sub> → mol O<sub>2</sub> → molecules O<sub>2</sub>.</li></ol>
+        <div class="eq">5.00 <span class="x">g C<sub>3</sub>H<sub>8</sub></span> × <span class="fr"><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span><span>44.09 <span class="x">g C<sub>3</sub>H<sub>8</sub></span></span></span> × <span class="fr"><span>5 <span class="x">mol O<sub>2</sub></span></span><span>1 <span class="x">mol C<sub>3</sub>H<sub>8</sub></span></span></span><br>× <span class="fr"><span>6.022 × 10<sup>23</sup> molecules O<sub>2</sub></span><span>1 <span class="x">mol O<sub>2</sub></span></span></span> = 3.41 × 10<sup>23</sup> molecules O<sub>2</sub></div>
+        <span class="ans">Answer: 3.41 × 10<sup>23</sup> molecules O<sub>2</sub></span><span class="chk">Check: 0.113 mol of propane needs 0.567 mol of O<sub>2</sub>, a bit over half of Avogadro's number.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-13" data-ans="125" data-unit="mL" data-topic="grams in, solution volume out · write the equation" data-src="new">
+      <div class="pq"><p>What volume, in mL, of 0.250 M H<sub>2</sub>SO<sub>4</sub> is needed to react completely with 2.50 g of NaOH? Write the balanced equation first.</p></div>
+      <div class="given"><b>Look-up data:</b> NaOH = 40.00 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>An acid plus a base gives a salt plus water. H<sub>2</sub>SO<sub>4</sub> has two H<sup>+</sup> to give, so how many NaOH does one H<sub>2</sub>SO<sub>4</sub> use up?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>H<sub>2</sub>SO<sub>4</sub>(aq) + 2 NaOH(aq) → Na<sub>2</sub>SO<sub>4</sub>(aq) + 2 H<sub>2</sub>O(l).<span class="y">Each H<sub>2</sub>SO<sub>4</sub> supplies two H<sup>+</sup>, and each NaOH supplies one OH<sup>−</sup>.</span></li>
+        <li>Route: g NaOH → mol NaOH → mol H<sub>2</sub>SO<sub>4</sub> → L of solution → mL.</li></ol>
+        <div class="eq">2.50 <span class="x">g NaOH</span> × <span class="fr"><span>1 <span class="x">mol NaOH</span></span><span>40.00 <span class="x">g NaOH</span></span></span> × <span class="fr"><span>1 <span class="x">mol H<sub>2</sub>SO<sub>4</sub></span></span><span>2 <span class="x">mol NaOH</span></span></span> × <span class="fr"><span>1 L</span><span>0.250 <span class="x">mol H<sub>2</sub>SO<sub>4</sub></span></span></span><br>= 0.125 L = 125 mL</div>
+        <span class="ans">Answer: 125 mL of 0.250 M H<sub>2</sub>SO<sub>4</sub></span><span class="chk">Check: 0.0625 mol NaOH needs half as many moles of acid, 0.03125 mol. If you got 250 mL you used a 1 : 1 ratio.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-14" data-ans="0.736" data-unit="g Zn" data-topic="solution volume in, grams out" data-src="new">
+      <div class="pq"><p>Zn(s) + 2 HCl(aq) → ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g). What mass of zinc reacts completely with 45.0 mL of 0.500 M HCl?</p></div>
+      <div class="given"><b>Look-up data:</b> Zn = 65.38 g/mol.</div>
+      <div class="sol">
+        <ol class="wk"><li>Route: mL → L → mol HCl → mol Zn → g Zn.</li></ol>
+        <div class="eq">45.0 <span class="x">mL</span> × <span class="fr"><span>1 <span class="x">L</span></span><span>1000 <span class="x">mL</span></span></span> × <span class="fr"><span>0.500 <span class="x">mol HCl</span></span><span>1 <span class="x">L</span></span></span> × <span class="fr"><span>1 <span class="x">mol Zn</span></span><span>2 <span class="x">mol HCl</span></span></span><br>× <span class="fr"><span>65.38 g Zn</span><span>1 <span class="x">mol Zn</span></span></span> = 0.736 g Zn</div>
+        <span class="ans">Answer: 0.736 g Zn</span><span class="chk">Check: 0.0225 mol HCl, half as many moles of Zn (0.01125), times about 65 g/mol.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-15" data-ans="12.8" data-unit="g KClO₃" data-topic="write and balance first · grams to grams backwards" data-src="new">
+      <div class="pq"><p>Potassium chlorate, KClO<sub>3</sub>, decomposes on heating to potassium chloride and oxygen gas. What mass of KClO<sub>3</sub> is needed to produce 5.00 g of O<sub>2</sub>? Write a balanced equation first.</p></div>
+      <div class="given"><b>Look-up data:</b> KClO<sub>3</sub> = 122.55 g/mol; O<sub>2</sub> = 32.00 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>KClO<sub>3</sub> → KCl + O<sub>2</sub>. Three O on the left, two on the right. Use the smallest number both go into.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Balance: 6 O atoms on each side needs 2 KClO<sub>3</sub> and 3 O<sub>2</sub>, then 2 KCl. 2 KClO<sub>3</sub> → 2 KCl + 3 O<sub>2</sub>.</li>
+        <li>Route: g O<sub>2</sub> → mol O<sub>2</sub> → mol KClO<sub>3</sub> → g KClO<sub>3</sub>.</li></ol>
+        <div class="eq">5.00 <span class="x">g O<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol O<sub>2</sub></span></span><span>32.00 <span class="x">g O<sub>2</sub></span></span></span> × <span class="fr"><span>2 <span class="x">mol KClO<sub>3</sub></span></span><span>3 <span class="x">mol O<sub>2</sub></span></span></span><br>× <span class="fr"><span>122.55 g KClO<sub>3</sub></span><span>1 <span class="x">mol KClO<sub>3</sub></span></span></span> = 12.8 g KClO<sub>3</sub></div>
+        <span class="ans">Answer: 12.8 g KClO<sub>3</sub></span><span class="chk">Check: the answer is larger than 5.00 g because oxygen is only part (39%) of the mass of KClO<sub>3</sub>.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-16" data-ans="33.2" data-unit="mL ethanol" data-topic="density ramp · backwards" data-src="new">
+      <div class="pq"><p>C<sub>2</sub>H<sub>5</sub>OH(l) + 3 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 3 H<sub>2</sub>O(g). What volume of liquid ethanol, in mL, must burn to produce 50.0 g of CO<sub>2</sub>? The density of ethanol is 0.789 g/mL.</p></div>
+      <div class="given"><b>Look-up data:</b> C<sub>2</sub>H<sub>5</sub>OH = 46.07 g/mol; CO<sub>2</sub> = 44.01 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Drive the main road from CO<sub>2</sub> back to grams of ethanol, then use density as one more fraction, with mL on top.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Route: g CO<sub>2</sub> → mol CO<sub>2</sub> → mol ethanol → g ethanol → mL ethanol.<span class="y">Density, written as 1 mL / 0.789 g, turns grams of the pure liquid into milliliters.</span></li></ol>
+        <div class="eq">50.0 <span class="x">g CO<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol CO<sub>2</sub></span></span><span>44.01 <span class="x">g CO<sub>2</sub></span></span></span> × <span class="fr"><span>1 <span class="x">mol C<sub>2</sub>H<sub>5</sub>OH</span></span><span>2 <span class="x">mol CO<sub>2</sub></span></span></span> × <span class="fr"><span>46.07 <span class="x">g C<sub>2</sub>H<sub>5</sub>OH</span></span><span>1 <span class="x">mol C<sub>2</sub>H<sub>5</sub>OH</span></span></span><br>× <span class="fr"><span>1 mL</span><span>0.789 <span class="x">g C<sub>2</sub>H<sub>5</sub>OH</span></span></span> = 33.2 mL</div>
+        <span class="ans">Answer: 33.2 mL of ethanol</span><span class="chk">Check: the chain gives 26.2 g of ethanol before the density step. A liquid lighter than water takes up more mL than its grams, so 33 mL is reasonable.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-17" data-topic="road map · find the error" data-src="new">
+      <div class="pq"><p>A student answers "How many grams of NaNO<sub>3</sub> are needed to make 128 g of O<sub>2</sub> by 2 NaNO<sub>3</sub> → 2 NaNO<sub>2</sub> + O<sub>2</sub>?" like this:</p>
+        <div class="eq">128 g O<sub>2</sub> × <span class="fr"><span>1 mol O<sub>2</sub></span><span>32.00 g O<sub>2</sub></span></span> × <span class="fr"><span>2 mol NaNO<sub>3</sub></span><span>1 mol O<sub>2</sub></span></span> × <span class="fr"><span>170.00 g NaNO<sub>3</sub></span><span>1 mol NaNO<sub>3</sub></span></span> = 1360 g</div>
+        <p>Find the error, explain why it is an error, and give the correct final line.</p></div>
+      <div class="sol"><p>A full-credit answer says: the student used 170.00 g/mol for NaNO<sub>3</sub>, which is 2 × 85.00. The coefficient 2 was folded into the molar mass. Molar mass is the mass of one mole of the formula, 85.00 g/mol, no matter what coefficient the equation has. The coefficient was already used, correctly, in the mole ratio (2 mol NaNO<sub>3</sub> / 1 mol O<sub>2</sub>), so the student counted it twice and got double the right answer. Correct last factor: 85.00 g NaNO<sub>3</sub> / 1 mol NaNO<sub>3</sub>, giving 680. g.</p><span class="ans">Key points: molar mass is per one mole; the coefficient is used only in the mole ratio; 680. g, not 1360 g.</span></div>
+    </article>
+    <article class="p" id="7b-18" data-ans="135" data-unit="g HgO" data-topic="moles and mass of a reactant" data-src="new">
+      <div class="pq"><p>Mercury(II) oxide decomposes on heating: 2 HgO(s) → 2 Hg(l) + O<sub>2</sub>(g). Determine the number of moles and the mass of HgO required to produce 10.0 g of oxygen. Enter the mass.</p></div>
+      <div class="given"><b>Look-up data:</b> HgO = 216.60 g/mol; O<sub>2</sub> = 32.00 g/mol.</div>
+      <div class="sol">
+        <div class="eq">10.0 <span class="x">g O<sub>2</sub></span> × <span class="fr"><span>1 <span class="x">mol O<sub>2</sub></span></span><span>32.00 <span class="x">g O<sub>2</sub></span></span></span> × <span class="fr"><span>2 mol HgO</span><span>1 <span class="x">mol O<sub>2</sub></span></span></span> = 0.625 mol HgO<br>0.625 <span class="x">mol HgO</span> × <span class="fr"><span>216.60 g HgO</span><span>1 <span class="x">mol HgO</span></span></span> = 135 g HgO</div>
+        <span class="ans">Answer: 0.625 mol HgO, which is 135 g HgO</span><span class="chk">Check: the moles answer is the same chain stopped one fraction early. 135.4 rounds to 135 at three sig figs.</span>
+      </div>
+    </article>
+    <article class="p" id="7b-19" data-ans="0.999" data-unit="M" data-topic="grams in, molarity out" data-src="new">
+      <div class="pq"><p>CaCO<sub>3</sub>(s) + 2 HCl(aq) → CaCl<sub>2</sub>(aq) + H<sub>2</sub>O(l) + CO<sub>2</sub>(g). A 25.0 mL sample of hydrochloric acid reacts completely with exactly 1.25 g of CaCO<sub>3</sub>. What is the molarity of the acid?</p></div>
+      <div class="given"><b>Look-up data:</b> CaCO<sub>3</sub> = 100.09 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Molarity is moles of HCl divided by liters of HCl solution. Use the road map to get the moles of HCl, then divide by 0.0250 L.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Moles of HCl that reacted, from the mass of CaCO<sub>3</sub>.</li>
+        <li>Divide by the volume of acid in liters.<span class="y">Molarity is defined as mol of solute per L of solution, so this is the definition, not a new formula.</span></li></ol>
+        <div class="eq">1.25 <span class="x">g CaCO<sub>3</sub></span> × <span class="fr"><span>1 <span class="x">mol CaCO<sub>3</sub></span></span><span>100.09 <span class="x">g CaCO<sub>3</sub></span></span></span> × <span class="fr"><span>2 mol HCl</span><span>1 <span class="x">mol CaCO<sub>3</sub></span></span></span> = 0.02498 mol HCl<br>M = <span class="fr"><span>0.02498 mol HCl</span><span>0.0250 L</span></span> = 0.999 M HCl</div>
+        <span class="ans">Answer: 0.999 M HCl</span><span class="chk">Check: about 0.025 mol in 0.025 L is about 1 M. This is a titration with a solid, which family 5 treats fully.</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="rule"><span class="tag">Rule</span>Into moles (÷ molar mass, ÷ 6.022 × 10<sup>23</sup>, or L × M), across the mole ratio, out of moles (× molar mass, × 6.022 × 10<sup>23</sup>, or ÷ M). One chain, every unit cancelled, round once at the end.</div>
+
+
+  <h2 id="results">Your results on this page</h2>
+  <div class="summary" id="summary" aria-live="polite"></div>
+</main></div>
+<script src="pages.js"></script><script src="app.js"></script>
+</body></html>

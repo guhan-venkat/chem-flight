@@ -1,1 +1,1111 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Data sheet</title><link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="data"><div class="wrap"><main class="sheet"><span class="eyebrow">Not ready yet</span><h1>Data sheet</h1><div class="trap">This page is still being written and checked. It will appear here in a later version; reload the home page on Wi-Fi to get it.</div></main></div><script src="pages.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Data sheet</title>
+<link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="data">
+<div class="wrap"><main class="sheet">
+  <span class="eyebrow">Reference · stands in for the exam handout</span>
+  <h1>Data sheet</h1>
+  <p class="lede">Every number and rule a problem can need, in one place. On the exam you are handed a periodic table, a formula and constants sheet, solubility rules, an ion list and enthalpy and bond-energy data. This page is that handout. Atomic masses are under the Table button.</p>
+  <nav class="toc"><a href="#constants">1 · Constants</a><a href="#formulas">2 · Formulas</a><a href="#sigfigs">3 · Sig figs</a><a href="#ions">4 · Ions and naming</a><a href="#solubility">5 · Solubility</a><a href="#oxidation">6 · Oxidation numbers</a><a href="#vsepr">7 · VSEPR</a><a href="#quantum">8 · Quantum and trends</a><a href="#spectrum">9 · Spectrum</a><a href="#thermo">10 · Thermo data</a><a href="#vapor">11 · Vapor pressure</a><a href="#gaslaws">12 · Gas laws</a><a href="#thermo-hf">ΔH°<sub>f</sub></a><a href="#thermo-bonds">Bond energies</a><a href="#thermo-c">Specific heats</a></nav>
+
+<h2 id="constants">1 · Constants and conversions</h2>
+<p>Values as your teacher's slides give them. Use these digits in every problem.</p>
+<div class="tw"><table class="t" id="d-const">
+<tr><th class="l">Constant</th><th>Value</th></tr>
+<tr><td class="l">Avogadro's number, N<sub>A</sub></td><td>6.022 × 10<sup>23</sup> per mol</td></tr>
+<tr><td class="l">Speed of light, c</td><td>3.00 × 10<sup>8</sup> m/s</td></tr>
+<tr><td class="l">Planck's constant, h</td><td>6.626 × 10<sup>−34</sup> J·s</td></tr>
+<tr><td class="l">Rydberg constant, R<sub>∞</sub></td><td>1.097 × 10<sup>7</sup> m<sup>−1</sup></td></tr>
+<tr><td class="l">Bohr constant, k</td><td>2.179 × 10<sup>−18</sup> J</td></tr>
+<tr><td class="l">Gas constant, R</td><td>0.08206 L·atm/mol·K</td></tr>
+<tr><td class="l">Gas constant, R, in energy units</td><td>8.314 J/mol·K</td></tr>
+<tr><td class="l">Specific heat of water, c</td><td>4.184 J/g·°C</td></tr>
+<tr><td class="l">Molar volume of a gas at STP</td><td>22.4 L/mol</td></tr>
+<tr><td class="l">Mass of an electron (her de Broglie problem)</td><td>9.11 × 10<sup>−31</sup> kg</td></tr>
+</table></div>
+<div class="spot"><b>STP</b> is 0 °C and 1 atm. <b>Standard state</b> for ΔH° is 25 °C (298.15 K), 1 bar for gases (she also quotes 1 atm) and 1 M for solutions. The unit J·s is the same as kg·m<sup>2</sup>/s. She also lists R as 8.314 m<sup>3</sup>·Pa/mol·K, the same number as 8.314 J/mol·K.</div>
+<h3>Energy and pressure</h3>
+<div class="tw"><table class="t" id="d-conv1">
+<tr><th class="l">Kind</th><th>Equality</th></tr>
+<tr><td class="l">energy</td><td>1 cal = 4.184 J</td></tr>
+<tr><td class="l">energy</td><td>1 kJ = 1000 J</td></tr>
+<tr><td class="l">energy</td><td>1 J = 1 N·m = 1 kg·m<sup>2</sup>/s<sup>2</sup></td></tr>
+<tr><td class="l">energy</td><td>1 L·atm = 101.325 J</td></tr>
+<tr><td class="l">pressure</td><td>1 atm = 760 mmHg = 760 torr</td></tr>
+<tr><td class="l">pressure</td><td>1 atm = 101325 Pa</td></tr>
+<tr><td class="l">pressure</td><td>1 kPa = 1000 Pa</td></tr>
+<tr><td class="l">pressure</td><td>1 bar = 10<sup>5</sup> Pa</td></tr>
+<tr><td class="l">pressure</td><td>1 Pa = 1 N/m<sup>2</sup></td></tr>
+<tr><td class="l">frequency</td><td>1 Hz = 1 s<sup>−1</sup></td></tr>
+</table></div>
+<h3>Temperature</h3>
+<div class="tw"><table class="t" id="d-temp">
+<tr><th class="l">Convert</th><th>Formula</th></tr>
+<tr><td class="l">°C to K</td><td>T<sub>K</sub> = T<sub>°C</sub> + 273.15</td></tr>
+<tr><td class="l">K to °C</td><td>T<sub>°C</sub> = T<sub>K</sub> − 273.15</td></tr>
+<tr><td class="l">°F to °C</td><td>T<sub>°C</sub> = <span class="fr"><span>5</span><span>9</span></span>(T<sub>°F</sub> − 32)</td></tr>
+<tr><td class="l">°C to °F</td><td>T<sub>°F</sub> = <span class="fr"><span>9</span><span>5</span></span>T<sub>°C</sub> + 32</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-temp2">
+<tr><th class="l">Point</th><th>°F</th><th>°C</th><th>K</th></tr>
+<tr><td class="l">water boils</td><td>212</td><td>100</td><td>373.15</td></tr>
+<tr><td class="l">room temperature</td><td>77</td><td>25</td><td>298.15</td></tr>
+<tr><td class="l">water freezes</td><td>32</td><td>0</td><td>273.15</td></tr>
+<tr><td class="l">the scales cross</td><td>−40</td><td>−40</td><td>233.15</td></tr>
+</table></div>
+<div class="spot">On her gas-law slides she writes K = °C + 273. Use 273.15 in your work. The °C to °F line is her °F to °C formula solved for T<sub>°F</sub>. A kelvin temperature is never negative.</div>
+<h3>Volume, length, mass, time</h3>
+<div class="tw"><table class="t" id="d-conv2">
+<tr><th class="l">Kind</th><th>Equality</th></tr>
+<tr><td class="l">volume</td><td>1 mL = 1 cm<sup>3</sup></td></tr>
+<tr><td class="l">volume</td><td>1 L = 1 dm<sup>3</sup></td></tr>
+<tr><td class="l">volume</td><td>1 L = 1000 mL = 1000 cm<sup>3</sup></td></tr>
+<tr><td class="l">volume</td><td>1 m<sup>3</sup> = 1000 L</td></tr>
+<tr><td class="l">length</td><td>1 mile = 1.609 km</td></tr>
+<tr><td class="l">length</td><td>1 ft = 12 in</td></tr>
+<tr><td class="l">length</td><td>1 in = 2.54 cm</td></tr>
+<tr><td class="l">mass</td><td>1 carat = 0.200 g</td></tr>
+<tr><td class="l">time</td><td>1 week = 7 days</td></tr>
+<tr><td class="l">time</td><td>1 day = 24 hours</td></tr>
+<tr><td class="l">time</td><td>1 hour = 60 min</td></tr>
+<tr><td class="l">time</td><td>1 min = 60 s</td></tr>
+</table></div>
+<div class="spot">1 m<sup>3</sup> = 1000 L follows from 1 L = 1 dm<sup>3</sup> and 1 m = 10 dm. Water has a density of 1.00 g/mL, so 1 mL of water is 1 g. Her problems state it as 1 g/mL or 1.0 g/mL; use the digits the problem gives.</div>
+<h3>Metric prefixes</h3>
+<p>She says you must know the six in her red box.</p>
+<div class="tw"><table class="t" id="d-prefix">
+<tr><th class="l">Prefix</th><th>Symbol</th><th>Factor</th><th>Must know</th></tr>
+<tr><td class="l">femto</td><td>f</td><td>10<sup>−15</sup></td><td></td></tr>
+<tr><td class="l">pico</td><td>p</td><td>10<sup>−12</sup></td><td></td></tr>
+<tr><td class="l"><b>nano</b></td><td><b>n</b></td><td><b>10<sup>−9</sup></b></td><td><span class="k">red box</span></td></tr>
+<tr><td class="l"><b>micro</b></td><td><b>µ</b></td><td><b>10<sup>−6</sup></b></td><td><span class="k">red box</span></td></tr>
+<tr><td class="l"><b>milli</b></td><td><b>m</b></td><td><b>10<sup>−3</sup></b></td><td><span class="k">red box</span></td></tr>
+<tr><td class="l"><b>centi</b></td><td><b>c</b></td><td><b>10<sup>−2</sup></b></td><td><span class="k">red box</span></td></tr>
+<tr><td class="l"><b>deci</b></td><td><b>d</b></td><td><b>10<sup>−1</sup></b></td><td><span class="k">red box</span></td></tr>
+<tr><td class="l"><b>kilo</b></td><td><b>k</b></td><td><b>10<sup>3</sup></b></td><td><span class="k">red box</span></td></tr>
+<tr><td class="l">mega</td><td>M</td><td>10<sup>6</sup></td><td></td></tr>
+<tr><td class="l">giga</td><td>G</td><td>10<sup>9</sup></td><td></td></tr>
+<tr><td class="l">tera</td><td>T</td><td>10<sup>12</sup></td><td></td></tr>
+</table></div>
+<div class="spot">Replace the prefix by its factor: 6.2 µs = 6.2 × 10<sup>−6</sup> s, 3.2 km = 3.2 × 10<sup>3</sup> m. Case matters: m is milli, M is mega.</div>
+<h3>Particles in the atom</h3>
+<div class="tw"><table class="t" id="d-particles">
+<tr><th class="l">Particle</th><th class="l">Location</th><th>Unit charge</th><th>Mass (amu)</th></tr>
+<tr><td class="l">electron</td><td class="l">outside nucleus</td><td>1−</td><td>0.00055</td></tr>
+<tr><td class="l">proton</td><td class="l">nucleus</td><td>1+</td><td>1.00727</td></tr>
+<tr><td class="l">neutron</td><td class="l">nucleus</td><td>0</td><td>1.00866</td></tr>
+</table></div>
+<div class="spot">Her red boxes on this table: the names and locations, the unit charges, and that a proton and a neutron each weigh about 1 amu.</div>
+<h2 id="formulas">2 · Formula sheet by chapter</h2>
+<p>Each equation in her notation, with every symbol and its unit underneath.</p>
+<nav class="toc"><a href="#f-1">Ch 1</a><a href="#f-2">Ch 2</a><a href="#f-3">Ch 3</a><a href="#f-4">Ch 4 and 5</a><a href="#f-6">Ch 6</a><a href="#f-7">Ch 7</a><a href="#f-8">Ch 8</a><a href="#f-9">Ch 9</a></nav>
+<h3 id="f-1">Chapter 1 · Measurement</h3>
+<div class="cols">
+<div class="work"><div><b>d = <span class="fr"><span>m</span><span>V</span></span></b></div><span class="r">d density (g/cm<sup>3</sup> or g/mL for solids and liquids, g/L for gases), m mass (g), V volume (cm<sup>3</sup>, mL or L)</span></div>
+<div class="work"><div><b>% error =<br><span class="fr"><span>experimental − accepted</span><span>accepted</span></span> × 100%</b></div><span class="r">experimental is your measured value, accepted is the true value, in the same unit. A negative result means you measured low. Her rating uses the size: under 1% excellent, 1 to 5% very good, 5 to 10% good, 10 to 20% acceptable, over 20% poor.</span></div>
+<div class="work"><div><b>T<sub>K</sub> = T<sub>°C</sub> + 273.15<br>T<sub>°C</sub> = <span class="fr"><span>5</span><span>9</span></span>(T<sub>°F</sub> − 32)</b></div><span class="r">T<sub>K</sub> in kelvin, T<sub>°C</sub> in °C, T<sub>°F</sub> in °F</span></div>
+</div>
+<h3 id="f-2">Chapter 2 · Atoms and the mole</h3>
+<div class="cols">
+<div class="work"><div><b>average mass =<br>Σ (fractional abundance × isotopic mass)</b></div><span class="r">fractional abundance is the percent ÷ 100 (the fractions add to 1), isotopic mass in amu, summed over every isotope</span></div>
+<div class="work"><div><b>neutrons = A − Z</b></div><span class="r">A mass number (protons + neutrons), Z atomic number (protons). Charge of an ion = protons − electrons.</span></div>
+<div class="work"><div><b>n = <span class="fr"><span>m</span><span>M</span></span> &nbsp; N = n × N<sub>A</sub></b></div><span class="r">n amount (mol), m mass (g), M molar mass (g/mol), N number of particles, N<sub>A</sub> = 6.022 × 10<sup>23</sup> per mol</span></div>
+</div>
+<h3 id="f-3">Chapter 3 · Light and electrons</h3>
+<div class="cols">
+<div class="work"><div><b>c = λν</b></div><span class="r">c = 3.00 × 10<sup>8</sup> m/s, λ wavelength (m), ν frequency (Hz = s<sup>−1</sup>). Convert nm to m first: 1 nm = 10<sup>−9</sup> m.</span></div>
+<div class="work"><div><b>E = hν = <span class="fr"><span>hc</span><span>λ</span></span></b></div><span class="r">E energy of one photon (J), h = 6.626 × 10<sup>−34</sup> J·s, ν in s<sup>−1</sup>, λ in m. For a mole of photons multiply by N<sub>A</sub>.</span></div>
+<div class="work"><div><b>hν = hν<sub>0</sub> + KE<sub>electron</sub><br>KE<sub>electron</sub> = ½mv<sup>2</sup></b></div><span class="r">photoelectric effect. ν frequency of the light, ν<sub>0</sub> threshold frequency of the metal (s<sup>−1</sup>), hν<sub>0</sub> = E<sub>0</sub> = φ the work function (J), KE kinetic energy of the ejected electron (J), m electron mass (kg), v its speed (m/s). No electron leaves if ν is below ν<sub>0</sub>.</span></div>
+<div class="work"><div><b>m = <span class="fr"><span>h</span><span>λc</span></span></b></div><span class="r">apparent mass of a photon (kg), from E = mc<sup>2</sup> and E = hc/λ</span></div>
+<div class="work"><div><b>λ = <span class="fr"><span>h</span><span>mv</span></span></b></div><span class="r">de Broglie wavelength of a particle. λ in m, m mass in kg, v speed in m/s, h = 6.626 × 10<sup>−34</sup> kg·m<sup>2</sup>/s (the same number as in J·s).</span></div>
+<div class="work"><div><b><span class="fr"><span>1</span><span>λ</span></span> = R<sub>∞</sub> ( <span class="fr"><span>1</span><span>n<sub>1</sub><sup>2</sup></span></span> − <span class="fr"><span>1</span><span>n<sub>2</sub><sup>2</sup></span></span> )</b></div><span class="r">Rydberg equation for the hydrogen lines. R<sub>∞</sub> = 1.097 × 10<sup>7</sup> m<sup>−1</sup>, n<sub>1</sub> the lower level and n<sub>2</sub> the higher level (whole numbers, n<sub>1</sub> &lt; n<sub>2</sub>), λ in m.</span></div>
+<div class="work"><div><b>E<sub>n</sub> = − <span class="fr"><span>kZ<sup>2</sup></span><span>n<sup>2</sup></span></span></b></div><span class="r">energy of Bohr orbit n. k = 2.179 × 10<sup>−18</sup> J, Z atomic number (1 for hydrogen), n = 1, 2, 3, … E in J for one atom: always negative, and 0 at n = ∞.</span></div>
+<div class="work"><div><b>ΔE = E<sub>f</sub> − E<sub>i</sub><br>ΔE = −kZ<sup>2</sup> ( <span class="fr"><span>1</span><span>n<sub>f</sub><sup>2</sup></span></span> − <span class="fr"><span>1</span><span>n<sub>i</sub><sup>2</sup></span></span> )<br>|ΔE| = <span class="fr"><span>hc</span><span>λ</span></span></b></div><span class="r">n<sub>i</sub> the starting level, n<sub>f</sub> the ending level. ΔE negative: a photon is emitted (the electron drops). ΔE positive: a photon is absorbed. Use the size |ΔE| to get λ. Removing the electron completely is n<sub>f</sub> = ∞.</span></div>
+<div class="work"><div><b>(Δx)(mΔv) ≥ <span class="fr"><span>h</span><span>2</span></span></b></div><span class="r">Heisenberg uncertainty principle, as her slide writes it. Δx uncertainty in position (m), mΔv uncertainty in momentum (kg·m/s), h = 6.626 × 10<sup>−34</sup> J·s. The textbook writes the right side as ℏ/2 with ℏ = h/2π, which is h/4π. Use the form your exam sheet gives.</span></div>
+<div class="work"><div><b>total nodes = n − 1</b></div><span class="r">n principal quantum number. An s orbital has n − 1 radial nodes: 1s has 0, 2s has 1, 3s has 2.</span></div>
+<div class="work"><div><b>F ∝ <span class="fr"><span>q<sub>1</sub> × q<sub>2</sub></span><span>r<sup>2</sup></span></span></b></div><span class="r">Coulomb's law, the key to the periodic trends. q<sub>1</sub> and q<sub>2</sub> the two charges, r the distance between them. More charge or less distance means a stronger force.</span></div>
+</div>
+<p>Hydrogen energy levels from her Bohr diagram (E<sub>n</sub> = −k/n<sup>2</sup>) and the four visible hydrogen lines from her Rydberg slide:</p>
+<div class="cols">
+<div class="tw"><table class="t" id="d-hlevels">
+<tr><th>n</th><th>E<sub>n</sub> (J)</th></tr>
+<tr><td>∞</td><td>0</td></tr>
+<tr><td>5</td><td>−8.72 × 10<sup>−20</sup></td></tr>
+<tr><td>4</td><td>−1.36 × 10<sup>−19</sup></td></tr>
+<tr><td>3</td><td>−2.42 × 10<sup>−19</sup></td></tr>
+<tr><td>2</td><td>−5.45 × 10<sup>−19</sup></td></tr>
+<tr><td>1</td><td>−2.18 × 10<sup>−18</sup></td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hlines">
+<tr><th>Transition</th><th>λ</th><th>Color</th></tr>
+<tr><td>6 → 2</td><td>410 nm</td><td>violet</td></tr>
+<tr><td>5 → 2</td><td>434 nm</td><td>blue</td></tr>
+<tr><td>4 → 2</td><td>486 nm</td><td>aqua</td></tr>
+<tr><td>3 → 2</td><td>656 nm</td><td>red</td></tr>
+</table></div>
+</div>
+<h3 id="f-4">Chapters 4 and 5 · Bonding and shapes</h3>
+<div class="cols">
+<div class="work"><div><b>FC = (# valence e<sup>−</sup> of the free atom)<br> − (# lone pair e<sup>−</sup>)<br> − ½ (# bonding e<sup>−</sup>)</b></div><span class="r">formal charge of one atom in a Lewis structure. Count electrons one at a time: a lone pair is 2, a single bond is 2, a double bond is 4. The formal charges add up to the charge of the molecule or ion. Preferred structure: smaller formal charges, negative ones on the more electronegative atoms, no like charges on neighbors.</span></div>
+<div class="work"><div><b>hybridization = regions of electron density</b></div><span class="r">count sigma bonds plus lone pairs on the atom (a double or triple bond is one region): 2 sp, 3 sp<sup>2</sup>, 4 sp<sup>3</sup>, 5 sp<sup>3</sup>d, 6 sp<sup>3</sup>d<sup>2</sup>. Pi bonds do not count. Single bond = 1 σ. Double = 1 σ + 1 π. Triple = 1 σ + 2 π.</span></div>
+</div>
+<div class="tw"><table class="t" id="d-den">
+<tr><th class="l">Bond type</th><th>Electronegativity difference</th></tr>
+<tr><td class="l">pure covalent</td><td>&lt; 0.4</td></tr>
+<tr><td class="l">polar covalent</td><td>between 0.4 and 1.8</td></tr>
+<tr><td class="l">ionic</td><td>&gt; 1.8</td></tr>
+</table></div>
+<div class="spot">Her slide calls this table a general guide with many exceptions, and gives the rule that overrides it: <b>metal + nonmetal = ionic; 2 nonmetals = covalent.</b> Electronegativity values are in section 8.</div>
+<h3 id="f-6">Chapter 6 · Composition and solutions</h3>
+<div class="cols">
+<div class="work"><div><b>% element =<br><span class="fr"><span>mass of element in 1 mol</span><span>molar mass of compound</span></span> × 100%</b></div><span class="r">percent composition. Both masses in g. The percents of all the elements add to 100%.</span></div>
+<div class="work"><div><b>molecular formula =<br>empirical formula × <span class="fr"><span>molar mass</span><span>empirical formula mass</span></span></b></div><span class="r">the ratio is a whole number. The molar mass has to be given to you.</span></div>
+<div class="work"><div><b>M = <span class="fr"><span>mol solute</span><span>L solution</span></span></b></div><span class="r">M molarity (mol/L). Liters of the whole solution, not of the solvent added. Rearranged: mol = M × L.</span></div>
+<div class="work"><div><b>M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub></b></div><span class="r">dilution: the moles of solute stay the same. M<sub>1</sub>, V<sub>1</sub> the stock solution; M<sub>2</sub>, V<sub>2</sub> the diluted solution. Any volume unit, the same on both sides. Her dilution slide shows the picture and not this equation; this is the standard relation for it.</span></div>
+<div class="work"><div><b>mass % (m/m) =<br><span class="fr"><span>mass component</span><span>mass solution</span></span> × 100%</b></div><span class="r">both masses in the same unit. Mass of solution = mass of solute + mass of solvent.</span></div>
+<div class="work"><div><b>mass-volume % (m/v) =<br><span class="fr"><span>mass component</span><span>100 mL solution</span></span> × 100%</b></div><span class="r">written the way her slide writes it. It means grams of the component in each 100 mL of solution, so compute g of component ÷ mL of solution × 100%.</span></div>
+<div class="work"><div><b>volume % (v/v) =<br><span class="fr"><span>volume component</span><span>volume solution</span></span> × 100%</b></div><span class="r">both volumes in the same unit</span></div>
+<div class="work"><div><b>mass of solution = d × V</b></div><span class="r">the bridge between percent by mass and molarity. d density of the solution (g/mL), V its volume (mL). One liter of solution weighs d × 1000 g.</span></div>
+</div>
+<h3 id="f-7">Chapter 7 · Stoichiometry</h3>
+<div class="cols">
+<div class="work"><div><b>mol B = mol A × <span class="fr"><span>coefficient of B</span><span>coefficient of A</span></span></b></div><span class="r">mole ratio from the balanced equation. Every conversion from one substance to another goes through moles.</span></div>
+<div class="work"><div><b>theoretical yield =<br>the smaller amount of product</b></div><span class="r">limiting reactant: calculate the product from each reactant separately. The reactant that gives less product is the limiting reactant, and that amount is the theoretical yield.</span></div>
+<div class="work"><div><b>percent yield =<br><span class="fr"><span>actual yield</span><span>theoretical yield</span></span> × 100%</b></div><span class="r">actual yield is measured in the lab and given to you. Theoretical yield is calculated. Same unit for both (g or mol).</span></div>
+<div class="work"><div><b>mol = M × V</b></div><span class="r">moles of solute in a volume of solution, for titrations. M in mol/L, V in L. Then use the mole ratio from the balanced equation.</span></div>
+</div>
+<h3 id="f-8">Chapter 8 · Gases</h3>
+<div class="cols">
+<div class="work"><div><b>P = <span class="fr"><span>F</span><span>A</span></span></b></div><span class="r">P pressure (Pa = N/m<sup>2</sup>), F force (N), A area (m<sup>2</sup>)</span></div>
+<div class="work"><div><b>P<sub>gas</sub> = hρg<br>P<sub>gas</sub> = P<sub>atm</sub> ± hρg</b></div><span class="r">manometer. First line: closed end. Second line: open end. h the height difference between the two liquid levels, ρ the liquid's density, g gravity. Subtract when the liquid stands higher on the gas side, add when it stands higher on the open side. With mercury, h in mm is the pressure difference in mmHg.</span></div>
+<div class="work"><div><b>P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub></b></div><span class="r">Boyle's law. Moles and temperature constant.</span></div>
+<div class="work"><div><b><span class="fr"><span>V<sub>1</sub></span><span>T<sub>1</sub></span></span> = <span class="fr"><span>V<sub>2</sub></span><span>T<sub>2</sub></span></span></b></div><span class="r">Charles's law. Moles and pressure constant. T must be in kelvin.</span></div>
+<div class="work"><div><b><span class="fr"><span>P<sub>1</sub></span><span>T<sub>1</sub></span></span> = <span class="fr"><span>P<sub>2</sub></span><span>T<sub>2</sub></span></span></b></div><span class="r">Amontons's or Gay-Lussac's law. Moles and volume constant. T must be in kelvin.</span></div>
+<div class="work"><div><b><span class="fr"><span>V<sub>1</sub></span><span>n<sub>1</sub></span></span> = <span class="fr"><span>V<sub>2</sub></span><span>n<sub>2</sub></span></span></b></div><span class="r">Avogadro's law. Pressure and temperature constant. n in mol.</span></div>
+<div class="work"><div><b><span class="fr"><span>P<sub>1</sub>V<sub>1</sub></span><span>T<sub>1</sub></span></span> = <span class="fr"><span>P<sub>2</sub>V<sub>2</sub></span><span>T<sub>2</sub></span></span></b></div><span class="r">combined gas law, for a sample whose moles do not change. T in kelvin. P and V in any unit, the same on both sides.</span></div>
+<div class="work"><div><b>PV = nRT</b></div><span class="r">ideal gas law. P (atm), V (L), n (mol), T (K), R = 0.08206 L·atm/mol·K. Convert first: torr or mmHg ÷ 760 = atm, mL ÷ 1000 = L, °C + 273.15 = K.</span></div>
+<div class="work"><div><b>d = <span class="fr"><span>PM</span><span>RT</span></span></b></div><span class="r">density of a gas. d (g/L), P (atm), M molar mass (g/mol; she writes M<sub>m</sub>), R = 0.08206 L·atm/mol·K, T (K). It is PV = nRT with n = m/M.</span></div>
+<div class="work"><div><b>M = <span class="fr"><span>mRT</span><span>PV</span></span> = <span class="fr"><span>dRT</span><span>P</span></span></b></div><span class="r">molar mass of a gas (g/mol). m mass of the sample (g), R = 0.08206 L·atm/mol·K, T (K), P (atm), V (L), d density (g/L).</span></div>
+<div class="work"><div><b>P<sub>tot</sub> = P<sub>A</sub> + P<sub>B</sub> + P<sub>C</sub></b></div><span class="r">Dalton's law of partial pressures. Each partial pressure is what that gas would exert alone: P<sub>A</sub> = n<sub>A</sub>RT/V. All pressures in the same unit.</span></div>
+<div class="work"><div><b>χ<sub>A</sub> = <span class="fr"><span>n<sub>A</sub></span><span>n<sub>tot</sub></span></span> &nbsp; P<sub>A</sub> = χ<sub>A</sub>P<sub>tot</sub></b></div><span class="r">χ<sub>A</sub> mole fraction of gas A (no unit; the mole fractions add to 1), n in mol.</span></div>
+<div class="work"><div><b>P<sub>tot</sub> = P<sub>gas</sub> + P<sub>W</sub></b></div><span class="r">gas collected over water. P<sub>W</sub> is the vapor pressure of water at that temperature (section 11). The dry gas is P<sub>gas</sub> = P<sub>tot</sub> − P<sub>W</sub>.</span></div>
+<div class="work"><div><b><span class="fr"><span>rate<sub>A</sub></span><span>rate<sub>B</sub></span></span> = <span class="fr"><span>√M<sub>B</sub></span><span>√M<sub>A</sub></span></span></b></div><span class="r">Graham's law of effusion. M molar mass (g/mol). The lighter gas effuses faster. Rates in any unit, the same for both gases.</span></div>
+<div class="work"><div><b>KE<sub>avg</sub> = kT</b></div><span class="r">kinetic molecular theory, postulate 5: the average kinetic energy of the gas molecules is proportional to the kelvin temperature. k here is just the proportionality constant.</span></div>
+</div>
+<div class="spot">STP is 0 °C and 1 atm. One mole of any ideal gas at STP occupies 22.4 L.</div>
+<h3 id="f-9">Chapter 9 · Thermochemistry</h3>
+<div class="cols">
+<div class="work"><div><b>C = <span class="fr"><span>q</span><span>ΔT</span></span></b></div><span class="r">heat capacity of a whole object (J/°C). It depends on both the type and the amount of matter.</span></div>
+<div class="work"><div><b>c = <span class="fr"><span>q</span><span>mΔT</span></span></b></div><span class="r">specific heat (J/g·°C): the heat that warms 1 g by 1 °C. It depends only on the type of matter.</span></div>
+<div class="work"><div><b>q = mcΔT = mc(T<sub>f</sub> − T<sub>i</sub>)</b></div><span class="r">q heat (J): positive when absorbed, negative when released. m mass (g), c specific heat (J/g·°C), ΔT = final − initial (°C; a change is the same size in K).</span></div>
+<div class="work"><div><b>−q<sub>M</sub> = q<sub>W</sub><br>−m<sub>M</sub>c<sub>M</sub>ΔT<sub>M</sub> = m<sub>W</sub>c<sub>W</sub>ΔT<sub>W</sub></b></div><span class="r">hot metal (M) dropped in cool water (W). Both finish at the same final temperature. Each ΔT is that substance's own final − initial.</span></div>
+<div class="work"><div><b>q<sub>rxn</sub> = −q<sub>soln</sub><br>q<sub>rxn</sub> = −m<sub>soln</sub>c<sub>soln</sub>ΔT<sub>soln</sub></b></div><span class="r">coffee-cup calorimeter. m<sub>soln</sub> the total mass of solution in the cup (g), c<sub>soln</sub> its specific heat (4.184 J/g·°C when the problem says to treat it as water). For kJ/mol: divide q<sub>rxn</sub> by the moles that reacted or dissolved, and by 1000.</span></div>
+<div class="work"><div><b>q<sub>rxn</sub> = −(q<sub>W</sub> + q<sub>B</sub>)<br>q<sub>rxn</sub> = −(m<sub>W</sub>c<sub>W</sub>ΔT<sub>W</sub> + C<sub>B</sub>ΔT<sub>B</sub>)</b></div><span class="r">bomb calorimeter. W the water around the bomb, B the bomb itself, C<sub>B</sub> the heat capacity of the bomb (J/°C). Water and bomb have the same ΔT.</span></div>
+<div class="work"><div><b>ΔE = q + w</b></div><span class="r">first law of thermodynamics (she also writes ΔU). All three in the same unit (J). q &gt; 0: heat absorbed by the system. q &lt; 0: heat given off by the system. w &gt; 0: work done on the system. w &lt; 0: work done by the system.</span></div>
+<div class="work"><div><b>w = −PΔV</b></div><span class="r">expansion work. P the pressure pushed against (atm), ΔV = V<sub>f</sub> − V<sub>i</sub> (L). The product is in L·atm: multiply by 101.325 to get J. Expansion makes w negative.</span></div>
+<div class="work"><div><b>H = E + PV<br>ΔH = ΔE + Δ(PV)<br>ΔH = q<sub>P</sub></b></div><span class="r">enthalpy. At constant pressure ΔH = ΔE + PΔV, which equals the heat q<sub>P</sub>. Coffee cup (constant pressure): ΔH = q. Bomb calorimeter (sealed): ΔH ≠ q.</span></div>
+<div class="work"><div><b>ΔH goes with the equation as written</b></div><span class="r">multiply the equation by a number: multiply ΔH by it. Reverse the equation: change the sign of ΔH. Add equations: add their ΔH values (Hess's law, ΔH<sub>1</sub> = ΔH<sub>2</sub> + ΔH<sub>3</sub>).</span></div>
+<div class="work"><div><b>ΔH°<sub>reaction</sub> =<br> Σ n × ΔH°<sub>f</sub>(products)<br> − Σ n × ΔH°<sub>f</sub>(reactants)</b></div><span class="r">n the moles of each substance in the balanced equation, ΔH°<sub>f</sub> its standard enthalpy of formation (kJ/mol). An element in its standard state is 0. Match the state symbol: H<sub>2</sub>O(l) and H<sub>2</sub>O(g) have different values.</span></div>
+<div class="work"><div><b>D<sub>X−Y</sub> = ΔH°<br>X−Y(g) → X(g) + Y(g)</b></div><span class="r">bond energy D (kJ/mol): the energy to break one mole of that bond in the gas phase. Always positive. For a whole molecule, ΣBE = ΔH for breaking all its bonds.</span></div>
+<div class="work"><div><b>ΔH = ΣD<sub>bonds broken</sub> − ΣD<sub>bonds formed</sub></b></div><span class="r">approximate ΔH from bond energies (kJ). Broken: every bond in the reactants. Formed: every bond in the products. Count how many of each bond, coefficients included.</span></div>
+<div class="work"><div><b>1 cal = 4.184 J &nbsp; W = F · d</b></div><span class="r">one joule is a 1 N force moving an object 1 m: 1 J = 1 N·m = 1 kg·m<sup>2</sup>/s<sup>2</sup>.</span></div>
+</div>
+<h2 id="sigfigs">3 · Significant figures and rounding</h2>
+<p>Her Chapter 1 rules, in her words.</p>
+<div class="tw"><table class="t" id="d-sf1">
+<tr><th class="l">Rule</th><th class="l">Example</th></tr>
+<tr><td class="l">Non-zero digits are always significant</td><td class="l">38.7 g has 3</td></tr>
+<tr><td class="l">Captive zeros are always significant</td><td class="l">3,486,002 kg has 7</td></tr>
+<tr><td class="l">Leading zeros are never significant</td><td class="l">0.0613 cm<sup>3</sup> has 3</td></tr>
+<tr><td class="l">Trailing zeros are only significant if there is a decimal point somewhere</td><td class="l">17.0 kg has 3<br>0.01400 g/mL has 4<br>3090 has 3</td></tr>
+<tr><td class="l">A decimal point written after the number makes its trailing zeros count</td><td class="l">200. g has 3<br>180. m<sup>3</sup> has 3</td></tr>
+<tr><td class="l">Scientific notation: count the digits in front of the × 10</td><td class="l">2 × 10<sup>18</sup> m has 1<br>9.74150 × 10<sup>−4</sup> J has 6</td></tr>
+<tr><td class="l">Counts and definitions are absolute numbers: no uncertainty, so they never limit the sig figs</td><td class="l">3 atoms in H<sub>2</sub>O<br>60 s = 1 min<br>10<sup>−3</sup> m = 1 mm</td></tr>
+</table></div>
+<div class="spot">In a measurement, every digit you read is certain except the last one, which is the estimated (uncertain) digit: 43.0 mL has certain digits 4 and 3 and uncertain digit 0. In 0.008020 the three leading zeros do not count, the captive zero and the trailing zero do: 4 sig figs.</div>
+<div class="says"><b>Multiplication &amp; Division.</b> Round the result to the same number of digits as the number with the least number of significant figures.</div>
+<div class="says"><b>Addition &amp; Subtraction.</b> Round the result to the same number of decimal places as the number with the least number of decimal places.</div>
+<div class="says"><b>Rounding Rules.</b> Dropped digit &lt; 5 round down. Dropped digit ≥ 5 round up.</div>
+<div class="tw"><table class="t" id="d-sf2">
+<tr><th class="l">Calculation</th><th>Calculator</th><th>Report</th></tr>
+<tr><td class="l">1.0 m × 2.546 m</td><td>2.546</td><td>2.5 m<sup>2</sup></td></tr>
+<tr><td class="l">1.0023 + 4.383</td><td>5.3853</td><td>5.385</td></tr>
+<tr><td class="l">486 g − 421.23 g</td><td>64.77</td><td>65 g</td></tr>
+<tr><td class="l">(3.52 g − 3.49 g) ÷ 3.49 g × 100%</td><td>0.8596</td><td>0.9%</td></tr>
+</table></div>
+<div class="spot">The first three rows are the examples on her slide. In the last row (one of her practice problems) the subtraction comes first and follows the decimal-place rule: 3.52 − 3.49 = 0.03, which has 1 sig fig, so the final answer has 1 sig fig. In any mixed calculation, note the sig figs each step would keep, carry the unrounded number in your calculator, and round once at the end.</div>
+<h2 id="ions">4 · Ions and naming</h2>
+<nav class="toc"><a href="#ions-poly">Polyatomic ions</a><a href="#ions-mono">Monatomic charges</a><a href="#ions-var">Variable-charge metals</a><a href="#ions-prefix">Greek prefixes</a><a href="#ions-acid">Acids and bases</a></nav>
+<h3 id="ions-poly">Polyatomic ions</h3>
+<p>Her table. Her slide says: MEMORIZE the IONS in RED. Those 19 are bold and tagged here. The others are a red ion with hydrogen added.</p>
+<div class="tw"><table class="t" id="d-poly">
+<tr><th class="l">Name</th><th>Formula</th></tr>
+<tr><th colspan="2" class="l">−1 charge</th></tr>
+<tr><td class="l"><b>nitrate</b> <span class="k">memorize</span></td><td><b>NO<sub>3</sub><sup>−</sup></b></td></tr>
+<tr><td class="l"><b>nitrite</b> <span class="k">memorize</span></td><td><b>NO<sub>2</sub><sup>−</sup></b></td></tr>
+<tr><td class="l"><b>acetate</b> <span class="k">memorize</span></td><td><b>C<sub>2</sub>H<sub>3</sub>O<sub>2</sub><sup>−</sup> or CH<sub>3</sub>COO<sup>−</sup></b></td></tr>
+<tr><td class="l"><b>permanganate</b> <span class="k">memorize</span></td><td><b>MnO<sub>4</sub><sup>−</sup></b></td></tr>
+<tr><td class="l"><b>perchlorate</b> <span class="k">memorize</span></td><td><b>ClO<sub>4</sub><sup>−</sup></b></td></tr>
+<tr><td class="l"><b>chlorate</b> <span class="k">memorize</span></td><td><b>ClO<sub>3</sub><sup>−</sup></b></td></tr>
+<tr><td class="l"><b>chlorite</b> <span class="k">memorize</span></td><td><b>ClO<sub>2</sub><sup>−</sup></b></td></tr>
+<tr><td class="l"><b>hypochlorite</b> <span class="k">memorize</span></td><td><b>ClO<sup>−</sup></b></td></tr>
+<tr><td class="l"><b>cyanide</b> <span class="k">memorize</span></td><td><b>CN<sup>−</sup></b></td></tr>
+<tr><td class="l"><b>hydroxide</b> <span class="k">memorize</span></td><td><b>OH<sup>−</sup></b></td></tr>
+<tr><td class="l">dihydrogen phosphate</td><td>H<sub>2</sub>PO<sub>4</sub><sup>−</sup></td></tr>
+<tr><td class="l">dihydrogen phosphite</td><td>H<sub>2</sub>PO<sub>3</sub><sup>−</sup></td></tr>
+<tr><td class="l">hydrogen sulfate</td><td>HSO<sub>4</sub><sup>−</sup></td></tr>
+<tr><td class="l">hydrogen sulfite</td><td>HSO<sub>3</sub><sup>−</sup></td></tr>
+<tr><td class="l">hydrogen carbonate</td><td>HCO<sub>3</sub><sup>−</sup></td></tr>
+<tr><th colspan="2" class="l">−2 charge</th></tr>
+<tr><td class="l"><b>sulfate</b> <span class="k">memorize</span></td><td><b>SO<sub>4</sub><sup>2−</sup></b></td></tr>
+<tr><td class="l"><b>sulfite</b> <span class="k">memorize</span></td><td><b>SO<sub>3</sub><sup>2−</sup></b></td></tr>
+<tr><td class="l"><b>carbonate</b> <span class="k">memorize</span></td><td><b>CO<sub>3</sub><sup>2−</sup></b></td></tr>
+<tr><td class="l"><b>oxalate</b> <span class="k">memorize</span></td><td><b>C<sub>2</sub>O<sub>4</sub><sup>2−</sup></b></td></tr>
+<tr><td class="l"><b>chromate</b> <span class="k">memorize</span></td><td><b>CrO<sub>4</sub><sup>2−</sup></b></td></tr>
+<tr><td class="l"><b>dichromate</b> <span class="k">memorize</span></td><td><b>Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup></b></td></tr>
+<tr><td class="l">hydrogen phosphate</td><td>HPO<sub>4</sub><sup>2−</sup></td></tr>
+<tr><td class="l">hydrogen phosphite</td><td>HPO<sub>3</sub><sup>2−</sup></td></tr>
+<tr><th colspan="2" class="l">−3 charge</th></tr>
+<tr><td class="l"><b>phosphate</b> <span class="k">memorize</span></td><td><b>PO<sub>4</sub><sup>3−</sup></b></td></tr>
+<tr><td class="l"><b>phosphite</b> <span class="k">memorize</span></td><td><b>PO<sub>3</sub><sup>3−</sup></b></td></tr>
+<tr><th colspan="2" class="l">+1 charge</th></tr>
+<tr><td class="l"><b>ammonium</b> <span class="k">memorize</span></td><td><b>NH<sub>4</sub><sup>+</sup></b></td></tr>
+<tr><td class="l">mercury(I)</td><td>Hg<sub>2</sub><sup>2+</sup></td></tr>
+</table></div>
+<div class="spot">Mercury(I) is Hg<sub>2</sub><sup>2+</sup>: two mercury atoms, each +1, so the pair carries 2+. Her slide lists it under the +1 heading. Patterns: -ite has one less oxygen than -ate with the same charge; per-…-ate has one more oxygen than -ate; hypo-…-ite has one less than -ite. Each hydrogen added raises the charge by 1. The textbook also calls HCO<sub>3</sub><sup>−</sup> bicarbonate, and its list adds hydronium H<sub>3</sub>O<sup>+</sup>, peroxide O<sub>2</sub><sup>2−</sup> and azide N<sub>3</sub><sup>−</sup>.</div>
+<h3 id="ions-mono">Monatomic ion charges by group</h3>
+<div class="tw"><table class="t" id="d-mono">
+<tr><th>Group</th><th>Charge</th><th class="l">Ions</th></tr>
+<tr><td>1</td><td>+1</td><td class="l">H<sup>+</sup>, Li<sup>+</sup>, Na<sup>+</sup>, K<sup>+</sup>, Rb<sup>+</sup>, Cs<sup>+</sup></td></tr>
+<tr><td>2</td><td>+2</td><td class="l">Be<sup>2+</sup>, Mg<sup>2+</sup>, Ca<sup>2+</sup>, Sr<sup>2+</sup>, Ba<sup>2+</sup></td></tr>
+<tr><td>13</td><td>+3</td><td class="l">Al<sup>3+</sup></td></tr>
+<tr><td>15</td><td>−3</td><td class="l">N<sup>3−</sup>, P<sup>3−</sup></td></tr>
+<tr><td>16</td><td>−2</td><td class="l">O<sup>2−</sup>, S<sup>2−</sup>, Se<sup>2−</sup></td></tr>
+<tr><td>17</td><td>−1</td><td class="l">F<sup>−</sup>, Cl<sup>−</sup>, Br<sup>−</sup>, I<sup>−</sup></td></tr>
+<tr><td>18</td><td>0</td><td class="l">no ions</td></tr>
+</table></div>
+<div class="spot">Metals tend to form cations and nonmetals tend to form anions. A monatomic anion is named with the root of the element plus -ide: chloride, oxide, sulfide, nitride, phosphide. In a formula the total positive charge must equal the total negative charge.</div>
+<h4>Invariant metals: one charge only, no Roman numeral in the name</h4>
+<div class="tw"><table class="t" id="d-invar">
+<tr><th class="l">Metal</th><th>Ion</th></tr>
+<tr><td class="l">group 1 metals</td><td>+1</td></tr>
+<tr><td class="l">group 2 metals</td><td>+2</td></tr>
+<tr><td class="l">aluminum</td><td>Al<sup>3+</sup></td></tr>
+<tr><td class="l">zinc</td><td>Zn<sup>2+</sup></td></tr>
+<tr><td class="l">silver</td><td>Ag<sup>+</sup></td></tr>
+<tr><td class="l">cadmium</td><td>Cd<sup>2+</sup></td></tr>
+</table></div>
+<h3 id="ions-var">Variable-charge metals: the name needs a Roman numeral</h3>
+<div class="tw"><table class="t" id="d-var">
+<tr><th class="l">Metal</th><th>Ions</th><th class="l">Names</th></tr>
+<tr><td class="l">chromium</td><td>Cr<sup>2+</sup>, Cr<sup>3+</sup></td><td class="l">chromium(II), chromium(III)</td></tr>
+<tr><td class="l">manganese</td><td>Mn<sup>2+</sup>, Mn<sup>3+</sup></td><td class="l">manganese(II), manganese(III)</td></tr>
+<tr><td class="l">iron</td><td>Fe<sup>2+</sup>, Fe<sup>3+</sup></td><td class="l">iron(II), iron(III)</td></tr>
+<tr><td class="l">cobalt</td><td>Co<sup>2+</sup>, Co<sup>3+</sup></td><td class="l">cobalt(II), cobalt(III)</td></tr>
+<tr><td class="l">nickel</td><td>Ni<sup>2+</sup>, Ni<sup>3+</sup></td><td class="l">nickel(II), nickel(III)</td></tr>
+<tr><td class="l">copper</td><td>Cu<sup>+</sup>, Cu<sup>2+</sup></td><td class="l">copper(I), copper(II)</td></tr>
+<tr><td class="l">gold</td><td>Au<sup>+</sup>, Au<sup>3+</sup></td><td class="l">gold(I), gold(III)</td></tr>
+<tr><td class="l">mercury</td><td>Hg<sub>2</sub><sup>2+</sup>, Hg<sup>2+</sup></td><td class="l">mercury(I), mercury(II)</td></tr>
+<tr><td class="l">tin</td><td>Sn<sup>2+</sup>, Sn<sup>4+</sup></td><td class="l">tin(II), tin(IV)</td></tr>
+<tr><td class="l">lead</td><td>Pb<sup>2+</sup>, Pb<sup>4+</sup></td><td class="l">lead(II), lead(IV)</td></tr>
+</table></div>
+<div class="spot">Her rule: if the cation is a variant metal, figure out its charge FIRST, from the anions, so the total charge is zero. Example: in Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> three sulfates are 6−, so each chromium is 3+: chromium(III) sulfate.</div>
+<h3 id="ions-prefix">Naming patterns and Greek prefixes</h3>
+<div class="tw"><table class="t" id="d-name">
+<tr><th class="l">Compound</th><th class="l">Pattern</th><th class="l">Example</th></tr>
+<tr><td class="l">metal + nonmetal, invariant metal</td><td class="l">cation name, then anion root + ide</td><td class="l">CaF<sub>2</sub> calcium fluoride</td></tr>
+<tr><td class="l">metal + nonmetal, variant metal</td><td class="l">cation name (Roman numeral), then anion</td><td class="l">FeCl<sub>2</sub> iron(II) chloride</td></tr>
+<tr><td class="l">with a polyatomic ion</td><td class="l">use the ion's own name</td><td class="l">K<sub>2</sub>SO<sub>4</sub> potassium sulfate</td></tr>
+<tr><td class="l">two nonmetals</td><td class="l">prefix + first element, prefix + root + ide</td><td class="l">Cl<sub>2</sub>O<sub>5</sub> dichlorine pentoxide</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-greek">
+<tr><th>Number</th><th>Prefix</th><th>Number</th><th>Prefix</th></tr>
+<tr><td>1</td><td>mono</td><td>6</td><td>hexa</td></tr>
+<tr><td>2</td><td>di</td><td>7</td><td>hepta</td></tr>
+<tr><td>3</td><td>tri</td><td>8</td><td>octa</td></tr>
+<tr><td>4</td><td>tetra</td><td>9</td><td>nona</td></tr>
+<tr><td>5</td><td>penta</td><td>10</td><td>deca</td></tr>
+</table></div>
+<div class="spot">Prefixes are for covalent compounds (two nonmetals) only. Mono is dropped for the first element: CO is carbon monoxide. "oo" and "ao" are shortened to "o": monoxide, pentoxide.</div>
+<h3 id="ions-acid">Acids and bases</h3>
+<div class="tw"><table class="t" id="d-acid1">
+<tr><th class="l">Anion ends in</th><th class="l">Acid name</th><th class="l">Example</th></tr>
+<tr><td class="l">-ide</td><td class="l">hydro + root + ic acid</td><td class="l">Cl<sup>−</sup> chloride: HCl(aq) hydrochloric acid</td></tr>
+<tr><td class="l">-ate</td><td class="l">root + ic acid</td><td class="l">NO<sub>3</sub><sup>−</sup> nitrate: HNO<sub>3</sub> nitric acid</td></tr>
+<tr><td class="l">-ite</td><td class="l">root + ous acid</td><td class="l">NO<sub>2</sub><sup>−</sup> nitrite: HNO<sub>2</sub> nitrous acid</td></tr>
+</table></div>
+<div class="spot">A binary acid has two names. As a gas it is named like a compound: HCl(g) is hydrogen chloride. Dissolved in water it is the acid: HCl(aq) is hydrochloric acid.</div>
+<div class="cols">
+<div class="tw"><table class="t" id="d-acid2">
+<tr><th>Formula</th><th class="l">Acid name</th></tr>
+<tr><th colspan="2" class="l">Simple and binary acids (aq)</th></tr>
+<tr><td>HF</td><td class="l">hydrofluoric acid</td></tr>
+<tr><td>HCl</td><td class="l">hydrochloric acid</td></tr>
+<tr><td>HBr</td><td class="l">hydrobromic acid</td></tr>
+<tr><td>HI</td><td class="l">hydroiodic acid</td></tr>
+<tr><td>HCN</td><td class="l">hydrocyanic acid</td></tr>
+<tr><td>H<sub>2</sub>S</td><td class="l">hydrosulfuric acid</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-acid3">
+<tr><th>Formula</th><th class="l">Acid name</th></tr>
+<tr><th colspan="2" class="l">Oxyacids</th></tr>
+<tr><td>HNO<sub>3</sub></td><td class="l">nitric acid</td></tr>
+<tr><td>HNO<sub>2</sub></td><td class="l">nitrous acid</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>4</sub></td><td class="l">sulfuric acid</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>3</sub></td><td class="l">sulfurous acid</td></tr>
+<tr><td>H<sub>3</sub>PO<sub>4</sub></td><td class="l">phosphoric acid</td></tr>
+<tr><td>H<sub>3</sub>PO<sub>3</sub></td><td class="l">phosphorous acid</td></tr>
+<tr><td>H<sub>2</sub>CO<sub>3</sub></td><td class="l">carbonic acid</td></tr>
+<tr><td>HC<sub>2</sub>H<sub>3</sub>O<sub>2</sub></td><td class="l">acetic acid</td></tr>
+<tr><td>H<sub>2</sub>C<sub>2</sub>O<sub>4</sub></td><td class="l">oxalic acid</td></tr>
+<tr><td>HClO<sub>4</sub></td><td class="l">perchloric acid</td></tr>
+<tr><td>HClO<sub>3</sub></td><td class="l">chloric acid</td></tr>
+<tr><td>HClO<sub>2</sub></td><td class="l">chlorous acid</td></tr>
+<tr><td>HClO</td><td class="l">hypochlorous acid</td></tr>
+</table></div>
+</div>
+<div class="spot">Sulfur and phosphorus acids keep the longer root: sulfuric, sulfurous, phosphoric, phosphorous. Her slide's oxyacid table has a typo ("nitricic acid"); the name is nitric acid. She writes HI(aq) as hydriodic acid in one problem; hydroiodic and hydriodic are the same acid.</div>
+<h4>The six strong acids</h4>
+<div class="tw"><table class="t" id="d-strong">
+<tr><th>Formula</th><th class="l">Name</th></tr>
+<tr><td>HBr</td><td class="l">hydrobromic acid</td></tr>
+<tr><td>HCl</td><td class="l">hydrochloric acid</td></tr>
+<tr><td>HI</td><td class="l">hydroiodic acid</td></tr>
+<tr><td>HNO<sub>3</sub></td><td class="l">nitric acid</td></tr>
+<tr><td>HClO<sub>4</sub></td><td class="l">perchloric acid</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>4</sub></td><td class="l">sulfuric acid</td></tr>
+</table></div>
+<div class="spot">Her slide: "Six strong acids that fully ionize: HBr, HCl, HI, HNO<sub>3</sub>, HClO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub>. All other acids are weak (partly ionized in water)." In ionic equations write a strong acid as separate ions, H<sup>+</sup>(aq) + Cl<sup>−</sup>(aq), and keep a weak acid whole, CH<sub>3</sub>CO<sub>2</sub>H(aq).</div>
+<h4>Strong bases</h4>
+<div class="tw"><table class="t" id="d-base">
+<tr><th class="l">Base</th><th class="l">Examples</th></tr>
+<tr><td class="l">strong: hydroxides of group 1 metals</td><td class="l">LiOH, NaOH, KOH</td></tr>
+<tr><td class="l">strong: hydroxides of group 2 metals</td><td class="l">Ca(OH)<sub>2</sub>, Sr(OH)<sub>2</sub>, Ba(OH)<sub>2</sub></td></tr>
+<tr><td class="l">weak: makes OH<sup>−</sup> by reacting with water</td><td class="l">NH<sub>3</sub></td></tr>
+</table></div>
+<div class="spot">Her slide gives no list of strong bases. It says the most common bases are ionic compounds of alkali or alkaline earth metal cations (groups 1 and 2) with the hydroxide ion, with NaOH and Ca(OH)<sub>2</sub> as its examples, and that NH<sub>3</sub> is a weak base: NH<sub>3</sub>(aq) + H<sub>2</sub>O(l) ⇌ NH<sub>4</sub><sup>+</sup>(aq) + OH<sup>−</sup>(aq).</div>
+<h2 id="solubility">5 · Solubility rules</h2>
+<p>Her table, word for word. Use it for every precipitation and ionic-equation problem.</p>
+<div class="tw"><table class="t" id="d-sol">
+<tr><th class="l">Soluble Ionic Compounds<br>Contain these ions</th><th class="l">exceptions</th></tr>
+<tr><td class="l">group I cations and NH<sub>4</sub><sup>+</sup></td><td class="l">none</td></tr>
+<tr><td class="l">Cl<sup>−</sup>, Br<sup>−</sup>, I<sup>−</sup></td><td class="l">compounds with Ag<sup>+</sup>, Hg<sub>2</sub><sup>2+</sup>, and Pb<sup>2+</sup></td></tr>
+<tr><td class="l">F<sup>−</sup></td><td class="l">compounds with group 2 metal cations, Pb<sup>2+</sup> and Fe<sup>3+</sup></td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>3</sub>O<sub>2</sub><sup>−</sup>, HCO<sub>3</sub><sup>−</sup>, NO<sub>3</sub><sup>−</sup>, ClO<sub>3</sub><sup>−</sup></td><td class="l">none</td></tr>
+<tr><td class="l">SO<sub>4</sub><sup>2−</sup></td><td class="l">compounds with Ag<sup>+</sup>, Ba<sup>2+</sup>, Ca<sup>2+</sup>, Hg<sub>2</sub><sup>2+</sup>, Pb<sup>2+</sup> and Sr<sup>2+</sup></td></tr>
+<tr><th class="l">Insoluble Ionic Compounds<br>Contain these ions</th><th class="l">exceptions</th></tr>
+<tr><td class="l">CO<sub>3</sub><sup>2−</sup>, CrO<sub>4</sub><sup>2−</sup>, PO<sub>4</sub><sup>3−</sup>, S<sup>2−</sup></td><td class="l">compounds with group I cations and NH<sub>4</sub><sup>+</sup></td></tr>
+<tr><td class="l">OH<sup>−</sup></td><td class="l">compounds with group I cations and Ba<sup>2+</sup></td></tr>
+</table></div>
+<div class="spot"><b>How to read it.</b> Find an ion of the compound in the left column. Top half: the compound is soluble, written (aq), unless its partner ion is in the exceptions, which makes it insoluble, written (s). Bottom half: the compound is insoluble (s), unless its partner is in the exceptions, which makes it soluble (aq). Example: AgCl has Cl<sup>−</sup> with Ag<sup>+</sup>, an exception, so AgCl(s) is a precipitate.</div>
+<div class="spot">Her slide prints "Fe3" in the F<sup>−</sup> row; it means Fe<sup>3+</sup> and is corrected here. Nothing else is changed. The rules match the textbook's solubility table. Ions in the table: C<sub>2</sub>H<sub>3</sub>O<sub>2</sub><sup>−</sup> acetate, HCO<sub>3</sub><sup>−</sup> hydrogen carbonate, ClO<sub>3</sub><sup>−</sup> chlorate, CrO<sub>4</sub><sup>2−</sup> chromate, Hg<sub>2</sub><sup>2+</sup> mercury(I).</div>
+<h2 id="oxidation">6 · Oxidation number rules</h2>
+<p>The rules on her slide. Her convention: write the sign first, then the number (for example +2).</p>
+<div class="tw"><table class="t" id="d-ox">
+<tr><th>#</th><th class="l">Rule</th></tr>
+<tr><td>1</td><td class="l">The oxidation number of an atom in an elemental substance is zero.</td></tr>
+<tr><td>2</td><td class="l">The oxidation number of a monatomic ion is equal to the ion's charge.</td></tr>
+<tr><td>3</td><td class="l">Oxidation numbers for common nonmetals are usually assigned as follows:</td></tr>
+<tr><td>3a</td><td class="l">Hydrogen: +1 when combined with nonmetals, −1 when combined with metals.</td></tr>
+<tr><td>3b</td><td class="l">Oxygen: −2 in most compounds, −1 in peroxides.</td></tr>
+<tr><td>3c</td><td class="l">Halogens: −1 for F always, −1 for other halogens except when combined with oxygen or other halogens (positive oxidation numbers in these cases, varying values).</td></tr>
+<tr><td>4</td><td class="l">The sum of oxidation numbers for all atoms in a molecule or polyatomic ion equals the charge on the molecule or ion.</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-redox">
+<tr><th class="l">Word</th><th class="l">Meaning</th></tr>
+<tr><td class="l">oxidation</td><td class="l">loss of electrons; the oxidation number increases</td></tr>
+<tr><td class="l">reduction</td><td class="l">gain of electrons; the oxidation number decreases</td></tr>
+<tr><td class="l">reducing agent</td><td class="l">the species being oxidized</td></tr>
+<tr><td class="l">oxidizing agent</td><td class="l">the species being reduced</td></tr>
+</table></div>
+<div class="spot">Oxidation and reduction always occur together. LEO goes GER: Lose Electrons Oxidation, Gain Electrons Reduction. A reaction is redox when at least one oxidation number changes. The oxidation number is the charge the atom would have if the compound were ionic.</div>
+<h2 id="vsepr">7 · VSEPR shapes and hybridization</h2>
+<p>Count the regions of electron density on the central atom: each lone pair is one region, and each bonded atom is one region whether the bond is single, double or triple.</p>
+<div class="tw"><table class="t" id="d-vsepr0">
+<tr><th>Regions</th><th class="l">Electron-pair geometry, ideal angles</th><th>Hybridization</th></tr>
+<tr><td>2</td><td class="l">linear, 180°</td><td>sp</td></tr>
+<tr><td>3</td><td class="l">trigonal planar, 120°</td><td>sp<sup>2</sup></td></tr>
+<tr><td>4</td><td class="l">tetrahedral, 109.5°</td><td>sp<sup>3</sup></td></tr>
+<tr><td>5</td><td class="l">trigonal bipyramidal, 90° and 120°</td><td>sp<sup>3</sup>d</td></tr>
+<tr><td>6</td><td class="l">octahedral, 90°</td><td>sp<sup>3</sup>d<sup>2</sup></td></tr>
+</table></div>
+<h4>2 regions · linear · sp</h4>
+<div class="tw"><table class="t" id="d-vsepr2">
+<tr><th>Lone pairs</th><th class="l">Molecular structure</th><th>Bond angles</th><th>Example</th></tr>
+<tr><td>0</td><td class="l">Linear</td><td>180°</td><td>BeH<sub>2</sub></td></tr>
+</table></div>
+<h4>3 regions · trigonal planar · sp<sup>2</sup></h4>
+<div class="tw"><table class="t" id="d-vsepr3">
+<tr><th>Lone pairs</th><th class="l">Molecular structure</th><th>Bond angles</th><th>Example</th></tr>
+<tr><td>0</td><td class="l">Trigonal planar</td><td>120°</td><td>BH<sub>3</sub></td></tr>
+<tr><td>1</td><td class="l">Bent or angular</td><td>&lt; 120°</td><td>SO<sub>2</sub></td></tr>
+</table></div>
+<h4>4 regions · tetrahedral · sp<sup>3</sup></h4>
+<div class="tw"><table class="t" id="d-vsepr4">
+<tr><th>Lone pairs</th><th class="l">Molecular structure</th><th>Bond angles</th><th>Example</th></tr>
+<tr><td>0</td><td class="l">Tetrahedral</td><td>109.5°</td><td>CH<sub>4</sub></td></tr>
+<tr><td>1</td><td class="l">Trigonal pyramid</td><td>&lt; 109.5°</td><td>NH<sub>3</sub> (107°)</td></tr>
+<tr><td>2</td><td class="l">Bent or angular</td><td>&lt;&lt; 109.5°</td><td>H<sub>2</sub>O</td></tr>
+</table></div>
+<h4>5 regions · trigonal bipyramidal · sp<sup>3</sup>d</h4>
+<div class="tw"><table class="t" id="d-vsepr5">
+<tr><th>Lone pairs</th><th class="l">Molecular structure</th><th>Bond angles</th><th>Example</th></tr>
+<tr><td>0</td><td class="l">Trigonal bipyramid</td><td>90° and 120°</td><td>PF<sub>5</sub></td></tr>
+<tr><td>1</td><td class="l">Sawhorse or seesaw</td><td>&lt; 90° and &lt; 120°</td><td>SF<sub>4</sub></td></tr>
+<tr><td>2</td><td class="l">T-shape</td><td>&lt; 90°</td><td>BrF<sub>3</sub></td></tr>
+<tr><td>3</td><td class="l">Linear</td><td>180°</td><td>XeF<sub>2</sub></td></tr>
+</table></div>
+<h4>6 regions · octahedral · sp<sup>3</sup>d<sup>2</sup></h4>
+<div class="tw"><table class="t" id="d-vsepr6">
+<tr><th>Lone pairs</th><th class="l">Molecular structure</th><th>Bond angles</th><th>Example</th></tr>
+<tr><td>0</td><td class="l">Octahedral</td><td>90°</td><td>SF<sub>6</sub></td></tr>
+<tr><td>1</td><td class="l">Square pyramid</td><td>&lt; 90°</td><td>BrF<sub>5</sub></td></tr>
+<tr><td>2</td><td class="l">Square planar</td><td>90°</td><td>XeF<sub>4</sub></td></tr>
+<tr><td>3</td><td class="l">T-shape</td><td>&lt; 90°</td><td></td></tr>
+<tr><td>4</td><td class="l">Linear</td><td>180°</td><td></td></tr>
+</table></div>
+<div class="spot">The electron-pair geometry counts every region. The molecular structure names only where the atoms are. Her table prints 109° for the tetrahedral family; her geometry slide gives 109.5°. With 5 regions the lone pairs take equatorial positions; with 6 regions two lone pairs sit opposite each other. The last two rows of the 6-region table are on her slide without an example molecule.</div>
+<div class="spot"><b>Why the angles shrink.</b> Her slide: distortion from the given angles occurs with lone pairs and multiple bonds. Repulsion: lone pair–lone pair &gt; lone pair–bonding pair &gt; bonding pair–bonding pair. Repulsion: lone pair &gt; triple bond &gt; double bond &gt; single bond.</div>
+<div class="spot"><b>Hybridization</b> comes from the same count of regions. It involves only sigma bonds, lone pairs and single unpaired electrons; pi bonds do not count. All single bonds are sigma bonds; a double bond is one sigma and one pi; a triple bond is one sigma and two pi. <b>Polarity:</b> a molecule is polar when its bond moments do not cancel in space.</div>
+<h2 id="quantum">8 · Quantum numbers, configurations and trends</h2>
+<nav class="toc"><a href="#q-numbers">Quantum numbers</a><a href="#q-config">Filling order</a><a href="#q-trends">Trends</a><a href="#q-en">Electronegativity</a></nav>
+<h3 id="q-numbers">Quantum numbers</h3>
+<div class="tw"><table class="t" id="d-qn">
+<tr><th class="l">Number</th><th class="l">Allowed values</th><th class="l">What it sets</th></tr>
+<tr><td class="l">n, principal</td><td class="l">1, 2, 3, … ∞</td><td class="l">energy level (shell); smaller n is lower energy</td></tr>
+<tr><td class="l">l, angular momentum</td><td class="l">0 to n − 1</td><td class="l">shape (subshell): 0 = s, 1 = p, 2 = d, 3 = f</td></tr>
+<tr><td class="l">m<sub>l</sub>, magnetic</td><td class="l">−l to +l, whole numbers</td><td class="l">orientation; one value per orbital</td></tr>
+<tr><td class="l">m<sub>s</sub>, spin</td><td class="l">+½ or −½</td><td class="l">spin of the electron: up or down</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-sub">
+<tr><th>Subshell</th><th>m<sub>l</sub> values</th><th>Orbitals</th><th>Max e<sup>−</sup></th></tr>
+<tr><td>s (l = 0)</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>p (l = 1)</td><td>−1, 0, +1</td><td>3</td><td>6</td></tr>
+<tr><td>d (l = 2)</td><td>−2 to +2</td><td>5</td><td>10</td></tr>
+<tr><td>f (l = 3)</td><td>−3 to +3</td><td>7</td><td>14</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-shell">
+<tr><th>n</th><th>Subshells</th><th>Orbitals</th><th>Max e<sup>−</sup></th></tr>
+<tr><td>1</td><td>1s</td><td>1</td><td>2</td></tr>
+<tr><td>2</td><td>2s 2p</td><td>4</td><td>8</td></tr>
+<tr><td>3</td><td>3s 3p 3d</td><td>9</td><td>18</td></tr>
+<tr><td>4</td><td>4s 4p 4d 4f</td><td>16</td><td>32</td></tr>
+</table></div>
+<div class="spot">A set of four quantum numbers is allowed only if n ≥ 1, l is from 0 to n − 1, m<sub>l</sub> is from −l to +l, and m<sub>s</sub> is +½ or −½. Each orbital holds 2 electrons with opposite spins, so a shell has n<sup>2</sup> orbitals and 2n<sup>2</sup> electrons.</div>
+<h3 id="q-config">Filling order and the three rules</h3>
+<div class="eq">1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p → 7s → 5f → 6d → 7p</div>
+<div class="spot">Read it off the periodic table instead: the s block is 2 columns wide, p is 6, d is 10, f is 14. Period n fills ns, then (n − 1)d, then np. E<sub>4s</sub> &lt; E<sub>3d</sub>.</div>
+<div class="tw"><table class="t" id="d-rules">
+<tr><th class="l">Rule</th><th class="l">Her wording</th></tr>
+<tr><td class="l">Aufbau principle</td><td class="l">each e<sup>−</sup> added occupies the lowest E subshell available</td></tr>
+<tr><td class="l">Hund's rule</td><td class="l">the lowest-energy configuration for e<sup>−</sup> in a set of degenerate orbitals has maximum unpaired e<sup>−</sup></td></tr>
+<tr><td class="l">Pauli exclusion principle</td><td class="l">no two e<sup>−</sup> in the same atom can have the same 4 QN; the arrows must point in opposite directions</td></tr>
+</table></div>
+<h4>The two exceptions she points to</h4>
+<div class="tw"><table class="t" id="d-exc">
+<tr><th>Element</th><th>Expected</th><th>Actual</th></tr>
+<tr><td>Cr (Z = 24)</td><td>[Ar] 4s<sup>2</sup> 3d<sup>4</sup></td><td><b>[Ar] 4s<sup>1</sup> 3d<sup>5</sup></b></td></tr>
+<tr><td>Cu (Z = 29)</td><td>[Ar] 4s<sup>2</sup> 3d<sup>9</sup></td><td><b>[Ar] 4s<sup>1</sup> 3d<sup>10</sup></b></td></tr>
+</table></div>
+<div class="spot">One 4s electron moves into 3d because a half-filled or filled d subshell is more stable. Her slides mark the Cr group and the Cu group as the exceptions and leave the configurations to the board; these are the standard ones.</div>
+<div class="spot"><b>Ions.</b> Anions: add electrons by the Aufbau principle. Cations of s- and p-block elements: remove from the last filled orbital. Cations of d-block elements: remove the s electrons first, then d. Fe is [Ar] 4s<sup>2</sup> 3d<sup>6</sup> and Fe<sup>2+</sup> is [Ar] 3d<sup>6</sup>. <b>Noble gas notation:</b> core electrons in brackets, valence electrons after: Sn is [Kr] 5s<sup>2</sup> 4d<sup>10</sup> 5p<sup>2</sup>.</div>
+<h3 id="q-trends">Periodic trends</h3>
+<div class="tw"><table class="t" id="d-trend">
+<tr><th>Direction</th><th>Change</th><th class="l">Reason</th></tr>
+<tr><th colspan="3" class="l">Atomic radius</th></tr>
+<tr><td>across →</td><td>decreases</td><td class="l">more protons pull the same shell closer</td></tr>
+<tr><td>down ↓</td><td>increases</td><td class="l">electrons occupy shells with larger n, farther from the nucleus</td></tr>
+<tr><th colspan="3" class="l">Ionization energy (IE)</th></tr>
+<tr><td>across →</td><td>increases</td><td class="l">more nuclear charge holds a closer electron tighter</td></tr>
+<tr><td>down ↓</td><td>decreases</td><td class="l">the outer electron is farther away and shielded</td></tr>
+<tr><th colspan="3" class="l">Electron affinity (size of EA)</th></tr>
+<tr><td>across →</td><td>increases</td><td class="l">smaller atoms attract an added electron more; EA is more negative</td></tr>
+<tr><td>down ↓</td><td>decreases</td><td class="l">larger atom, weaker pull on the added electron</td></tr>
+<tr><th colspan="3" class="l">Electronegativity</th></tr>
+<tr><td>across →</td><td>increases</td><td class="l">stronger pull on shared electrons; F is highest (4.0)</td></tr>
+<tr><td>down ↓</td><td>decreases</td><td class="l">bonding electrons are farther from the nucleus</td></tr>
+</table></div>
+<div class="spot"><b>Exceptions on her slides.</b> Ionization energy drops from Be to B (a filled s subshell is more stable) and from N to O (the first paired p electron is easier to remove). Electron affinity is unfavorable for groups 2 and 18 (going past a filled subshell) and weak for group 15 (pairing electrons). A negative EA means energy is released. <b>Ions:</b> a cation is smaller than its atom and an anion is larger. In an isoelectronic series, more protons means a smaller ion.</div>
+<h3 id="q-en">Electronegativity values</h3>
+<p>Pauling values from her slide. Columns are groups.</p>
+<div class="tw"><table class="t" id="d-en">
+<tr><th>1</th><th>2</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th></tr>
+<tr><td><b>H</b><br>2.1</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Li</b><br>1.0</td><td><b>Be</b><br>1.5</td><td><b>B</b><br>2.0</td><td><b>C</b><br>2.5</td><td><b>N</b><br>3.0</td><td><b>O</b><br>3.5</td><td><b>F</b><br>4.0</td></tr>
+<tr><td><b>Na</b><br>0.9</td><td><b>Mg</b><br>1.2</td><td><b>Al</b><br>1.5</td><td><b>Si</b><br>1.8</td><td><b>P</b><br>2.1</td><td><b>S</b><br>2.5</td><td><b>Cl</b><br>3.0</td></tr>
+<tr><td><b>K</b><br>0.8</td><td><b>Ca</b><br>1.0</td><td><b>Ga</b><br>1.6</td><td><b>Ge</b><br>1.8</td><td><b>As</b><br>2.0</td><td><b>Se</b><br>2.4</td><td><b>Br</b><br>2.8</td></tr>
+<tr><td><b>Rb</b><br>0.8</td><td><b>Sr</b><br>1.0</td><td><b>In</b><br>1.7</td><td><b>Sn</b><br>1.8</td><td><b>Sb</b><br>1.9</td><td><b>Te</b><br>2.1</td><td><b>I</b><br>2.5</td></tr>
+<tr><td><b>Cs</b><br>0.7</td><td><b>Ba</b><br>0.9</td><td><b>Tl</b><br>1.8</td><td><b>Pb</b><br>1.9</td><td><b>Bi</b><br>1.9</td><td><b>Po</b><br>2.0</td><td><b>At</b><br>2.2</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-en-tm">
+<tr><td><b>Cr</b><br>1.6</td><td><b>Mn</b><br>1.5</td><td><b>Fe</b><br>1.8</td><td><b>Co</b><br>1.9</td><td><b>Ni</b><br>1.9</td></tr>
+<tr><td><b>Cu</b><br>1.9</td><td><b>Zn</b><br>1.6</td><td><b>Ag</b><br>1.9</td><td><b>Au</b><br>2.4</td><td><b>Hg</b><br>1.9</td></tr>
+</table></div>
+<h2 id="spectrum">9 · Electromagnetic spectrum</h2>
+<p>Top of the table: shortest wavelength, highest frequency, highest energy per photon. Ranges are approximate, read from the figure on her slide.</p>
+<div class="tw"><table class="t" id="d-em">
+<tr><th class="l">Region</th><th class="l">Wavelength</th></tr>
+<tr><td class="l">gamma rays</td><td class="l">shorter than about 10<sup>−11</sup> m</td></tr>
+<tr><td class="l">X-rays</td><td class="l">about 10<sup>−11</sup> to 10<sup>−8</sup> m</td></tr>
+<tr><td class="l">ultraviolet</td><td class="l">about 10<sup>−8</sup> to 4 × 10<sup>−7</sup> m</td></tr>
+<tr><td class="l"><b>visible</b></td><td class="l"><b>4 × 10<sup>−7</sup> to 7 × 10<sup>−7</sup> m (400 to 700 nm)</b></td></tr>
+<tr><td class="l">infrared</td><td class="l">about 7 × 10<sup>−7</sup> to 10<sup>−4</sup> m</td></tr>
+<tr><td class="l">microwave</td><td class="l">about 10<sup>−4</sup> to 10<sup>−1</sup> m</td></tr>
+<tr><td class="l">radio</td><td class="l">longer than about 10<sup>−1</sup> m</td></tr>
+</table></div>
+<div class="spot">Her figure labels the short end of the microwave band (10<sup>−4</sup> to 10<sup>−3</sup> m) as terahertz. Useful marks on her axis: 1 nm = 10<sup>−9</sup> m, 1 µm = 10<sup>−6</sup> m, 1 mm = 10<sup>−3</sup> m, 1 cm = 10<sup>−2</sup> m.</div>
+<div class="tw"><table class="t" id="d-vis">
+<tr><th class="l">Visible light</th><th class="l">Wavelength</th></tr>
+<tr><td class="l">violet end</td><td class="l">400 nm</td></tr>
+<tr><td class="l">red end</td><td class="l">700 nm</td></tr>
+<tr><td class="l">order from 400 to 700 nm</td><td class="l">violet, blue, green, yellow, orange, red</td></tr>
+</table></div>
+<div class="spot">Violet has the shortest visible wavelength, so the highest frequency and energy. Points from her slides: 410 nm violet, 434 nm blue, 486 nm aqua, 550 nm green, 656 nm red.</div>
+<h2 id="thermo">10 · Thermochemistry data</h2>
+<nav class="toc"><a href="#thermo-c">Specific heats</a><a href="#thermo-bonds">Bond energies</a><a href="#thermo-hf">ΔH°<sub>f</sub> quick list</a><a href="#hf-elements">Elements</a><a href="#hf-oxides">Water and oxides</a><a href="#hf-carbon">Carbon</a><a href="#hf-nitrogen">Nitrogen</a><a href="#hf-spx">S, P, Si, halogens</a><a href="#hf-metals">Metals</a><a href="#hf-ions">Aqueous ions</a><a href="#hf-t61">Her Table 6.1</a></nav>
+<h3 id="thermo-c">Specific heats</h3>
+<p>Her table: Specific Heats of Common Substances at 25 °C and 1 bar.</p>
+<div class="tw"><table class="t" id="d-c">
+<tr><th class="l">Substance</th><th>Symbol (state)</th><th>c (J/g·°C)</th></tr>
+<tr><td class="l">helium</td><td>He(g)</td><td>5.193</td></tr>
+<tr><td class="l">water</td><td>H<sub>2</sub>O(l)</td><td>4.184</td></tr>
+<tr><td class="l">ethanol</td><td>C<sub>2</sub>H<sub>6</sub>O(l)</td><td>2.376</td></tr>
+<tr><td class="l">ice</td><td>H<sub>2</sub>O(s)</td><td>2.093 (at −10 °C)</td></tr>
+<tr><td class="l">water vapor</td><td>H<sub>2</sub>O(g)</td><td>1.864</td></tr>
+<tr><td class="l">nitrogen</td><td>N<sub>2</sub>(g)</td><td>1.040</td></tr>
+<tr><td class="l">air</td><td></td><td>1.007</td></tr>
+<tr><td class="l">oxygen</td><td>O<sub>2</sub>(g)</td><td>0.918</td></tr>
+<tr><td class="l">aluminum</td><td>Al(s)</td><td>0.897</td></tr>
+<tr><td class="l">carbon dioxide</td><td>CO<sub>2</sub>(g)</td><td>0.853</td></tr>
+<tr><td class="l">argon</td><td>Ar(g)</td><td>0.522</td></tr>
+<tr><td class="l">iron</td><td>Fe(s)</td><td>0.449</td></tr>
+<tr><td class="l">copper</td><td>Cu(s)</td><td>0.385</td></tr>
+<tr><td class="l">lead</td><td>Pb(s)</td><td>0.130</td></tr>
+<tr><td class="l">gold</td><td>Au(s)</td><td>0.129</td></tr>
+<tr><td class="l">silicon</td><td>Si(s)</td><td>0.712</td></tr>
+</table></div>
+<div class="spot">This is the table for "identify the metal" problems. Silicon is out of order at the bottom on her slide too. When a problem states its own value, use that one: her slides give iron 0.46, copper 0.39 and 0.390, aluminum 0.92 and silver 0.235 J/g·°C in problems.</div>
+<h3 id="thermo-bonds">Bond energies</h3>
+<p>Her table: Bond Energies (kJ/mol). D is the energy to break one mole of that bond.</p>
+<h4>Most used</h4>
+<div class="tw"><table class="t" id="d-bondq">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>H–H</td><td>436</td><td>C≡O</td><td>1080</td></tr>
+<tr><td>H–C</td><td>415</td><td>C–N</td><td>290</td></tr>
+<tr><td>H–N</td><td>390</td><td>C≡N</td><td>891</td></tr>
+<tr><td>H–O</td><td>464</td><td>C–Cl</td><td>330</td></tr>
+<tr><td>H–F</td><td>569</td><td>N–N</td><td>160</td></tr>
+<tr><td>H–Cl</td><td>432</td><td>N=N</td><td>418</td></tr>
+<tr><td>H–Br</td><td>370</td><td>N≡N</td><td>946</td></tr>
+<tr><td>C–C</td><td>345</td><td>O–O</td><td>140</td></tr>
+<tr><td>C=C</td><td>611</td><td>O=O</td><td>498</td></tr>
+<tr><td>C≡C</td><td>837</td><td>F–F</td><td>160</td></tr>
+<tr><td>C–O</td><td>350</td><td>Cl–Cl</td><td>243</td></tr>
+<tr><td>C=O</td><td>741</td><td>Br–Br</td><td>190</td></tr>
+</table></div>
+<div class="spot">Each bond is listed once, under the atom that comes first in this order: H, C, N, O, F, Si, P, S, Cl, Br, I. So O–H is under H–O, C–H is under H–C, and Cl–C is under C–Cl.</div>
+<h4>The full table, all 68 bonds</h4>
+<div class="cols">
+<div><h4>Bonds to hydrogen: H–</h4>
+<div class="tw"><table class="t" id="d-bond-h">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>H–H</td><td>436</td><td>H–P</td><td>320</td></tr>
+<tr><td>H–C</td><td>415</td><td>H–S</td><td>340</td></tr>
+<tr><td>H–N</td><td>390</td><td>H–Cl</td><td>432</td></tr>
+<tr><td>H–O</td><td>464</td><td>H–Br</td><td>370</td></tr>
+<tr><td>H–F</td><td>569</td><td>H–I</td><td>295</td></tr>
+<tr><td>H–Si</td><td>395</td><td></td><td></td></tr>
+</table></div></div>
+<div><h4>Carbon: C–</h4>
+<div class="tw"><table class="t" id="d-bond-c">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>C–C</td><td>345</td><td>C≡O</td><td>1080</td></tr>
+<tr><td>C=C</td><td>611</td><td>C–F</td><td>439</td></tr>
+<tr><td>C≡C</td><td>837</td><td>C–Si</td><td>360</td></tr>
+<tr><td>C–N</td><td>290</td><td>C–P</td><td>265</td></tr>
+<tr><td>C=N</td><td>615</td><td>C–S</td><td>260</td></tr>
+<tr><td>C≡N</td><td>891</td><td>C–Cl</td><td>330</td></tr>
+<tr><td>C–O</td><td>350</td><td>C–Br</td><td>275</td></tr>
+<tr><td>C=O</td><td>741</td><td>C–I</td><td>240</td></tr>
+</table></div></div>
+<div><h4>Nitrogen: N–</h4>
+<div class="tw"><table class="t" id="d-bond-n">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>N–N</td><td>160</td><td>N–F</td><td>270</td></tr>
+<tr><td>N=N</td><td>418</td><td>N–P</td><td>210</td></tr>
+<tr><td>N≡N</td><td>946</td><td>N–Cl</td><td>200</td></tr>
+<tr><td>N–O</td><td>200</td><td>N–Br</td><td>245</td></tr>
+</table></div></div>
+<div><h4>Oxygen: O–</h4>
+<div class="tw"><table class="t" id="d-bond-o">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>O–O</td><td>140</td><td>O–P</td><td>350</td></tr>
+<tr><td>O=O</td><td>498</td><td>O–Cl</td><td>205</td></tr>
+<tr><td>O–F</td><td>160</td><td>O–I</td><td>200</td></tr>
+<tr><td>O–Si</td><td>370</td><td></td><td></td></tr>
+</table></div></div>
+<div><h4>Fluorine: F–</h4>
+<div class="tw"><table class="t" id="d-bond-f">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>F–F</td><td>160</td><td>F–S</td><td>285</td></tr>
+<tr><td>F–Si</td><td>540</td><td>F–Cl</td><td>255</td></tr>
+<tr><td>F–P</td><td>489</td><td>F–Br</td><td>235</td></tr>
+</table></div></div>
+<div><h4>Silicon: Si–</h4>
+<div class="tw"><table class="t" id="d-bond-si">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>Si–Si</td><td>230</td><td>Si–Cl</td><td>359</td></tr>
+<tr><td>Si–P</td><td>215</td><td>Si–Br</td><td>290</td></tr>
+<tr><td>Si–S</td><td>225</td><td>Si–I</td><td>215</td></tr>
+</table></div></div>
+<div><h4>Phosphorus and sulfur: P–, S–</h4>
+<div class="tw"><table class="t" id="d-bond-ps">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>P–P</td><td>215</td><td>P–I</td><td>215</td></tr>
+<tr><td>P–S</td><td>230</td><td>S–S</td><td>215</td></tr>
+<tr><td>P–Cl</td><td>330</td><td>S–Cl</td><td>250</td></tr>
+<tr><td>P–Br</td><td>270</td><td>S–Br</td><td>215</td></tr>
+</table></div></div>
+<div><h4>Chlorine, bromine, iodine</h4>
+<div class="tw"><table class="t" id="d-bond-x">
+<tr><th>Bond</th><th>D</th><th>Bond</th><th>D</th></tr>
+<tr><td>Cl–Cl</td><td>243</td><td>Br–Br</td><td>190</td></tr>
+<tr><td>Cl–Br</td><td>220</td><td>Br–I</td><td>180</td></tr>
+<tr><td>Cl–I</td><td>210</td><td>I–I</td><td>150</td></tr>
+</table></div></div>
+</div>
+<div class="spot">The methane combustion figure on her next slide uses 495 for O=O, 799 for C=O in CO<sub>2</sub> and 463 for O–H, instead of the table's 498, 741 and 464. Use the table unless a problem prints its own numbers.</div>
+<h3 id="thermo-hf">Standard enthalpies of formation, ΔH°<sub>f</sub></h3>
+<p>From Appendix G of the textbook, in kJ/mol at 25 °C, copied exactly with the state symbols as printed. A value with no sign is positive. Match the state symbol in your equation.</p>
+<h4>Quick list: the ones problems use most</h4>
+<div class="tw"><table class="t" id="d-hf-quick">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><td class="l">H<sub>2</sub>O(l)</td><td>−285.83</td></tr>
+<tr><td class="l">H<sub>2</sub>O(g)</td><td>−241.82</td></tr>
+<tr><td class="l">CO<sub>2</sub>(g)</td><td>−393.51</td></tr>
+<tr><td class="l">CO(g)</td><td>−110.52</td></tr>
+<tr><td class="l">CH<sub>4</sub>(g)</td><td>−74.6</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>2</sub>(g)</td><td>227.4</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>4</sub>(g)</td><td>52.4</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>6</sub>(g)</td><td>−84.0</td></tr>
+<tr><td class="l">C<sub>3</sub>H<sub>8</sub>(g)</td><td>−103.8</td></tr>
+<tr><td class="l">CH<sub>3</sub>OH(l)</td><td>−239.2</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>5</sub>OH(l)</td><td>−277.6</td></tr>
+<tr><td class="l">NH<sub>3</sub>(g)</td><td>−45.9</td></tr>
+<tr><td class="l">NO(g)</td><td>90.25</td></tr>
+<tr><td class="l">NO<sub>2</sub>(g)</td><td>33.2</td></tr>
+<tr><td class="l">HCl(g)</td><td>−92.307</td></tr>
+<tr><td class="l">SO<sub>2</sub>(g)</td><td>−296.83</td></tr>
+<tr><td class="l">SO<sub>3</sub>(g)</td><td>−395.72</td></tr>
+<tr><td class="l">CaCO<sub>3</sub>(s) (calcite)</td><td>−1220.0</td></tr>
+<tr><td class="l">CaO(s)</td><td>−634.9</td></tr>
+<tr><td class="l">Ca(OH)<sub>2</sub>(s)</td><td>−985.2</td></tr>
+<tr><td class="l">Fe<sub>2</sub>O<sub>3</sub>(s)</td><td>−824.2</td></tr>
+<tr><td class="l">Fe(OH)<sub>3</sub>(s)</td><td>−823.0</td></tr>
+<tr><td class="l">Al<sub>2</sub>O<sub>3</sub>(s)</td><td>−1676</td></tr>
+<tr><td class="l">NaCl(s)</td><td>−411.2</td></tr>
+</table></div>
+<div class="spot"><b>Not in Appendix G:</b> Mg(s), MgO(s) and every other magnesium compound, NaOH(s), glucose and octane. A problem that needs one of them gives it. Her glucose problem gives −1275.0 kJ/mol. The textbook's combustion table gives Mg(s) + ½ O<sub>2</sub>(g) → MgO(s) as −601.6 kJ/mol, which is the formation reaction of MgO(s). Mg(s) is an element in its standard state, so it is 0.</div>
+<h4 id="hf-elements">Elements and simple gases</h4>
+<p>ΔH°<sub>f</sub> = 0 for an element in its standard state. The appendix lists these as 0:</p>
+<p id="d-hf-zero"><span class="m">Al(s)</span>, <span class="m">Ba(s)</span>, <span class="m">Br<sub>2</sub>(l)</span>, <span class="m">Ca(s)</span>, <span class="m">C(s) (graphite)</span>, <span class="m">Cl<sub>2</sub>(g)</span>, <span class="m">Cu(s)</span>, <span class="m">F<sub>2</sub>(g)</span>, <span class="m">H<sub>2</sub>(g)</span>, <span class="m">I<sub>2</sub>(s)</span>, <span class="m">Fe(s)</span>, <span class="m">Pb(s)</span>, <span class="m">N<sub>2</sub>(g)</span>, <span class="m">O<sub>2</sub>(g)</span>, <span class="m">P<sub>4</sub>(s)</span>, <span class="m">K(s)</span>, <span class="m">Si(s)</span>, <span class="m">Ag(s)</span>, <span class="m">Na(s)</span>, <span class="m">S<sub>8</sub>(s) (rhombic)</span>, <span class="m">Zn(s)</span></p>
+<p>Elements in any other form are not 0:</p>
+<div class="cols">
+<div class="tw"><table class="t" id="d-hf-other">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><td class="l">Al(g)</td><td>324.4</td></tr>
+<tr><td class="l">Ba(g)</td><td>180</td></tr>
+<tr><td class="l">Br<sub>2</sub>(g)</td><td>30.91</td></tr>
+<tr><td class="l">Br(g)</td><td>111.88</td></tr>
+<tr><td class="l">Ca(g)</td><td>178.2</td></tr>
+<tr><td class="l">C(s) (diamond)</td><td>1.89</td></tr>
+<tr><td class="l">C(g)</td><td>716.681</td></tr>
+<tr><td class="l">Cl(g)</td><td>121.3</td></tr>
+<tr><td class="l">Cu(g)</td><td>338.32</td></tr>
+<tr><td class="l">F(g)</td><td>79.4</td></tr>
+<tr><td class="l">H(g)</td><td>217.97</td></tr>
+<tr><td class="l">I<sub>2</sub>(g)</td><td>62.438</td></tr>
+<tr><td class="l">I(g)</td><td>106.84</td></tr>
+<tr><td class="l">Fe(g)</td><td>416.3</td></tr>
+<tr><td class="l">Pb(g)</td><td>195.2</td></tr>
+<tr><td class="l">N(g)</td><td>472.704</td></tr>
+<tr><td class="l">O(g)</td><td>249.17</td></tr>
+<tr><td class="l">O<sub>3</sub>(g)</td><td>142.7</td></tr>
+<tr><td class="l">P<sub>4</sub>(g)</td><td>58.91</td></tr>
+<tr><td class="l">P(g)</td><td>314.64</td></tr>
+<tr><td class="l">K(g)</td><td>89.0</td></tr>
+<tr><td class="l">Si(g)</td><td>450.0</td></tr>
+<tr><td class="l">Ag(g)</td><td>284.9</td></tr>
+<tr><td class="l">Na(g)</td><td>107.5</td></tr>
+<tr><td class="l">S(g)</td><td>278.81</td></tr>
+<tr><td class="l">Zn(g)</td><td>130.73</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-hgas">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><td class="l">HF(g)</td><td>−273.3</td></tr>
+<tr><td class="l">HCl(g)</td><td>−92.307</td></tr>
+<tr><td class="l">HBr(g)</td><td>−36.3</td></tr>
+<tr><td class="l">HI(g)</td><td>26.48</td></tr>
+<tr><td class="l">H<sub>2</sub>S(g)</td><td>−20.6</td></tr>
+</table></div>
+</div>
+<h4 id="hf-oxides">Water and oxides</h4>
+<p>Every oxide is listed here and again under its own element below.</p>
+<div class="tw"><table class="t" id="d-hf-oxides">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Water and hydrogen peroxide</th></tr>
+<tr><td class="l">H<sub>2</sub>O(l)</td><td>−285.83</td></tr>
+<tr><td class="l">H<sub>2</sub>O(g)</td><td>−241.82</td></tr>
+<tr><td class="l">H<sub>2</sub>O<sub>2</sub>(l)</td><td>−187.78</td></tr>
+<tr><td class="l">H<sub>2</sub>O<sub>2</sub>(g)</td><td>−136.3</td></tr>
+<tr><th colspan="2" class="l">Nonmetal oxides</th></tr>
+<tr><td class="l">CO(g)</td><td>−110.52</td></tr>
+<tr><td class="l">CO<sub>2</sub>(g)</td><td>−393.51</td></tr>
+<tr><td class="l">Cl<sub>2</sub>O(g)</td><td>80.3</td></tr>
+<tr><td class="l">Cl<sub>2</sub>O<sub>7</sub>(l)</td><td>238.1</td></tr>
+<tr><td class="l">Cl<sub>2</sub>O<sub>7</sub>(g)</td><td>272.0</td></tr>
+<tr><td class="l">F<sub>2</sub>O(g)</td><td>24.7</td></tr>
+<tr><td class="l">NO(g)</td><td>90.25</td></tr>
+<tr><td class="l">NO<sub>2</sub>(g)</td><td>33.2</td></tr>
+<tr><td class="l">N<sub>2</sub>O(g)</td><td>81.6</td></tr>
+<tr><td class="l">N<sub>2</sub>O<sub>3</sub>(g)</td><td>83.72</td></tr>
+<tr><td class="l">N<sub>2</sub>O<sub>4</sub>(g)</td><td>11.1</td></tr>
+<tr><td class="l">N<sub>2</sub>O<sub>5</sub>(g)</td><td>11.3</td></tr>
+<tr><td class="l">P<sub>4</sub>O<sub>6</sub>(s)</td><td>−1640.1</td></tr>
+<tr><td class="l">P<sub>4</sub>O<sub>10</sub>(s)</td><td>−2984.0</td></tr>
+<tr><td class="l">SiO<sub>2</sub>(s)</td><td>−910.7</td></tr>
+<tr><td class="l">SO<sub>2</sub>(g)</td><td>−296.83</td></tr>
+<tr><td class="l">SO<sub>3</sub>(g)</td><td>−395.72</td></tr>
+<tr><th colspan="2" class="l">Metal oxides</th></tr>
+<tr><td class="l">Al<sub>2</sub>O<sub>3</sub>(s)</td><td>−1676</td></tr>
+<tr><td class="l">BaO(s)</td><td>−548.0</td></tr>
+<tr><td class="l">CaO(s)</td><td>−634.9</td></tr>
+<tr><td class="l">CuO(s)</td><td>−157.3</td></tr>
+<tr><td class="l">Cu<sub>2</sub>O(s)</td><td>−168.6</td></tr>
+<tr><td class="l">Fe<sub>2</sub>O<sub>3</sub>(s)</td><td>−824.2</td></tr>
+<tr><td class="l">Fe<sub>3</sub>O<sub>4</sub>(s)</td><td>−1118.4</td></tr>
+<tr><td class="l">FeO(s)</td><td>−272.0</td></tr>
+<tr><td class="l">PbO(s) (yellow)</td><td>−217.32</td></tr>
+<tr><td class="l">PbO(s) (red)</td><td>−218.99</td></tr>
+<tr><td class="l">PbO<sub>2</sub>(s)</td><td>−277.4</td></tr>
+<tr><td class="l">Ag<sub>2</sub>O(s)</td><td>−31.05</td></tr>
+<tr><td class="l">Na<sub>2</sub>O(s)</td><td>−414.2</td></tr>
+<tr><td class="l">ZnO(s)</td><td>−350.5</td></tr>
+</table></div>
+<h4 id="hf-carbon">Carbon compounds</h4>
+<div class="tw"><table class="t" id="d-hf-carbon">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Oxides</th></tr>
+<tr><td class="l">CO(g)</td><td>−110.52</td></tr>
+<tr><td class="l">CO<sub>2</sub>(g)</td><td>−393.51</td></tr>
+<tr><th colspan="2" class="l">Hydrocarbons</th></tr>
+<tr><td class="l">CH<sub>4</sub>(g)</td><td>−74.6</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>2</sub>(g)</td><td>227.4</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>4</sub>(g)</td><td>52.4</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>6</sub>(g)</td><td>−84.0</td></tr>
+<tr><td class="l">C<sub>3</sub>H<sub>8</sub>(g)</td><td>−103.8</td></tr>
+<tr><td class="l">C<sub>6</sub>H<sub>6</sub>(g)</td><td>82.927</td></tr>
+<tr><td class="l">C<sub>6</sub>H<sub>6</sub>(l)</td><td>49.1</td></tr>
+<tr><th colspan="2" class="l">Alcohols and acetic acid</th></tr>
+<tr><td class="l">CH<sub>3</sub>OH(l)</td><td>−239.2</td></tr>
+<tr><td class="l">CH<sub>3</sub>OH(g)</td><td>−201.0</td></tr>
+<tr><td class="l">CH<sub>3</sub>CO<sub>2</sub>H(l)</td><td>−484.3</td></tr>
+<tr><td class="l">CH<sub>3</sub>CO<sub>2</sub>H(g)</td><td>−434.84</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>5</sub>OH(l)</td><td>−277.6</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>5</sub>OH(g)</td><td>−234.8</td></tr>
+<tr><th colspan="2" class="l">With chlorine, sulfur or nitrogen</th></tr>
+<tr><td class="l">CCl<sub>4</sub>(l)</td><td>−128.2</td></tr>
+<tr><td class="l">CCl<sub>4</sub>(g)</td><td>−95.7</td></tr>
+<tr><td class="l">CHCl<sub>3</sub>(l)</td><td>−134.1</td></tr>
+<tr><td class="l">CHCl<sub>3</sub>(g)</td><td>−103.14</td></tr>
+<tr><td class="l">CS<sub>2</sub>(l)</td><td>89.70</td></tr>
+<tr><td class="l">CS<sub>2</sub>(g)</td><td>116.9</td></tr>
+<tr><td class="l">CH<sub>2</sub>Cl<sub>2</sub>(l)</td><td>−124.2</td></tr>
+<tr><td class="l">CH<sub>2</sub>Cl<sub>2</sub>(g)</td><td>−95.4</td></tr>
+<tr><td class="l">CH<sub>3</sub>Cl(g)</td><td>−81.9</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>5</sub>Cl(l)</td><td>−136.52</td></tr>
+<tr><td class="l">C<sub>2</sub>H<sub>5</sub>Cl(g)</td><td>−112.17</td></tr>
+<tr><td class="l">C<sub>2</sub>N<sub>2</sub>(g)</td><td>308.98</td></tr>
+<tr><td class="l">HCN(l)</td><td>108.9</td></tr>
+<tr><td class="l">HCN(g)</td><td>135.5</td></tr>
+</table></div>
+<h4 id="hf-nitrogen">Nitrogen compounds</h4>
+<div class="tw"><table class="t" id="d-hf-nitrogen">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Oxides</th></tr>
+<tr><td class="l">NO(g)</td><td>90.25</td></tr>
+<tr><td class="l">NO<sub>2</sub>(g)</td><td>33.2</td></tr>
+<tr><td class="l">N<sub>2</sub>O(g)</td><td>81.6</td></tr>
+<tr><td class="l">N<sub>2</sub>O<sub>3</sub>(g)</td><td>83.72</td></tr>
+<tr><td class="l">N<sub>2</sub>O<sub>4</sub>(g)</td><td>11.1</td></tr>
+<tr><td class="l">N<sub>2</sub>O<sub>5</sub>(g)</td><td>11.3</td></tr>
+<tr><th colspan="2" class="l">Ammonia and hydrazine</th></tr>
+<tr><td class="l">NH<sub>3</sub>(g)</td><td>−45.9</td></tr>
+<tr><td class="l">N<sub>2</sub>H<sub>4</sub>(l)</td><td>50.63</td></tr>
+<tr><td class="l">N<sub>2</sub>H<sub>4</sub>(g)</td><td>95.4</td></tr>
+<tr><th colspan="2" class="l">Ammonium salts</th></tr>
+<tr><td class="l">NH<sub>4</sub>NO<sub>3</sub>(s)</td><td>−365.56</td></tr>
+<tr><td class="l">NH<sub>4</sub>Cl(s)</td><td>−314.43</td></tr>
+<tr><td class="l">NH<sub>4</sub>Br(s)</td><td>−270.8</td></tr>
+<tr><td class="l">NH<sub>4</sub>I(s)</td><td>−201.4</td></tr>
+<tr><td class="l">NH<sub>4</sub>NO<sub>2</sub>(s)</td><td>−256.5</td></tr>
+<tr><th colspan="2" class="l">Nitric acid</th></tr>
+<tr><td class="l">HNO<sub>3</sub> (no state printed)</td><td>−206.64</td></tr>
+<tr><td class="l">HNO<sub>3</sub>(l)</td><td>−174.1</td></tr>
+<tr><td class="l">HNO<sub>3</sub>(g)</td><td>−133.9</td></tr>
+<tr><td class="l">HNO<sub>3</sub>(aq)</td><td>−207.4</td></tr>
+</table></div>
+<div class="spot">The appendix prints nitric acid four times: as a liquid, a gas, an aqueous solution, and once more with no state symbol (−206.64). Use the line whose state matches your equation.</div>
+<h4 id="hf-spx">Sulfur, phosphorus, silicon and halogen compounds</h4>
+<div class="cols">
+<div class="tw"><table class="t" id="d-hf-sulfur">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Sulfur</th></tr>
+<tr><td class="l">H<sub>2</sub>S(g)</td><td>−20.6</td></tr>
+<tr><td class="l">SO<sub>2</sub>(g)</td><td>−296.83</td></tr>
+<tr><td class="l">SO<sub>3</sub>(g)</td><td>−395.72</td></tr>
+<tr><td class="l">H<sub>2</sub>SO<sub>4</sub>(l)</td><td>−813.989</td></tr>
+<tr><td class="l">H<sub>2</sub>S<sub>2</sub>O<sub>7</sub>(s)</td><td>−1273.6</td></tr>
+<tr><td class="l">SF<sub>4</sub>(g)</td><td>−728.43</td></tr>
+<tr><td class="l">SF<sub>6</sub>(g)</td><td>−1220.5</td></tr>
+<tr><td class="l">SCl<sub>2</sub>(l)</td><td>−50</td></tr>
+<tr><td class="l">SCl<sub>2</sub>(g)</td><td>−19.7</td></tr>
+<tr><td class="l">S<sub>2</sub>Cl<sub>2</sub>(l)</td><td>−59.4</td></tr>
+<tr><td class="l">S<sub>2</sub>Cl<sub>2</sub>(g)</td><td>−19.50</td></tr>
+<tr><td class="l">SOCl<sub>2</sub>(g)</td><td>−212.55</td></tr>
+<tr><td class="l">SOCl<sub>2</sub>(l)</td><td>−245.6</td></tr>
+<tr><td class="l">SO<sub>2</sub>Cl<sub>2</sub>(l)</td><td>−394.1</td></tr>
+<tr><td class="l">SO<sub>2</sub>Cl<sub>2</sub>(g)</td><td>−354.80</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-phosphorus">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Phosphorus</th></tr>
+<tr><td class="l">PH<sub>3</sub>(g)</td><td>5.4</td></tr>
+<tr><td class="l">PCl<sub>3</sub>(g)</td><td>−287.0</td></tr>
+<tr><td class="l">PCl<sub>5</sub>(g)</td><td>−374.9</td></tr>
+<tr><td class="l">P<sub>4</sub>O<sub>6</sub>(s)</td><td>−1640.1</td></tr>
+<tr><td class="l">P<sub>4</sub>O<sub>10</sub>(s)</td><td>−2984.0</td></tr>
+<tr><td class="l">HPO<sub>3</sub>(s)</td><td>−948.5</td></tr>
+<tr><td class="l">H<sub>3</sub>PO<sub>2</sub>(s)</td><td>−604.6</td></tr>
+<tr><td class="l">H<sub>3</sub>PO<sub>3</sub>(s)</td><td>−964.4</td></tr>
+<tr><td class="l">H<sub>3</sub>PO<sub>4</sub>(s)</td><td>−1279.0</td></tr>
+<tr><td class="l">H<sub>3</sub>PO<sub>4</sub>(l)</td><td>−1266.9</td></tr>
+<tr><td class="l">H<sub>4</sub>P<sub>2</sub>O<sub>7</sub>(s)</td><td>−2241.0</td></tr>
+<tr><td class="l">POCl<sub>3</sub>(l)</td><td>−597.1</td></tr>
+<tr><td class="l">POCl<sub>3</sub>(g)</td><td>−558.5</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-silicon">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Silicon</th></tr>
+<tr><td class="l">SiO<sub>2</sub>(s)</td><td>−910.7</td></tr>
+<tr><td class="l">SiH<sub>4</sub>(g)</td><td>34.3</td></tr>
+<tr><td class="l">H<sub>2</sub>SiO<sub>3</sub>(s)</td><td>−1188.67</td></tr>
+<tr><td class="l">H<sub>4</sub>SiO<sub>4</sub>(s)</td><td>−1481.14</td></tr>
+<tr><td class="l">SiF<sub>4</sub>(g)</td><td>−1615.0</td></tr>
+<tr><td class="l">SiCl<sub>4</sub>(l)</td><td>−687.0</td></tr>
+<tr><td class="l">SiCl<sub>4</sub>(g)</td><td>−662.75</td></tr>
+<tr><td class="l">SiC(s, beta cubic)</td><td>−73.22</td></tr>
+<tr><td class="l">SiC(s, alpha hexagonal)</td><td>−71.55</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-halogen">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Fluorine</th></tr>
+<tr><td class="l">F<sub>2</sub>O(g)</td><td>24.7</td></tr>
+<tr><td class="l">HF(g)</td><td>−273.3</td></tr>
+<tr><th colspan="2" class="l">Chlorine</th></tr>
+<tr><td class="l">ClF(g)</td><td>−54.48</td></tr>
+<tr><td class="l">ClF<sub>3</sub>(g)</td><td>−158.99</td></tr>
+<tr><td class="l">Cl<sub>2</sub>O(g)</td><td>80.3</td></tr>
+<tr><td class="l">Cl<sub>2</sub>O<sub>7</sub>(l)</td><td>238.1</td></tr>
+<tr><td class="l">Cl<sub>2</sub>O<sub>7</sub>(g)</td><td>272.0</td></tr>
+<tr><td class="l">HCl(g)</td><td>−92.307</td></tr>
+<tr><td class="l">HClO<sub>4</sub>(l)</td><td>−40.58</td></tr>
+<tr><th colspan="2" class="l">Bromine</th></tr>
+<tr><td class="l">BrF<sub>3</sub>(g)</td><td>−255.60</td></tr>
+<tr><td class="l">HBr(g)</td><td>−36.3</td></tr>
+<tr><th colspan="2" class="l">Iodine</th></tr>
+<tr><td class="l">HI(g)</td><td>26.48</td></tr>
+<tr><td class="l">IF(g)</td><td>95.65</td></tr>
+<tr><td class="l">ICl(g)</td><td>17.78</td></tr>
+<tr><td class="l">IBr(g)</td><td>40.84</td></tr>
+<tr><td class="l">IF<sub>7</sub>(g)</td><td>−943.91</td></tr>
+</table></div>
+</div>
+<h4 id="hf-metals">Metal compounds</h4>
+<div class="cols">
+<div class="tw"><table class="t" id="d-hf-metal1">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Aluminum</th></tr>
+<tr><td class="l">Al<sub>2</sub>O<sub>3</sub>(s)</td><td>−1676</td></tr>
+<tr><td class="l">AlF<sub>3</sub>(s)</td><td>−1510.4</td></tr>
+<tr><td class="l">AlCl<sub>3</sub>(s)</td><td>−704.2</td></tr>
+<tr><td class="l">AlCl<sub>3</sub>·6H<sub>2</sub>O(s)</td><td>−2691.57</td></tr>
+<tr><td class="l">Al<sub>2</sub>S<sub>3</sub>(s)</td><td>−724.0</td></tr>
+<tr><td class="l">Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>(s)</td><td>−3445.06</td></tr>
+<tr><th colspan="2" class="l">Barium</th></tr>
+<tr><td class="l">BaO(s)</td><td>−548.0</td></tr>
+<tr><td class="l">BaCl<sub>2</sub>(s)</td><td>−855.0</td></tr>
+<tr><td class="l">BaSO<sub>4</sub>(s)</td><td>−1473.2</td></tr>
+<tr><th colspan="2" class="l">Calcium</th></tr>
+<tr><td class="l">CaO(s)</td><td>−634.9</td></tr>
+<tr><td class="l">Ca(OH)<sub>2</sub>(s)</td><td>−985.2</td></tr>
+<tr><td class="l">CaSO<sub>4</sub>(s)</td><td>−1434.5</td></tr>
+<tr><td class="l">CaSO<sub>4</sub>·2H<sub>2</sub>O(s)</td><td>−2022.63</td></tr>
+<tr><td class="l">CaCO<sub>3</sub>(s) (calcite)</td><td>−1220.0</td></tr>
+<tr><td class="l">CaSO<sub>3</sub>·H<sub>2</sub>O(s)</td><td>−1752.68</td></tr>
+<tr><th colspan="2" class="l">Copper</th></tr>
+<tr><td class="l">CuO(s)</td><td>−157.3</td></tr>
+<tr><td class="l">Cu<sub>2</sub>O(s)</td><td>−168.6</td></tr>
+<tr><td class="l">CuS(s)</td><td>−53.1</td></tr>
+<tr><td class="l">Cu<sub>2</sub>S(s)</td><td>−79.5</td></tr>
+<tr><td class="l">CuSO<sub>4</sub>(s)</td><td>−771.36</td></tr>
+<tr><td class="l">Cu(NO<sub>3</sub>)<sub>2</sub>(s)</td><td>−302.9</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-metal2">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Iron</th></tr>
+<tr><td class="l">Fe<sub>2</sub>O<sub>3</sub>(s)</td><td>−824.2</td></tr>
+<tr><td class="l">Fe<sub>3</sub>O<sub>4</sub>(s)</td><td>−1118.4</td></tr>
+<tr><td class="l">Fe(CO)<sub>5</sub>(l)</td><td>−774.04</td></tr>
+<tr><td class="l">Fe(CO)<sub>5</sub>(g)</td><td>−733.87</td></tr>
+<tr><td class="l">FeCl<sub>2</sub>(s)</td><td>−341.79</td></tr>
+<tr><td class="l">FeCl<sub>3</sub>(s)</td><td>−399.49</td></tr>
+<tr><td class="l">FeO(s)</td><td>−272.0</td></tr>
+<tr><td class="l">Fe(OH)<sub>2</sub>(s)</td><td>−569.0</td></tr>
+<tr><td class="l">Fe(OH)<sub>3</sub>(s)</td><td>−823.0</td></tr>
+<tr><td class="l">FeS(s)</td><td>−100.0</td></tr>
+<tr><td class="l">Fe<sub>3</sub>C(s)</td><td>25.10</td></tr>
+<tr><th colspan="2" class="l">Lead</th></tr>
+<tr><td class="l">PbO(s) (yellow)</td><td>−217.32</td></tr>
+<tr><td class="l">PbO(s) (red)</td><td>−218.99</td></tr>
+<tr><td class="l">Pb(OH)<sub>2</sub>(s)</td><td>−515.9</td></tr>
+<tr><td class="l">PbS(s)</td><td>−100.4</td></tr>
+<tr><td class="l">Pb(NO<sub>3</sub>)<sub>2</sub>(s)</td><td>−451.9</td></tr>
+<tr><td class="l">PbO<sub>2</sub>(s)</td><td>−277.4</td></tr>
+<tr><td class="l">PbCl<sub>2</sub>(s)</td><td>−359.4</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-metal3">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><th colspan="2" class="l">Potassium</th></tr>
+<tr><td class="l">KF(s)</td><td>−576.27</td></tr>
+<tr><td class="l">KCl(s)</td><td>−436.5</td></tr>
+<tr><th colspan="2" class="l">Silver</th></tr>
+<tr><td class="l">Ag<sub>2</sub>O(s)</td><td>−31.05</td></tr>
+<tr><td class="l">AgCl(s)</td><td>−127.0</td></tr>
+<tr><td class="l">Ag<sub>2</sub>S(s)</td><td>−32.6</td></tr>
+<tr><th colspan="2" class="l">Sodium</th></tr>
+<tr><td class="l">Na<sub>2</sub>O(s)</td><td>−414.2</td></tr>
+<tr><td class="l">NaCl(s)</td><td>−411.2</td></tr>
+<tr><th colspan="2" class="l">Zinc</th></tr>
+<tr><td class="l">ZnO(s)</td><td>−350.5</td></tr>
+<tr><td class="l">ZnCl<sub>2</sub>(s)</td><td>−415.1</td></tr>
+<tr><td class="l">ZnS(s)</td><td>−206.0</td></tr>
+<tr><td class="l">ZnSO<sub>4</sub>(s)</td><td>−982.8</td></tr>
+<tr><td class="l">ZnCO<sub>3</sub>(s)</td><td>−812.78</td></tr>
+</table></div>
+</div>
+<div class="spot">CaCO<sub>3</sub> is printed as CaCO<sub>3</sub>(s) (calcite). There are no magnesium compounds and no NaOH in the appendix.</div>
+<h4 id="hf-ions">Aqueous ions</h4>
+<div class="cols">
+<div class="tw"><table class="t" id="d-hf-cations">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><td class="l">Al<sup>3+</sup>(aq)</td><td>−531</td></tr>
+<tr><td class="l">Ba<sup>2+</sup>(aq)</td><td>−537.6</td></tr>
+<tr><td class="l">Ca<sup>2+</sup>(aq)</td><td>−542.96</td></tr>
+<tr><td class="l">Cu<sup>+</sup>(aq)</td><td>51.9</td></tr>
+<tr><td class="l">Cu<sup>2+</sup>(aq)</td><td>64.77</td></tr>
+<tr><td class="l">H<sup>+</sup>(aq)</td><td>0</td></tr>
+<tr><td class="l">H<sub>3</sub>O<sup>+</sup>(aq)</td><td>−285.8</td></tr>
+<tr><td class="l">Fe<sup>2+</sup>(aq)</td><td>−89.1</td></tr>
+<tr><td class="l">Fe<sup>3+</sup>(aq)</td><td>−48.5</td></tr>
+<tr><td class="l">Pb<sup>2+</sup>(aq)</td><td>−1.7</td></tr>
+<tr><td class="l">Mg<sup>2+</sup>(aq)</td><td>−466.9</td></tr>
+<tr><td class="l">NH<sub>4</sub><sup>+</sup>(aq)</td><td>−132.5</td></tr>
+<tr><td class="l">K<sup>+</sup>(aq)</td><td>−252.4</td></tr>
+<tr><td class="l">Ag<sup>+</sup>(aq)</td><td>105.6</td></tr>
+<tr><td class="l">Na<sup>+</sup>(aq)</td><td>−240.1</td></tr>
+<tr><td class="l">Zn<sup>2+</sup>(aq)</td><td>−153.9</td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-hf-anions">
+<tr><th class="l">Substance</th><th>ΔH°<sub>f</sub> (kJ/mol)</th></tr>
+<tr><td class="l">Br<sup>−</sup>(aq)</td><td>−120.9</td></tr>
+<tr><td class="l">CO<sub>3</sub><sup>2−</sup>(aq)</td><td>−677.1</td></tr>
+<tr><td class="l">HCO<sub>3</sub><sup>−</sup>(aq)</td><td>−691.11</td></tr>
+<tr><td class="l">Cl<sup>−</sup>(aq)</td><td>−167.2</td></tr>
+<tr><td class="l">F<sup>−</sup>(aq)</td><td>−332.6</td></tr>
+<tr><td class="l">OH<sup>−</sup>(aq)</td><td>−230.0</td></tr>
+<tr><td class="l">I<sup>−</sup>(aq)</td><td>−55.19</td></tr>
+<tr><td class="l">NO<sub>3</sub><sup>−</sup>(aq)</td><td>−205.0</td></tr>
+<tr><td class="l">PO<sub>4</sub><sup>3−</sup>(aq)</td><td>−1277</td></tr>
+<tr><td class="l">HPO<sub>4</sub><sup>2−</sup>(aq)</td><td>−1292.1</td></tr>
+<tr><td class="l">H<sub>2</sub>PO<sub>4</sub><sup>−</sup>(aq)</td><td>−1296.3</td></tr>
+<tr><td class="l">S<sup>2−</sup>(aq)</td><td>41.8</td></tr>
+<tr><td class="l">SO<sub>4</sub><sup>2−</sup>(aq)</td><td>−909.3</td></tr>
+<tr><td class="l">S<sub>2</sub>O<sub>3</sub><sup>2−</sup>(aq)</td><td>−648.5</td></tr>
+<tr><td class="l">HS<sup>−</sup>(aq)</td><td>−17.7</td></tr>
+<tr><td class="l">HSO<sub>4</sub><sup>−</sup>(aq)</td><td>−885.75</td></tr>
+</table></div>
+</div>
+<div class="spot">The book prints the dihydrogen phosphate ion with a 2− charge (a typo in the book); it is H<sub>2</sub>PO<sub>4</sub><sup>−</sup> and is shown that way here, with the book's value.</div>
+<h4 id="hf-t61">Her Table 6.1: the rounded values from her slide</h4>
+<p>Standard Enthalpies of Formation for Several Compounds at 25 °C, kJ/mol. These are the rounded values printed on her slide beside two of her problems. The last column is the textbook's Appendix G value for comparison.</p>
+<div class="tw"><table class="t" id="d-t61">
+<tr><th class="l">Compound</th><th>Her slide</th><th>Appendix G</th></tr>
+<tr><td class="l">NH<sub>3</sub>(g)</td><td>−46</td><td>−45.9</td></tr>
+<tr><td class="l">NO<sub>2</sub>(g)</td><td>34</td><td>33.2</td></tr>
+<tr><td class="l">H<sub>2</sub>O(l)</td><td>−286</td><td>−285.83</td></tr>
+<tr><td class="l">Al<sub>2</sub>O<sub>3</sub>(s)</td><td>−1676</td><td>−1676</td></tr>
+<tr><td class="l">Fe<sub>2</sub>O<sub>3</sub>(s)</td><td>−826</td><td>−824.2</td></tr>
+<tr><td class="l">CO<sub>2</sub>(g)</td><td>−394</td><td>−393.51</td></tr>
+<tr><td class="l">CH<sub>3</sub>OH(l)</td><td>−239</td><td>−239.2</td></tr>
+<tr><td class="l">C<sub>8</sub>H<sub>18</sub>(l)</td><td>−269</td><td>not listed</td></tr>
+</table></div>
+<div class="spot"><b>Which number to use.</b> If the problem or its slide gives a value, use that value. If it says Appendix G, use the tables above. Three more places where her slides differ from Appendix G: C<sub>2</sub>H<sub>2</sub>(g) is +226.7 on her formation slide (Appendix G 227.4); CH<sub>4</sub>(g) is −74.9 in her Hess's law problem (Appendix G −74.6); HCN(g) works out to +135.15 from her Hess's law data, 270.3 kJ for 2 mol (Appendix G 135.5).</div>
+<h2 id="vapor">11 · Vapor pressure of water</h2>
+<p>Her table: Vapor Pressure of Ice and Water in Various Temperatures at Sea Level. This is P<sub>W</sub> for a gas collected over water. All pressures in torr (1 torr = 1 mmHg).</p>
+<div class="tw"><table class="t" id="d-vp">
+<tr><th>T (°C)</th><th>P (torr)</th><th>T (°C)</th><th>P (torr)</th></tr>
+<tr><td>−10</td><td>1.95</td><td>24</td><td>22.4</td></tr>
+<tr><td>−5</td><td>3.0</td><td>25</td><td>23.8</td></tr>
+<tr><td>−2</td><td>3.9</td><td>26</td><td>25.2</td></tr>
+<tr><td>0</td><td>4.6</td><td>27</td><td>26.7</td></tr>
+<tr><td>2</td><td>5.3</td><td>28</td><td>28.3</td></tr>
+<tr><td>4</td><td>6.1</td><td>29</td><td>30.0</td></tr>
+<tr><td>6</td><td>7.0</td><td>30</td><td>31.8</td></tr>
+<tr><td>8</td><td>8.0</td><td>35</td><td>42.2</td></tr>
+<tr><td>10</td><td>9.2</td><td>40</td><td>55.3</td></tr>
+<tr><td>12</td><td>10.5</td><td>50</td><td>92.5</td></tr>
+<tr><td>14</td><td>12.0</td><td>60</td><td>149.4</td></tr>
+<tr><td>16</td><td>13.6</td><td>70</td><td>233.7</td></tr>
+<tr><td>18</td><td>15.5</td><td>80</td><td>355.1</td></tr>
+<tr><td>19</td><td>16.5</td><td>90</td><td>525.8</td></tr>
+<tr><td>20</td><td>17.5</td><td>95</td><td>633.9</td></tr>
+<tr><td>21</td><td>18.7</td><td>99</td><td>733.2</td></tr>
+<tr><td>22</td><td>19.8</td><td>100.0</td><td>760.0</td></tr>
+<tr><td>23</td><td>21.1</td><td>101.0</td><td>787.6</td></tr>
+</table></div>
+<div class="spot">Her slide and the textbook print the same 36 values, so this one table is both. To use it: P<sub>gas</sub> = P<sub>tot</sub> − P<sub>W</sub>, then divide by 760 to get atm.</div>
+<h2 id="gaslaws">12 · Gas law summary</h2>
+<div class="tw"><table class="t" id="d-gas">
+<tr><th class="l">Law</th><th>Constant</th><th>Equation</th></tr>
+<tr><td class="l">Boyle</td><td>n, T</td><td>P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub></td></tr>
+<tr><td class="l">Charles</td><td>n, P</td><td><span class="fr"><span>V<sub>1</sub></span><span>T<sub>1</sub></span></span> = <span class="fr"><span>V<sub>2</sub></span><span>T<sub>2</sub></span></span></td></tr>
+<tr><td class="l">Amontons or Gay-Lussac</td><td>n, V</td><td><span class="fr"><span>P<sub>1</sub></span><span>T<sub>1</sub></span></span> = <span class="fr"><span>P<sub>2</sub></span><span>T<sub>2</sub></span></span></td></tr>
+<tr><td class="l">Avogadro</td><td>P, T</td><td><span class="fr"><span>V<sub>1</sub></span><span>n<sub>1</sub></span></span> = <span class="fr"><span>V<sub>2</sub></span><span>n<sub>2</sub></span></span></td></tr>
+<tr><td class="l">Combined</td><td>n</td><td><span class="fr"><span>P<sub>1</sub>V<sub>1</sub></span><span>T<sub>1</sub></span></span> = <span class="fr"><span>P<sub>2</sub>V<sub>2</sub></span><span>T<sub>2</sub></span></span></td></tr>
+<tr><td class="l">Ideal gas</td><td>R</td><td>PV = nRT</td></tr>
+<tr><td class="l">Dalton</td><td>V, T</td><td>P<sub>tot</sub> = P<sub>A</sub> + P<sub>B</sub> + P<sub>C</sub></td></tr>
+<tr><td class="l">Mole fraction</td><td>V, T</td><td>P<sub>A</sub> = χ<sub>A</sub>P<sub>tot</sub></td></tr>
+<tr><td class="l">Over water</td><td>V, T</td><td>P<sub>tot</sub> = P<sub>gas</sub> + P<sub>W</sub></td></tr>
+<tr><td class="l">Graham</td><td>T</td><td><span class="fr"><span>rate<sub>A</sub></span><span>rate<sub>B</sub></span></span> = <span class="fr"><span>√M<sub>B</sub></span><span>√M<sub>A</sub></span></span></td></tr>
+</table></div>
+<div class="tw"><table class="t" id="d-gas2">
+<tr><th class="l">Law</th><th class="l">Says</th></tr>
+<tr><td class="l">Boyle</td><td class="l">pressure and volume are inversely proportional</td></tr>
+<tr><td class="l">Charles</td><td class="l">volume and temperature are directly proportional</td></tr>
+<tr><td class="l">Amontons or Gay-Lussac</td><td class="l">pressure and temperature are directly proportional</td></tr>
+<tr><td class="l">Avogadro</td><td class="l">volume and moles are directly proportional</td></tr>
+</table></div>
+<div class="spot">T must be in kelvin in every gas law. With R = 0.08206 L·atm/mol·K use atm, L, mol and K. In the two-state laws (the first five rows) any pressure or volume unit works if it is the same on both sides. STP is 0 °C and 1 atm, where one mole of gas occupies 22.4 L.</div>
+</main></div>
+<script src="pages.js"></script><script src="app.js"></script>
+</body></html>
