@@ -7,6 +7,7 @@
   <p class="lede">Every chapter taught from the ground up, every one of your teacher's slide problems solved, and a few hundred practice problems that check your answers. All of it works with no internet.</p>
 
   <div id="offlinestatus" class="trap">Checking the offline copy…</div>
+  <div id="notready"></div>
 
   <h2 id="install">Before you leave: put it on your phone</h2>
   <ol class="steps">
@@ -80,5 +81,8 @@
 </main></div>
 <script src="pages.js"></script><script>
 document.getElementById("allcards").innerHTML = window.PAGES.filter(p => p[0] !== "index.html").map(p => '<a href="' + p[0] + '" data-pg="' + p[0].replace(".html", "") + '" class="' + (/^9/.test(p[0]) ? "w9" : "") + '"><b>' + p[1] + '</b></a>').join("");
+var nr = window.NOTREADY || [];
+if (nr.length) { var names = window.PAGES.filter(function (p) { return nr.indexOf(p[0]) >= 0; }).map(function (p) { return p[1]; });
+  document.getElementById("notready").innerHTML = '<div class="trap"><b>This copy is not the full book yet.</b> ' + (window.PAGES.length - 1 - nr.length) + ' of ' + (window.PAGES.length - 1) + ' pages are in. Still being written and checked: ' + names.join(", ") + '. Open this app again on Wi-Fi before you board. When this red box is gone and the yellow box above says Safe to fly, you have everything.</div>'; }
 </script><script src="app.js"></script>
 </body></html>

@@ -266,6 +266,8 @@
   }
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.addEventListener("message", e => { if (e.data && e.data.type === "cache") showOff(e.data.n, e.data.total, e.data.v); });
+    const hadCtl = !!navigator.serviceWorker.controller; let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadCtl && !reloaded) { reloaded = true; location.reload(); } });
     navigator.serviceWorker.register("sw.js").then(r => { try { r.update(); } catch (e) { } return navigator.serviceWorker.ready; }).then(reg => {
       const ask = () => reg.active && reg.active.postMessage({ type: "status" }); ask(); let k = 0; const t = setInterval(() => { ask(); if (++k > 60) clearInterval(t); }, 2000);
     }).catch(() => { foot.textContent = "Offline saving is not available in this browser. Use the PDF copy."; });
