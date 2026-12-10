@@ -288,7 +288,7 @@
     <div class="eq big">w = −PΔV</div>
     <p>Expansion: w = −P(+) = negative. Compression: w = −P(−) = positive.</p>
     <p><b>Which P?</b> The pressure the system pushes against: the constant outside (external) pressure, usually the atmosphere or a stated "constant pressure of … atm".</p>
-    <p><b>Why L·atm is an energy.</b> Pressure is N/m². Volume is m³. Multiply: N/m² × m³ = N·m = J. In lab units the product comes out in L·atm, and 1 L·atm = (101 325 Pa)(0.001 m³) = 101.3 J. That number is on your constants sheet. Every w = −PΔV answer in L·atm needs this last conversion before it can be added to a q in joules.</p></div></div>
+    <p><b>Why L·atm is an energy.</b> Pressure is N/m². Volume is m³. Multiply: N/m² × m³ = N·m = J. In lab units the product comes out in L·atm, and 1 L·atm = (101 325 Pa)(0.001 m³) = 101.3 J. The Data sheet lists it as 101.325 J. If your exam sheet does not give it, rebuild it this way from 1 atm = 101 325 Pa. Every w = −PΔV answer in L·atm needs this last conversion before it can be added to a q in joules.</p></div></div>
 
   <div class="fig" id="f-piston"><svg viewBox="0 0 520 300" role="img" aria-label="A gas in a cylinder before and after expanding: the piston of area A rises a distance d against outside pressure P, sweeping out the extra volume delta V equals A times d">
     <path d="M60 40 V262 H200 V40" class="s-ink"/><rect x="62" y="184" width="136" height="76" class="f-blue"/><rect x="62" y="170" width="136" height="14" class="s-ink f-amber"/>
@@ -342,9 +342,9 @@
     <div class="type"><b>Her piston: PV work plus heat gives ΔE</b><span>Spot it: a volume change at constant pressure and a heat, then "find ΔE". Two steps: w first, then the first law.</span>
       <div class="ex"><span class="q"><span class="v">Worked example · her piston slide with numbers</span>Fuel burns in an engine cylinder. The hot gases expand from 0.255 L to 1.45 L against a constant pressure of 1.02 atm, and 875 J of heat is released to the engine block. Find ΔE for the gases.</span>
         <ol class="wk"><li>ΔV = 1.45 L − 0.255 L = +1.195 L.</li>
-        <li>w = −(1.02 atm)(+1.195 L) = −1.2189 L·atm × (101.3 J / 1 L·atm) = −123.5 J.<span class="y">Expansion: work done by the system.</span></li>
+        <li>w = −(1.02 atm)(+1.195 L) = −1.2189 L·atm × (101.3 J / 1 L·atm) = −123.47 J.<span class="y">Expansion: work done by the system.</span></li>
         <li>q = −875 J.<span class="y">Heat is released: it leaves the system.</span></li>
-        <li>ΔE = q + w = (−875 J) + (−123.5 J) = −998.5 J → −998 J.</li></ol>
+        <li>ΔE = q + w = (−875 J) + (−123.47 J) = −998.47 J → −998 J.</li></ol>
         <div class="eq">ΔE = (−875 J) + [−(1.02 atm)(1.195 L)(101.3 J/L·atm)] = −998 J</div>
         <span class="ans">Answer: ΔE = −998 J</span><span class="chk">Check: "Both q and w are negative", exactly as her red box says, so ΔE is more negative than either one.</span></div></div>
 
@@ -708,16 +708,14 @@
     <p><b>What enthalpy is, and is not.</b> Enthalpy is not a new kind of energy that molecules carry in addition to their internal energy. The only energy stored in the system is E. H is E plus the product PV: a quantity with energy units, defined for convenience. You can read the PV term as the energy cost of the room the system takes up at pressure P. If the system needs more room (ΔV &gt; 0), the heat that must be supplied at constant pressure is ΔE plus the work of making that room. Because E, P and V are all state functions, H is a state function too.</p>
     <p><b>The derivation, one line at a time</b> (this is her "Enthalpy at Constant Pressure" slide):</p></div></div>
 
-  <div class="tw"><table class="t">
-    <tr><th>Line</th><th class="l">Statement</th><th class="l">Reason</th></tr>
-    <tr><td>1</td><td class="l">H = E + PV</td><td class="l">the definition of enthalpy</td></tr>
-    <tr><td>2</td><td class="l">ΔH = ΔE + Δ(PV)</td><td class="l">take the change of each side</td></tr>
-    <tr><td>3</td><td class="l">Δ(PV) = P<sub>f</sub>V<sub>f</sub> − P<sub>i</sub>V<sub>i</sub> = P(V<sub>f</sub> − V<sub>i</sub>) = PΔV</td><td class="l">constant pressure: P<sub>f</sub> = P<sub>i</sub> = P, so P factors out. On her slide this is "ΔPV = 0": the part containing a change in P vanishes, leaving PΔV</td></tr>
-    <tr><td>4</td><td class="l">ΔH = ΔE + PΔV</td><td class="l">put line 3 into line 2</td></tr>
-    <tr><td>5</td><td class="l">ΔE = q + w &nbsp;and&nbsp; w = −PΔV</td><td class="l">first law, and the only work is PV work</td></tr>
-    <tr><td>6</td><td class="l">ΔH = (q + w) + PΔV = q + w − w</td><td class="l">PΔV is the same thing as −w</td></tr>
-    <tr><td>7</td><td class="l"><b>ΔH = q<sub>p</sub></b></td><td class="l">the w terms cancel. What is left is the heat at constant pressure</td></tr>
-  </table></div>
+  <div class="steps2"><b class="lab">The derivation, line by line</b><ol>
+    <li><span class="m">H = E + PV</span><span class="y">This is the definition of enthalpy.</span></li>
+    <li><span class="m">ΔH = ΔE + Δ(PV)</span><span class="y">Take the change of each side.</span></li>
+    <li><span class="m">Δ(PV) = P<sub>f</sub>V<sub>f</sub> − P<sub>i</sub>V<sub>i</sub></span><br><span class="m">= P(V<sub>f</sub> − V<sub>i</sub>) = PΔV</span><span class="y">Constant pressure means P<sub>f</sub> = P<sub>i</sub> = P, so P factors out. On her slide this step reads "ΔPV = 0": the part that contains a change in P vanishes, and PΔV is what is left.</span></li>
+    <li><span class="m">ΔH = ΔE + PΔV</span><span class="y">Put line 3 into line 2.</span></li>
+    <li><span class="m">ΔE = q + w</span> and <span class="m">w = −PΔV</span><span class="y">The first law, and the only work is PV work.</span></li>
+    <li><span class="m">ΔH = (q + w) + PΔV = q + w − w</span><span class="y">PΔV is the same thing as −w.</span></li>
+    <li><b><span class="m">ΔH = q<sub>p</sub></span></b><span class="y">The w terms cancel. What is left is the heat at constant pressure.</span></li></ol></div>
 
   <div class="fig" id="f-deriv"><img src="img/9c-deriv.jpg" alt="Her slide: delta H equals delta E plus delta of PV equals delta E plus delta P V plus P delta V. If the pressure is constant then delta P V equals 0. Delta H equals delta E plus 0 plus P delta V. By definition delta E equals q plus w and w equals minus P delta V. Delta H equals q plus w minus w equals q sub P"><div class="cap">Her version of the same derivation. Red is the first law, blue is the PV work. The work appears twice with opposite signs and cancels.</div></div>
 
@@ -922,16 +920,16 @@
   <h2 id="thermo-eq">5 · Thermochemical equations</h2>
 
   <div class="pset cold"><div class="psh"><b>Before you read: one cold attempt</b><span>Try it on paper first. Then read on either way.</span></div>
-    <article class="p" id="9c-37" data-ans="137.7" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · reverse and scale" data-src="new">
+    <article class="p" id="9c-37" data-ans="138|137.7" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · reverse and scale" data-src="new">
       <div class="pq"><p>Given: N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g), ΔH = −91.8 kJ. What is ΔH for the reaction below? Give the sign.</p>
         <div class="eq">3 NH<sub>3</sub>(g) → <span class="fr"><span>3</span><span>2</span></span> N<sub>2</sub>(g) + <span class="fr"><span>9</span><span>2</span></span> H<sub>2</sub>(g)</div></div>
       <details class="hint"><summary>Hint</summary><div>Two things were done to the given equation. Compare where NH<sub>3</sub> sits, and compare its coefficient.</div></details>
       <div class="sol">
         <ol class="wk"><li>Direction: NH<sub>3</sub> is a product in the given equation and a reactant in the target. The target runs backwards, so the sign flips: +91.8 kJ for 2 NH<sub>3</sub> → N<sub>2</sub> + 3 H<sub>2</sub>.<span class="y">Going back up the hill costs exactly what coming down released.</span></li>
         <li>Amount: the target has 3 NH<sub>3</sub> where the reversed equation has 2. Factor = 3/2. Check the others: 1 × 3/2 = 3/2 N<sub>2</sub> and 3 × 3/2 = 9/2 H<sub>2</sub>. It matches.</li>
-        <li>ΔH = (3/2)(+91.8 kJ) = +137.7 kJ.<span class="y">One and a half times as much reaction needs one and a half times the heat.</span></li></ol>
-        <div class="eq">ΔH = −<span class="fr"><span>3</span><span>2</span></span>(−91.8 kJ) = +137.7 kJ</div>
-        <span class="ans">Answer: ΔH = +137.7 kJ</span><span class="chk">Check: making ammonia is exothermic, so breaking it up must be endothermic: positive.</span>
+        <li>ΔH = (3/2)(+91.8 kJ) = +137.7 kJ → +138 kJ.<span class="y">One and a half times as much reaction needs one and a half times the heat.</span></li></ol>
+        <div class="eq">ΔH = −<span class="fr"><span>3</span><span>2</span></span>(−91.8 kJ) = +138 kJ</div>
+        <span class="ans">Answer: ΔH = +138 kJ</span><span class="chk">Check: making ammonia is exothermic, so breaking it up must be endothermic: positive. The 3/2 is exact, so 91.8 kJ sets three sig figs: 137.7 rounds to 138.</span>
       </div>
     </article>
   </div>
@@ -1002,10 +1000,10 @@
         <span class="ans">Answer: (a) −838 kJ/mol Al; (b) −1676 kJ/mol Al<sub>2</sub>O<sub>3</sub>; (c) −1117 kJ/mol O<sub>2</sub></span><span class="chk">Check: the same reaction gives three different "per mole" numbers. So "kJ/mol" means nothing until you say per mole of what. (The −1676 is the value for Al<sub>2</sub>O<sub>3</sub> in her Table 6.1 on page 9D.)</span></div></div>
 
     <div class="type"><b>Write the thermochemical equation from a description or from data</b><span>Spot it: a sentence like "when … mol of X reacts, … kJ of heat is released", and "write the thermochemical equation".</span>
-      <div class="ex"><span class="q"><span class="v">Worked example</span>When 0.250 mol of methane gas, CH<sub>4</sub>, burns in oxygen at constant pressure to give carbon dioxide gas and liquid water, 222.7 kJ of heat is released. Write the thermochemical equation for the combustion of 1 mol of methane.</span>
+      <div class="ex"><span class="q"><span class="v">Worked example</span>When 0.2500 mol of methane gas, CH<sub>4</sub>, burns in oxygen at constant pressure to give carbon dioxide gas and liquid water, 222.7 kJ of heat is released. Write the thermochemical equation for the combustion of 1 mol of methane.</span>
         <ol class="wk"><li>Balance the equation with states: CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l).<span class="y">C: 1 and 1. H: 4 and 4. O: 4 and 2 + 2.</span></li>
         <li>Heat released at constant pressure: q<sub>p</sub> = ΔH = −222.7 kJ for 0.250 mol CH<sub>4</sub>.<span class="y">Released, so negative.</span></li>
-        <li>The equation shows 1 mol CH<sub>4</sub>. Scale: (−222.7 kJ) × (1 mol / 0.250 mol) = −890.8 kJ.<span class="y">Four times the amount, four times the heat.</span></li>
+        <li>The equation shows 1 mol CH<sub>4</sub>. Scale: (−222.7 kJ) × (1 mol / 0.2500 mol) = −890.8 kJ.<span class="y">Four times the amount, four times the heat.</span></li>
         <li>Write them together on one line.</li></ol>
         <div class="eq">CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l) &nbsp;&nbsp; ΔH = −890.8 kJ</div>
         <span class="ans">Answer: CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH = −890.8 kJ</span><span class="chk">Check: balanced, every state shown, sign negative for a combustion, and the kJ matches the 1 mol of CH<sub>4</sub> written.</span></div></div>
@@ -1104,15 +1102,15 @@
         <span class="ans">Key words to have: ΔH is for the amounts as written, extensive, state function, H<sub>final</sub> − H<sub>initial</sub>, conservation of energy.</span></div>
     </article>
 
-    <article class="p" id="9c-45" data-ans="1144" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · her base equation" data-src="new">
+    <article class="p" id="9c-45" data-ans="1140|1144" data-unit="kJ" data-tol="1" data-topic="thermochemical equations · her base equation" data-src="new">
       <div class="pq"><p>Your teacher's base equation is H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l), ΔH = −286 kJ. What is ΔH for 4 H<sub>2</sub>O(l) → 4 H<sub>2</sub>(g) + 2 O<sub>2</sub>(g), in kJ? Give the sign.</p></div>
       <details class="hint"><summary>Hint</summary><div>Her slide does the × 2 and the reverse separately. This one needs a reverse and a × 4 together.</div></details>
       <div class="sol">
         <ol class="wk"><li>Direction: H<sub>2</sub>O moved from product to reactant. Reversed: sign flips.</li>
         <li>Factor: 4 H<sub>2</sub>O against 1, so × 4. Check: ½ O<sub>2</sub> × 4 = 2 O<sub>2</sub>.</li>
-        <li>ΔH = −4(−286 kJ) = +1144 kJ.</li></ol>
-        <div class="eq">ΔH = −4 × (−286 kJ) = +1144 kJ</div>
-        <span class="ans">Answer: ΔH = +1144 kJ</span><span class="chk">Check: splitting water needs energy put in (positive), and 4 mol needs 4 × 286 kJ.</span>
+        <li>ΔH = −4(−286 kJ) = +1144 kJ → +1.14 × 10<sup>3</sup> kJ.<span class="y">The 4 is exact, so 286 kJ sets three sig figs.</span></li></ol>
+        <div class="eq">ΔH = −4 × (−286 kJ) = +1.14 × 10<sup>3</sup> kJ</div>
+        <span class="ans">Answer: ΔH = +1.14 × 10<sup>3</sup> kJ (1144 kJ before rounding)</span><span class="chk">Check: splitting water needs energy put in (positive), and 4 mol needs 4 × 286 kJ.</span>
       </div>
     </article>
   </div>
@@ -1186,7 +1184,7 @@
       <div class="ex"><span class="q"><span class="v">Worked example</span>Methanol burns according to 2 CH<sub>3</sub>OH(l) + 3 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(l), ΔH = −1452 kJ. How much heat is released when 25.0 g of methanol burns in excess oxygen? (Molar mass CH<sub>3</sub>OH = 32.04 g/mol.)</span>
         <ol class="wk"><li>Grams to moles: 25.0 g × (1 mol / 32.04 g) = 0.7803 mol CH<sub>3</sub>OH.</li>
         <li>Factor: −1452 kJ / 2 mol CH<sub>3</sub>OH.<span class="y">The coefficient of methanol is 2.</span></li>
-        <li>0.7803 mol × (−1452 kJ / 2 mol) = −566.5 kJ → −566 kJ.</li></ol>
+        <li>0.7803 mol × (−1452 kJ / 2 mol) = −566.48 kJ → −566 kJ.</li></ol>
         <div class="eq">25.0 <span class="x">g</span> × <span class="fr"><span>1 <span class="x">mol</span></span><span>32.04 <span class="x">g</span></span></span> × <span class="fr"><span>−1452 kJ</span><span>2 <span class="x">mol</span></span></span> = −566 kJ</div>
         <span class="ans">Answer: 566 kJ released</span><span class="chk">Check: 25 g is about 0.78 mol, and each mole gives 726 kJ. 0.78 × 726 ≈ 570.</span></div></div>
 

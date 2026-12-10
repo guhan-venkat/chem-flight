@@ -304,6 +304,6 @@ html,body{overflow-x:hidden;max-width:100%}
 .ex .q,.pq p,.sol p{overflow-wrap:anywhere}
 .tw,.eq{max-width:100%}
 /* mixed sets and mock exams: the topic label would give away the method, so it shows only after the solution */
-body[data-mixed] article.p:not(.revealed) .ph .tp{visibility:hidden}
+body[data-mixed] article.p:not(.revealed) .ph .tp{display:none}
 .pts{font-family:var(--f-math);font-size:12px;border:1px solid var(--rule);border-radius:999px;padding:1px 8px;color:var(--muted)}
 .topbar button[data-back]{font-weight:700}

@@ -15,7 +15,7 @@
   const idx = PAGES.findIndex(p => p[0] === here), prev = PAGES[idx - 1], next = PAGES[idx + 1];
   const bar = h("div", "topbar");
   bar.innerHTML = '<button type="button" data-back title="Back">←</button><a href="index.html">Home</a>' + (prev ? '<a href="' + prev[0] + '" title="' + prev[1] + '">◀</a>' : "") +
-    '<span class="ttl">' + (idx >= 0 ? PAGES[idx][1] : document.title) + '</span>' + (next ? '<a href="' + next[0] + '" title="' + next[1] + '">▶</a>' : "") +
+    '<span class="ttl">' + (idx >= 0 ? PAGES[idx][1] : document.title).split(" · ")[0].replace(/^Mixed set /, "Mix ").replace(/^Mock final /, "Mock ").replace("Chapter 9 mixed set", "9 mix").replace("Flight 2", "Restart").replace("Data sheet", "Data").replace("My misses", "Misses").replace("Start here", "Start") + '</span>' + (next ? '<a href="' + next[0] + '" title="' + next[1] + '">▶</a>' : "") +
     '<button class="tool" data-t="pt" type="button">Table</button><button class="tool" data-t="data" type="button">Data</button><button class="tool" data-t="calc" type="button">Calc</button>';
   document.body.prepend(bar);
   bar.querySelector("[data-back]").onclick = () => { if (history.length > 1) history.back(); else location.href = "index.html"; };
