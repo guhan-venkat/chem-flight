@@ -1,0 +1,512 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>9B · Calorimetry · all practice</title><link rel="stylesheet" href="deck.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-deck="9b-more" data-page="9b" data-title="9B · Calorimetry · all practice" data-min="198" data-auto="1">
+<main class="deck">
+<section class="sec" data-title="Start">
+<div class="card" data-k="flash"><div class="fq">What does each letter in q = mcΔT mean, and what exactly is ΔT?</div><div class="fa"><div><span>q is heat in J. m is the mass in g of the thing whose temperature changes. c is its specific heat in J/g·°C. ΔT = T<sub>final</sub> − T<sub>initial</sub> of that same thing, in that order, so it is negative when the thing cools.</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">What is the difference between c and C?</div><div class="fa"><div><span>Lowercase c is specific heat: joules to warm 1 g by 1 °C (J/g·°C). Capital C is heat capacity: joules to warm the whole object by 1 °C (J/°C). C = m × c, and q = CΔT.</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">What does the sign of q tell you?</div><div class="fa"><div><span>q &gt; 0: that thing absorbed heat (endothermic from its point of view). q &lt; 0: that thing gave off heat (exothermic from its point of view).</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">Sig figs: what is the rule for a subtraction, and for a multiplication?</div><div class="fa"><div><span>Subtraction or addition: keep the fewest decimal places. Multiplication or division: keep the fewest significant figures.</span></div></div></div>
+</section>
+<section class="sec" data-title="Before you read: one cold attempt">
+<div class="card" data-k="q" data-id="9b-01" data-ans="-2040" data-unit="J" data-tol="2" data-topic="principle · q of reaction from the solution" data-src="new"><div class="pq"><p>A reaction runs in 75.0 g of solution inside an insulated foam cup. The thermometer in the solution goes from 21.00 °C to 27.50 °C. What is q for the <b>reaction</b>, in J, with its sign?</p></div>
+      <div class="given"><b>Look-up data:</b> specific heat of the solution = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>The thermometer is in the solution, not in the reaction. First find q for the solution. Then ask where that heat came from.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT<sub>soln</sub> = 27.50 − 21.00 = +6.50 °C.<span class="y">Final minus initial. Two decimal places survive the subtraction, so ΔT has 3 sig figs.</span></li>
+        <li>q<sub>soln</sub> = (75.0 g)(4.184 J/g·°C)(+6.50 °C) = +2039.7 J.<span class="y">The solution warmed, so it gained heat and its q is positive.</span></li>
+        <li>q<sub>rxn</sub> = −q<sub>soln</sub> = −2039.7 J → −2040 J (3 sig figs).<span class="y">The cup is insulated, so the only place the solution's 2040 J could have come from is the reaction. The reaction lost exactly what the solution gained.</span></li></ol>
+        <div class="eq">q<sub>rxn</sub> = −m<sub>soln</sub>c<sub>soln</sub>ΔT<sub>soln</sub> = −(75.0 g)(4.184 J/g·°C)(6.50 °C) = −2.04 × 10<sup>3</sup> J</div>
+        <span class="ans">Answer: q<sub>rxn</sub> = −2040 J (−2.04 × 10<sup>3</sup> J)</span><span class="chk">Check: the temperature went up, so the reaction released heat, so its q must be negative. If you answered +2040 J you found q for the solution, which is the most common calorimetry error on record.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Now you: the principle">
+<div class="card" data-k="q" data-id="9b-02" data-ans="B" data-topic="principle · signs of q_soln and q_rxn" data-src="new"><div class="pq"><p>A salt dissolves in water inside a coffee-cup calorimeter and the temperature reading falls. Which statement is correct?</p>
+        <ol class="choices" type="A"><li>q<sub>soln</sub> &gt; 0 and q<sub>rxn</sub> &lt; 0</li><li>q<sub>soln</sub> &lt; 0 and q<sub>rxn</sub> &gt; 0</li><li>q<sub>soln</sub> &lt; 0 and q<sub>rxn</sub> &lt; 0</li><li>q<sub>soln</sub> &gt; 0 and q<sub>rxn</sub> &gt; 0</li></ol></div>
+      <div class="sol"><p>The thermometer is in the solution. It fell, so the solution lost heat: q<sub>soln</sub> &lt; 0. The cup is insulated, so that heat went into the dissolving process: q<sub>rxn</sub> &gt; 0 (endothermic). C and D are impossible in any insulated container, because both parts cannot lose or both gain.</p><span class="ans">Answer: B</span></div></div>
+<div class="card" data-k="q" data-id="9b-03" data-ans="1660" data-unit="J" data-tol="2" data-topic="principle · q of one part from the other" data-src="new"><div class="pq"><p>A metal bar straight from a freezer is placed in 150.0 g of water in an insulated cup. The water cools from 24.80 °C to 22.15 °C. What is q for the <b>bar</b>, in J, with its sign?</p></div>
+      <div class="given"><b>Look-up data:</b> c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>You have everything for the water and almost nothing for the bar. Find q<sub>W</sub> first, with its sign, then use the conservation line.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT<sub>W</sub> = 22.15 − 24.80 = −2.65 °C.<span class="y">Final minus initial. The water cooled, so ΔT is negative. Two decimal places, 3 sig figs.</span></li>
+        <li>q<sub>W</sub> = (150.0 g)(4.184 J/g·°C)(−2.65 °C) = −1663.1 J.<span class="y">Negative: the water lost heat.</span></li>
+        <li>q<sub>bar</sub> = −q<sub>W</sub> = +1663.1 J → +1660 J.<span class="y">The cold bar is the only thing inside that could have taken the water's heat.</span></li></ol>
+        <span class="ans">Answer: q<sub>bar</sub> = +1660 J (+1.66 × 10<sup>3</sup> J)</span><span class="chk">Check: the bar started colder than the water, so it must gain heat: positive. 3 sig figs, limited by ΔT = 2.65.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-04" data-ans="-11.0" data-unit="kJ" data-tol="2" data-topic="principle · three parts, one given as C" data-src="new"><div class="pq"><p>A hot rock is lowered into water held in a glass beaker inside an insulated box. The water gains 9.62 kJ. The beaker has a heat capacity of 215 J/°C and warms by 6.40 °C along with the water. What is q for the <b>rock</b>, in kJ, with its sign?</p></div>
+      <details class="hint"><summary>Hint 1</summary><div>Three things inside: rock, water, beaker. Their q values add to zero.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The beaker's heat capacity is a capital C (J/°C), so its heat is q = CΔT with no mass. Watch J against kJ before you add.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>beaker</sub> = CΔT = (215 J/°C)(6.40 °C) = 1376 J = 1.376 kJ.<span class="y">A heat capacity in J/°C already includes the mass of the object, so you only multiply by ΔT (9A).</span></li>
+        <li>q<sub>rock</sub> + q<sub>water</sub> + q<sub>beaker</sub> = 0, so q<sub>rock</sub> = −(q<sub>water</sub> + q<sub>beaker</sub>).<span class="y">The rock is the only heat source. Both the water and the glass warmed, so both took some of its heat.</span></li>
+        <li>q<sub>rock</sub> = −(9.62 kJ + 1.376 kJ) = −10.996 kJ → −11.00 kJ.<span class="y">Same unit before adding. Addition keeps decimal places: both terms are good to the hundredths, so the sum is too.</span></li></ol>
+        <div class="eq">q<sub>rock</sub> = −(q<sub>water</sub> + C<sub>beaker</sub>ΔT) = −(9.62 kJ + 1.38 kJ) = −11.00 kJ</div>
+        <span class="ans">Answer: q<sub>rock</sub> = −11.00 kJ</span><span class="chk">Check: negative, because the rock cooled. If you got −9.62 kJ you forgot that the glass warmed up too. That same mistake, forgetting the hardware, is the main trap of the bomb calorimeter in section 6.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-05" data-topic="principle · explain the minus sign" data-src="new"><div class="pq"><p>Explain in two or three sentences why q<sub>rxn</sub> = −q<sub>soln</sub> in a coffee-cup calorimeter. Use the words <i>system</i>, <i>surroundings</i>, <i>insulated</i> and <i>conserved</i>.</p></div>
+      <div class="sol"><p>A full-credit answer says: (1) The reaction is the system and the solution is the surroundings. (2) The calorimeter is insulated, so no heat enters or leaves it, and because energy is conserved, any heat the system releases must be absorbed by the surroundings (and the reverse). (3) Each q is written from its own point of view, so the two are equal in size and opposite in sign.</p><span class="ans">Key words to have: system = reaction, surroundings = solution, insulated so no heat crosses, energy conserved, equal size and opposite sign.</span></div></div>
+<div class="card" data-k="q" data-id="9b-06" data-topic="principle · heat leak, endothermic case" data-src="new"><div class="pq"><p>A salt that dissolves endothermically is stirred into water in a thin glass beaker with no insulation, in a warm room. The student calculates q<sub>rxn</sub> from the temperature drop of the solution. Is the calculated q<sub>rxn</sub> too large, too small or correct in size? Explain with the direction of the leak.</p></div>
+      <details class="hint"><summary>Hint</summary><div>Once the solution is colder than the room, which way does heat flow through the glass?</div></details>
+      <div class="sol"><p>Too small in size. The dissolving pulls heat out of the solution and the solution cools. Once it is colder than the room, heat leaks <b>in</b> from the room through the glass. That leak warms the solution back up a little, so the measured temperature drop is smaller than it should be. The student's q<sub>rxn</sub> = −m<sub>soln</sub>c<sub>soln</sub>ΔT<sub>soln</sub> uses that smaller ΔT and comes out less positive than the true value.</p>
+        <p>In symbols the true line is q<sub>rxn</sub> + q<sub>soln</sub> + q<sub>room</sub> = 0. The process took heat from both the solution and the room, but only the solution's share was counted.</p>
+        <span class="ans">Answer: too small in size. A leak always shrinks the measured ΔT, whichever direction the process runs.</span></div></div>
+<div class="card" data-k="q" data-id="9b-07" data-ans="-5.93" data-unit="°C" data-tol="2" data-topic="principle · ΔT of solution from q of reaction" data-src="new"><div class="pq"><p>An endothermic reaction absorbs 3.10 kJ from 125.0 g of solution in an insulated cup. By how many degrees does the solution's temperature change? Give ΔT<sub>soln</sub> with its sign.</p></div>
+      <div class="given"><b>Look-up data:</b> c(solution) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Write q<sub>rxn</sub> with its sign first. Then q<sub>soln</sub> is the opposite. Convert kJ to J before dividing by J/g·°C.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>rxn</sub> = +3.10 kJ = +3100 J.<span class="y">"Absorbs" means the reaction's q is positive. J so the units match c.</span></li>
+        <li>q<sub>soln</sub> = −q<sub>rxn</sub> = −3100 J.<span class="y">The heat the reaction absorbed came out of the solution.</span></li>
+        <li>ΔT<sub>soln</sub> = q<sub>soln</sub> / (m c) = (−3100 J) / [(125.0 g)(4.184 J/g·°C)] = −5.927 °C → −5.93 °C.<span class="y">Rearranged q = mcΔT. 3 sig figs from 3.10 kJ.</span></li></ol>
+        <span class="ans">Answer: ΔT<sub>soln</sub> = −5.93 °C</span><span class="chk">Check: endothermic reaction, so the solution must get colder. A positive ΔT here would mean the solution warmed while losing heat.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Before you read: one cold attempt">
+<div class="card" data-k="q" data-id="9b-08" data-ans="28.2" data-unit="°C" data-tol="2" data-topic="hot metal · find the final temperature" data-src="new"><div class="pq"><p>A 55.0 g piece of aluminum at 98.6 °C is dropped into 120.0 g of water at 21.3 °C in a coffee-cup calorimeter. Assuming all heat transfer is between the aluminum and the water, what is the final temperature?</p></div>
+      <div class="given"><b>Look-up data:</b> c(Al) = 0.897 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Both end at the same final temperature T<sub>f</sub>. Write −m<sub>M</sub>c<sub>M</sub>(T<sub>f</sub> − 98.6) = m<sub>W</sub>c<sub>W</sub>(T<sub>f</sub> − 21.3).</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Multiply each m × c into one number first. Then distribute, get every T<sub>f</sub> term on one side, and divide.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>−q<sub>M</sub> = q<sub>W</sub>, so −m<sub>M</sub>c<sub>M</sub>(T<sub>f</sub> − 98.6) = m<sub>W</sub>c<sub>W</sub>(T<sub>f</sub> − 21.3).<span class="y">Heat lost by the metal equals heat gained by the water, and they share one final temperature.</span></li>
+        <li>m<sub>M</sub>c<sub>M</sub> = (55.0 g)(0.897 J/g·°C) = 49.335 J/°C. m<sub>W</sub>c<sub>W</sub> = (120.0 g)(4.184 J/g·°C) = 502.08 J/°C.<span class="y">Each product is that object's heat capacity. Doing these first leaves an equation with only T<sub>f</sub> in it.</span></li>
+        <li>−49.335(T<sub>f</sub> − 98.6) = 502.08(T<sub>f</sub> − 21.3)</li>
+        <li>−49.335 T<sub>f</sub> + 4864.43 = 502.08 T<sub>f</sub> − 10694.30<span class="y">Distribute. Minus times minus gives +4864.43 on the left.</span></li>
+        <li>4864.43 + 10694.30 = 502.08 T<sub>f</sub> + 49.335 T<sub>f</sub>, so 15558.73 = 551.415 T<sub>f</sub><span class="y">Move every T<sub>f</sub> term to one side and every plain number to the other.</span></li>
+        <li>T<sub>f</sub> = 15558.73 / 551.415 = 28.216 °C → 28.2 °C.</li></ol>
+        <span class="ans">Answer: T<sub>f</sub> = 28.2 °C</span><span class="chk">Check: 28.2 is between 21.3 and 98.6, and far closer to the water's start, because the water's heat capacity (502 J/°C) is about ten times the aluminum's (49 J/°C).</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Now you: hot metal in cool water">
+<div class="card" data-k="q" data-id="9b-09" data-ans="0.385" data-unit="J/g·°C" data-tol="2" data-topic="hot metal · find c and identify" data-src="new"><div class="pq"><p>A 62.5 g sample of an unknown metal is heated to 99.50 °C and placed in 100.0 g of water at 21.00 °C in a coffee-cup calorimeter. The final temperature is 25.27 °C. Calculate the specific heat of the metal and identify it from the table.</p></div>
+      <div class="given"><b>Look-up data:</b> c(water) = 4.184 J/g·°C. Her table of specific heats (J/g·°C): aluminum 0.897, silicon 0.712, iron 0.449, copper 0.385, lead 0.130, gold 0.129.</div>
+      <details class="hint"><summary>Hint</summary><div>The water side is fully known. Find q<sub>W</sub>, flip its sign for q<sub>M</sub>, then c<sub>M</sub> = q<sub>M</sub>/(m<sub>M</sub>ΔT<sub>M</sub>).</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT<sub>W</sub> = 25.27 − 21.00 = +4.27 °C. ΔT<sub>M</sub> = 25.27 − 99.50 = −74.23 °C.<span class="y">Shared final temperature, each object's own initial.</span></li>
+        <li>q<sub>W</sub> = (100.0 g)(4.184 J/g·°C)(4.27 °C) = 1786.6 J, so q<sub>M</sub> = −1786.6 J.</li>
+        <li>c<sub>M</sub> = (−1786.6 J) / [(62.5 g)(−74.23 °C)] = 0.38509 → 0.385 J/g·°C.<span class="y">3 sig figs from 62.5 g and from ΔT<sub>W</sub> = 4.27.</span></li>
+        <li>0.385 J/g·°C matches copper on her table.</li></ol>
+        <div class="eq">c<sub>M</sub> = <span class="fr"><span>−(100.0 g)(4.184 J/g·°C)(4.27 °C)</span><span>(62.5 g)(−74.23 °C)</span></span> = 0.385 J/g·°C</div>
+        <span class="ans">Answer: 0.385 J/g·°C, copper</span><span class="chk">Check: positive, and it lands exactly on a table value. If you had used the water's mass with the metal's ΔT you would get 0.241, which matches nothing.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-10" data-ans="41.2" data-unit="°C" data-tol="2" data-topic="cold metal in warm water · final temperature" data-src="new"><div class="pq"><p>A 150. g iron ball is taken from a freezer at −18.0 °C and dropped into 250. g of water at 45.0 °C in an insulated container. No ice forms. What is the final temperature?</p></div>
+      <div class="given"><b>Look-up data:</b> c(Fe) = 0.449 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>This time the metal gains heat and the water loses it. The safest line is the principle itself: q<sub>M</sub> + q<sub>W</sub> = 0. It works whichever one is hot.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>T<sub>f</sub> − (−18.0) = T<sub>f</sub> + 18.0.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>M</sub> + q<sub>W</sub> = 0: m<sub>M</sub>c<sub>M</sub>(T<sub>f</sub> − (−18.0)) + m<sub>W</sub>c<sub>W</sub>(T<sub>f</sub> − 45.0) = 0.<span class="y">Her −q<sub>M</sub> = q<sub>W</sub> is this same line rearranged. Writing it as a sum to zero means you never have to decide where the minus goes.</span></li>
+        <li>m<sub>M</sub>c<sub>M</sub> = (150. g)(0.449) = 67.35 J/°C. m<sub>W</sub>c<sub>W</sub> = (250. g)(4.184) = 1046.0 J/°C.</li>
+        <li>67.35(T<sub>f</sub> + 18.0) + 1046.0(T<sub>f</sub> − 45.0) = 0<span class="y">Subtracting a negative initial temperature gives a plus.</span></li>
+        <li>67.35 T<sub>f</sub> + 1212.3 + 1046.0 T<sub>f</sub> − 47070 = 0, so 1113.35 T<sub>f</sub> = 45857.7.</li>
+        <li>T<sub>f</sub> = 45857.7 / 1113.35 = 41.19 °C → 41.2 °C.</li></ol>
+        <span class="ans">Answer: T<sub>f</sub> = 41.2 °C</span><span class="chk">Check: between −18.0 and 45.0 and close to the water's 45.0. Plug back: q<sub>M</sub> = 67.35 × (41.19 + 18.0) = +3986 J, q<sub>W</sub> = 1046.0 × (41.19 − 45.0) = −3986 J.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-11" data-ans="376" data-unit="g" data-tol="2" data-topic="hot metal · find the mass of water" data-src="new"><div class="pq"><p>A 500. g iron skillet at 180. °C is plunged into a sink of water at 20.0 °C. What mass of water is needed so that the final temperature is 40.0 °C? Assume heat moves only between the skillet and the water.</p></div>
+      <div class="given"><b>Look-up data:</b> c(Fe) = 0.449 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>This time the metal side is the fully known one. Compute q<sub>M</sub> first.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT<sub>M</sub> = 40.0 − 180. = −140. °C. ΔT<sub>W</sub> = 40.0 − 20.0 = +20.0 °C.<span class="y">180. is known to the ones place, so ΔT<sub>M</sub> is too: 3 sig figs.</span></li>
+        <li>q<sub>M</sub> = (500. g)(0.449 J/g·°C)(−140. °C) = −31 430 J, so q<sub>W</sub> = +31 430 J.<span class="y">The metal side has no unknown, so it becomes the number.</span></li>
+        <li>m<sub>W</sub> = q<sub>W</sub> / (c<sub>W</sub>ΔT<sub>W</sub>) = (31 430 J) / [(4.184 J/g·°C)(20.0 °C)] = 375.6 g → 376 g.</li></ol>
+        <div class="eq">m<sub>W</sub> = <span class="fr"><span>−m<sub>M</sub>c<sub>M</sub>ΔT<sub>M</sub></span><span>c<sub>W</sub>ΔT<sub>W</sub></span></span> = <span class="fr"><span>−(500. g)(0.449 J/g·°C)(−140. °C)</span><span>(4.184 J/g·°C)(20.0 °C)</span></span> = 376 g</div>
+        <span class="ans">Answer: 376 g of water</span><span class="chk">Check: less water than skillet (376 g against 500 g) cools the iron by 140 °C while warming only 20 °C. That is water's large specific heat at work.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-12" data-ans="368" data-unit="°C" data-tol="1" data-topic="hot metal · find the metal's starting temperature" data-src="new"><div class="pq"><p>A 12.4 g gold ring is heated in a flame and dropped into 20.0 g of water at 21.00 °C in a foam cup. The water's temperature rises to 27.50 °C. How hot was the ring when it left the flame?</p></div>
+      <div class="given"><b>Look-up data:</b> c(Au) = 0.129 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Find q<sub>W</sub>, then the ring's ΔT, then use ΔT<sub>M</sub> = T<sub>f</sub> − T<sub>i,M</sub>.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT<sub>W</sub> = 27.50 − 21.00 = +6.50 °C. q<sub>W</sub> = (20.0 g)(4.184 J/g·°C)(6.50 °C) = 543.92 J, so q<sub>M</sub> = −543.92 J.</li>
+        <li>ΔT<sub>M</sub> = (−543.92 J) / [(12.4 g)(0.129 J/g·°C)] = −340.04 °C.<span class="y">Negative: the ring cooled. 3 sig figs, so it is good to the ones place.</span></li>
+        <li>T<sub>i,M</sub> = T<sub>f</sub> − ΔT<sub>M</sub> = 27.50 − (−340.04) = 367.54 °C → 368 °C.<span class="y">The sum is good to the ones place, because ΔT<sub>M</sub> is.</span></li></ol>
+        <span class="ans">Answer: about 368 °C</span><span class="chk">Check: far hotter than the final 27.50 °C. A tiny ring with a tiny specific heat needs a huge temperature drop to warm 20 g of water by 6.5 °C.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-13" data-ans="84.3" data-unit="°C" data-tol="0.3"data-topic="cold metal in hot liquid · volume given" data-src="new"><div class="pq"><p>A 30.0 g silver spoon at 5.0 °C is placed in 180. mL of tea at 85.0 °C in an insulated mug. Treat the tea as water with a density of 1.00 g/mL. What is the final temperature?</p></div>
+      <div class="given"><b>Look-up data:</b> c(Ag) = 0.235 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>mL → g first. Then q<sub>M</sub> + q<sub>W</sub> = 0 with T<sub>f</sub> on both terms.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>W</sub> = 180. mL × 1.00 g/mL = 180. g.<span class="y">mcΔT needs a mass.</span></li>
+        <li>m<sub>M</sub>c<sub>M</sub> = (30.0)(0.235) = 7.05 J/°C. m<sub>W</sub>c<sub>W</sub> = (180.)(4.184) = 753.12 J/°C.</li>
+        <li>7.05(T<sub>f</sub> − 5.0) + 753.12(T<sub>f</sub> − 85.0) = 0<span class="y">q<sub>M</sub> + q<sub>W</sub> = 0.</span></li>
+        <li>7.05 T<sub>f</sub> − 35.25 + 753.12 T<sub>f</sub> − 64015.2 = 0, so 760.17 T<sub>f</sub> = 64050.45.</li>
+        <li>T<sub>f</sub> = 84.258 °C → 84.3 °C.</li></ol>
+        <span class="ans">Answer: T<sub>f</sub> = 84.3 °C</span><span class="chk">Check: the tea drops by less than 1 °C. The spoon's heat capacity (7 J/°C) is about one hundredth of the tea's (753 J/°C), so the spoon ends up at the tea's temperature and the tea barely notices.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-14" data-ans="B" data-topic="hot metal · where T_f lands" data-src="new"><div class="pq"><p>Equal masses of copper at 90 °C and water at 10 °C are put together in an insulated container. c(Cu) = 0.385 J/g·°C and c(water) = 4.184 J/g·°C. The final temperature is</p>
+        <ol class="choices" type="A"><li>exactly 50 °C</li><li>below 50 °C</li><li>above 50 °C</li><li>impossible to say without the masses</li></ol></div>
+      <div class="sol"><p>The sizes of q are equal and the masses are equal, so c<sub>Cu</sub>|ΔT<sub>Cu</sub>| = c<sub>W</sub>|ΔT<sub>W</sub>|. Water's c is about 11 times copper's, so water's temperature change is about 11 times smaller. The final temperature stays near the water's 10 °C. The weighted average gives (0.385 × 90 + 4.184 × 10)/(0.385 + 4.184) = 16.7 °C. The masses cancel because they are equal, so D is wrong.</p><span class="ans">Answer: B</span></div></div>
+<div class="card" data-k="q" data-id="9b-15" data-topic="hot metal · find the error in a student's work" data-src="new"><div class="pq"><p>A student solves her 19.6 g metal problem (metal at 61.67 °C into 26.70 g of water, water goes 25.00 → 30.00 °C) like this:</p>
+        <div class="eq">−(19.6)(c)(61.67 − 30.00) = (26.70)(4.184)(30.00 − 25.00)<br>−620.7 c = 558.6 &nbsp; so &nbsp; c = −0.900 J/g·°C</div>
+        <p>(a) How do you know the answer is wrong without redoing it? (b) Find the exact error. (c) The student "fixes" it by just erasing the minus sign on the answer. Why is that not a real fix?</p></div>
+      <div class="sol"><p>(a) A specific heat is the joules needed to warm one gram by one degree. It cannot be negative.</p>
+        <p>(b) The metal's ΔT is written initial minus final: 61.67 − 30.00 = +31.67. It must be final minus initial: 30.00 − 61.67 = −31.67 °C. With the correct ΔT the left side is −(19.6)(c)(−31.67) = +620.7 c, and c = 558.6/620.7 = +0.900 J/g·°C.</p>
+        <p>(c) Erasing the sign gives the right number here by luck, but the work shown still claims a positive ΔT for an object that cooled, and a free-response grader marks the setup. In a problem where the unknown is T<sub>f</sub> or T<sub>i</sub>, a backwards ΔT does not just flip the sign of the answer: it gives a different, wrong number.</p>
+        <span class="ans">Key points: c cannot be negative; ΔT<sub>M</sub> = T<sub>f</sub> − T<sub>i</sub> = −31.67 °C; fix the setup, not the answer.</span></div></div>
+<div class="card" data-k="q" data-id="9b-16" data-ans="25.7" data-unit="°C" data-tol="1" data-topic="two metals in water · final temperature" data-src="new"><div class="pq"><p>A 25.0 g block of aluminum and a 25.0 g block of copper, both at 100.0 °C, are dropped together into 100.0 g of water at 20.00 °C in an insulated cup. What is the final temperature of everything?</p></div>
+      <div class="given"><b>Look-up data:</b> c(Al) = 0.897 J/g·°C; c(Cu) = 0.385 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Three things inside, so three q values that add to zero. All three finish at the same T<sub>f</sub>.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>Al</sub> + q<sub>Cu</sub> + q<sub>W</sub> = 0.<span class="y">The principle from section 1 does not care how many objects there are.</span></li>
+        <li>m c for each: Al (25.0)(0.897) = 22.425 J/°C. Cu (25.0)(0.385) = 9.625 J/°C. Water (100.0)(4.184) = 418.4 J/°C.</li>
+        <li>22.425(T<sub>f</sub> − 100.0) + 9.625(T<sub>f</sub> − 100.0) + 418.4(T<sub>f</sub> − 20.00) = 0</li>
+        <li>32.05 T<sub>f</sub> − 3205 + 418.4 T<sub>f</sub> − 8368 = 0, so 450.45 T<sub>f</sub> = 11 573.<span class="y">The two metals start at the same temperature, so their heat capacities can be added: 22.425 + 9.625 = 32.05 J/°C.</span></li>
+        <li>T<sub>f</sub> = 11 573 / 450.45 = 25.69 °C → 25.7 °C.</li></ol>
+        <span class="ans">Answer: T<sub>f</sub> = 25.7 °C</span><span class="chk">Check: between 20.00 and 100.0, near the water's start. The aluminum delivered more of the heat than the copper (22.4 against 9.6 J for every degree), although both blocks have the same mass and the same ΔT.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-17" data-ans="26.9" data-unit="°C" data-tol="1" data-topic="hot metal · mass from density first (Ch 1 link)" data-src="new"><div class="pq"><p>A cube of aluminum 2.50 cm on each edge is heated to 95.0 °C and dropped into 125 mL of water at 22.0 °C in a coffee-cup calorimeter. What is the final temperature?</p></div>
+      <div class="given"><b>Look-up data:</b> density of aluminum = 2.70 g/cm<sup>3</sup>; density of water = 1.00 g/mL; c(Al) = 0.897 J/g·°C; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>You need the cube's mass. Volume of a cube = edge<sup>3</sup>, then mass = density × volume (Chapter 1).</div></details>
+      <div class="sol">
+        <ol class="wk"><li>V = (2.50 cm)<sup>3</sup> = 15.625 cm<sup>3</sup>. m<sub>M</sub> = (15.625 cm<sup>3</sup>)(2.70 g/cm<sup>3</sup>) = 42.19 g.<span class="y">mcΔT needs grams of aluminum, and the problem only gives its size.</span></li>
+        <li>m<sub>W</sub> = 125 mL × 1.00 g/mL = 125 g.</li>
+        <li>m<sub>M</sub>c<sub>M</sub> = (42.19)(0.897) = 37.84 J/°C. m<sub>W</sub>c<sub>W</sub> = (125)(4.184) = 523.0 J/°C.</li>
+        <li>−37.84(T<sub>f</sub> − 95.0) = 523.0(T<sub>f</sub> − 22.0)</li>
+        <li>−37.84 T<sub>f</sub> + 3595.0 = 523.0 T<sub>f</sub> − 11 506, so 15 101 = 560.84 T<sub>f</sub>.</li>
+        <li>T<sub>f</sub> = 26.93 °C → 26.9 °C.</li></ol>
+        <span class="ans">Answer: T<sub>f</sub> = 26.9 °C</span><span class="chk">Check: between 22.0 and 95.0, close to the water's start. 3 sig figs throughout.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-18" data-topic="hot metal · heat versus temperature change, explain" data-src="new"><div class="pq"><p>In her 19.6 g problem the metal's temperature changes by 31.67 °C and the water's changes by only 5.00 °C. A classmate says: "So the metal lost about six times more heat than the water gained." Write a two or three sentence correction that uses the equation q = mcΔT.</p></div>
+      <div class="sol"><p>A full-credit answer says: (1) The heat lost by the metal and the heat gained by the water are the same size, 558.6 J, because the calorimeter is insulated and energy is conserved. (2) Temperature change is not heat. q = mcΔT, so the same q produces a large ΔT in an object with a small m × c and a small ΔT in an object with a large m × c. (3) Here the metal's heat capacity is (19.6 g)(0.900 J/g·°C) = 17.6 J/°C and the water's is (26.70 g)(4.184 J/g·°C) = 111.7 J/°C, about six times larger, which is exactly why the water's ΔT is about six times smaller.</p><span class="ans">Key points: equal sizes of q (conservation of energy); ΔT depends on m × c; the ratio of the ΔT values is the inverse of the ratio of the heat capacities.</span></div></div>
+</section>
+<section class="sec" data-title="Before you read: one cold attempt">
+<div class="card" data-k="q" data-id="9b-19" data-ans="-37.0" data-unit="kJ/mol" data-tol="2" data-topic="coffee cup · enthalpy of dissolution, exothermic" data-src="new"><div class="pq"><p>When 4.00 g of solid LiCl dissolves in 100.0 g of water in a coffee-cup calorimeter, the temperature rises from 21.50 °C to 29.52 °C. Calculate the enthalpy of dissolution of LiCl in kJ/mol, with its sign. Assume the solution has the specific heat of water.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass LiCl = 42.39 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The thing that changed temperature is the whole solution: the water and the LiCl dissolved in it.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>q<sub>soln</sub> first, then q<sub>rxn</sub> = −q<sub>soln</sub>, then divide by moles of LiCl.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = 100.0 g + 4.00 g = 104.0 g.<span class="y">The thermometer reads the whole liquid, and the dissolved LiCl is part of it.</span></li>
+        <li>ΔT<sub>soln</sub> = 29.52 − 21.50 = +8.02 °C.<span class="y">Two decimal places, 3 sig figs.</span></li>
+        <li>q<sub>soln</sub> = (104.0 g)(4.184 J/g·°C)(8.02 °C) = +3489.8 J.</li>
+        <li>q<sub>rxn</sub> = −q<sub>soln</sub> = −3489.8 J = −3.4898 kJ.<span class="y">The solution gained this heat, so the dissolving released it.</span></li>
+        <li>Moles of LiCl = 4.00 g ÷ 42.39 g/mol = 0.09436 mol.</li>
+        <li>ΔH = (−3.4898 kJ) / (0.09436 mol) = −36.98 → −37.0 kJ/mol.<span class="y">"Per mole" means divide the heat by the moles that dissolved. 3 sig figs from 4.00 g and ΔT.</span></li></ol>
+        <div class="eq">ΔH = <span class="fr"><span>−m<sub>soln</sub>c<sub>soln</sub>ΔT<sub>soln</sub></span><span>mol LiCl</span></span> = <span class="fr"><span>−(104.0 g)(4.184 J/g·°C)(8.02 °C)</span><span>0.09436 mol</span></span> × <span class="fr"><span>1 kJ</span><span>1000 J</span></span> = −37.0 kJ/mol</div>
+        <span class="ans">Answer: −37.0 kJ/mol</span><span class="chk">Check: the temperature rose, so dissolving LiCl is exothermic and the answer must be negative. With only the water's mass (100.0 g) you would get −35.6 kJ/mol, 4% too small in size.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Now you: reaction or dissolving in a cup">
+<div class="card" data-k="q" data-id="9b-20" data-ans="1480" data-unit="J" data-tol="2" data-topic="coffee cup · q_rxn in J, endothermic" data-src="new"><div class="pq"><p>When 5.35 g of solid NH<sub>4</sub>Cl dissolves in 75.0 g of water in a coffee-cup calorimeter, the temperature falls from 23.40 °C to 19.00 °C. Calculate q<sub>rxn</sub> in J, with its sign.</p></div>
+      <div class="given"><b>Look-up data:</b> c(solution) = 4.184 J/g·°C.</div>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = 75.0 g + 5.35 g = 80.35 g.<span class="y">Whole solution.</span></li>
+        <li>ΔT<sub>soln</sub> = 19.00 − 23.40 = −4.40 °C (3 sig figs).</li>
+        <li>q<sub>soln</sub> = (80.35 g)(4.184 J/g·°C)(−4.40 °C) = −1479.2 J.</li>
+        <li>q<sub>rxn</sub> = −q<sub>soln</sub> = +1479.2 J → +1480 J.</li></ol>
+        <span class="ans">Answer: q<sub>rxn</sub> = +1480 J (+1.48 × 10<sup>3</sup> J)</span><span class="chk">Check: temperature fell → endothermic → positive q<sub>rxn</sub>.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-21" data-ans="14.8" data-unit="kJ/mol" data-tol="2" data-topic="coffee cup · J to kJ/mol" data-src="new"><div class="pq"><p>Use your result from the NH<sub>4</sub>Cl problem above (5.35 g of NH<sub>4</sub>Cl, q<sub>rxn</sub> = +1479.2 J before rounding). What is the enthalpy of dissolution of NH<sub>4</sub>Cl in kJ/mol, with its sign?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NH<sub>4</sub>Cl = 53.49 g/mol.</div>
+      <div class="sol">
+        <ol class="wk"><li>Moles of NH<sub>4</sub>Cl = 5.35 g ÷ 53.49 g/mol = 0.10002 mol.</li>
+        <li>q<sub>rxn</sub> = +1479.2 J = +1.4792 kJ.</li>
+        <li>ΔH = (+1.4792 kJ) / (0.10002 mol) = +14.79 → +14.8 kJ/mol.<span class="y">The sign carries through the division unchanged.</span></li></ol>
+        <span class="ans">Answer: +14.8 kJ/mol</span><span class="chk">Check: positive, matching an endothermic process. The accepted value for NH<sub>4</sub>Cl is about +14.8 kJ/mol.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-22" data-ans="20.76" data-unit="°C" data-tol="1" data-topic="coffee cup · final T from heat absorbed" data-src="new"><div class="pq"><p>An endothermic reaction absorbs 2.35 kJ of heat from 150.0 g of solution that starts at 24.50 °C in a coffee-cup calorimeter. What is the final temperature of the solution?</p></div>
+      <div class="given"><b>Look-up data:</b> c(solution) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Her 1.506 kJ problem with the sign reversed. Which way does the temperature go when the reaction takes heat from the solution?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>rxn</sub> = +2.35 kJ = +2350 J, so q<sub>soln</sub> = −2350 J.<span class="y">"Absorbs" is positive for the reaction, and the solution is what it absorbed from.</span></li>
+        <li>ΔT<sub>soln</sub> = (−2350 J) / [(150.0 g)(4.184 J/g·°C)] = −3.744 °C.</li>
+        <li>T<sub>f</sub> = 24.50 + (−3.744) = 20.756 °C → 20.76 °C.<span class="y">ΔT has 3 sig figs (3.74, good to hundredths) and 24.50 is good to hundredths, so the sum is good to hundredths.</span></li></ol>
+        <span class="ans">Answer: 20.76 °C</span><span class="chk">Check: lower than 24.50, as it must be when heat is taken out of the solution. If you got 28.24 °C you added where you should have subtracted.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-23" data-ans="29.4" data-unit="°C" data-tol="1" data-topic="coffee cup · final T from kJ/mol, exothermic" data-src="new"><div class="pq"><p>The enthalpy of dissolution of KOH is −57.6 kJ/mol. If 8.00 g of solid KOH is dissolved in 200.0 g of water at 20.0 °C in a coffee-cup calorimeter, what is the final temperature of the solution?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass KOH = 56.11 g/mol; c(solution) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>grams → moles → q<sub>rxn</sub> (kJ, then J) → flip the sign for q<sub>soln</sub> → ΔT with the whole solution's mass → T<sub>f</sub>.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Moles of KOH = 8.00 g ÷ 56.11 g/mol = 0.14258 mol.</li>
+        <li>q<sub>rxn</sub> = (0.14258 mol)(−57.6 kJ/mol) = −8.2124 kJ = −8212.4 J.</li>
+        <li>q<sub>soln</sub> = +8212.4 J.<span class="y">The solution absorbs what the dissolving releases.</span></li>
+        <li>m<sub>soln</sub> = 200.0 g + 8.00 g = 208.0 g.</li>
+        <li>ΔT = (8212.4 J) / [(208.0 g)(4.184 J/g·°C)] = +9.437 °C.</li>
+        <li>T<sub>f</sub> = 20.0 + 9.437 = 29.44 °C → 29.4 °C.</li></ol>
+        <span class="ans">Answer: 29.4 °C</span><span class="chk">Check: exothermic → warmer than 20.0 °C. One decimal place, set by the 20.0 °C.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-24" data-ans="20.5" data-unit="g" data-tol="2" data-topic="coffee cup · grams of solute for a target heat" data-src="new"><div class="pq"><p>A hot pack must release 15.0 kJ of heat. It works by dissolving CaCl<sub>2</sub>, for which the enthalpy of dissolution is −81.3 kJ/mol. What mass of CaCl<sub>2</sub> is needed?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass CaCl<sub>2</sub> = 110.98 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>kJ/mol is a conversion factor between kJ and moles. Use it like a molar mass.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>"Release 15.0 kJ" means q<sub>rxn</sub> = −15.0 kJ.</li>
+        <li>Moles of CaCl<sub>2</sub> = (−15.0 kJ) × (1 mol / −81.3 kJ) = 0.18450 mol.<span class="y">−81.3 kJ are released for every 1 mol dissolved. The two minus signs cancel, which they must, since moles cannot be negative.</span></li>
+        <li>Mass = (0.18450 mol)(110.98 g/mol) = 20.48 g → 20.5 g.</li></ol>
+        <div class="eq">15.0 <span class="x">kJ</span> × <span class="fr"><span>1 <span class="x">mol</span> CaCl<sub>2</sub></span><span>81.3 <span class="x">kJ</span></span></span> × <span class="fr"><span>110.98 g</span><span>1 <span class="x">mol</span></span></span> = 20.5 g CaCl<sub>2</sub></div>
+        <span class="ans">Answer: 20.5 g of CaCl<sub>2</sub></span><span class="chk">Check: one mole (111 g) gives 81.3 kJ, so 15 kJ needs a bit under a fifth of a mole, about 20 g.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-25" data-ans="-217" data-unit="kJ/mol" data-tol="2" data-topic="coffee cup · metal reacts with a solution, limiting reactant (Ch 7 link)" data-src="new"><div class="pq"><p>0.500 g of zinc powder is stirred into 50.0 mL of 0.500 M CuSO<sub>4</sub> solution in a coffee-cup calorimeter: Zn(s) + CuSO<sub>4</sub>(aq) → ZnSO<sub>4</sub>(aq) + Cu(s). The temperature rises from 21.80 °C to 29.65 °C. Take the total mass of the mixture in the cup as 50.5 g and its specific heat as 4.184 J/g·°C. Calculate ΔH for the reaction in kJ per mole of Zn. Show that zinc is the limiting reactant.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Zn = 65.38 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Moles of each reactant first (M × L for the solution). The mole ratio is 1 : 1. The heat belongs to the moles of reaction that actually happened.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Moles of Zn = 0.500 g ÷ 65.38 g/mol = 0.0076476 mol. Moles of CuSO<sub>4</sub> = (0.0500 L)(0.500 mol/L) = 0.0250 mol.</li>
+        <li>The ratio is 1 : 1 and 0.00765 &lt; 0.0250, so Zn is limiting. 0.0076476 mol of reaction occurs.<span class="y">The reaction stops when the zinc is gone, so the heat measured came from 0.00765 mol of reaction.</span></li>
+        <li>ΔT = 29.65 − 21.80 = +7.85 °C. q<sub>soln</sub> = (50.5 g)(4.184 J/g·°C)(7.85 °C) = +1658.6 J.</li>
+        <li>q<sub>rxn</sub> = −1658.6 J = −1.6586 kJ.</li>
+        <li>ΔH = (−1.6586 kJ) / (0.0076476 mol) = −216.9 → −217 kJ/mol Zn.</li></ol>
+        <span class="ans">Answer: −217 kJ per mole of Zn</span><span class="chk">Check: temperature rose → negative. Dividing by the 0.0250 mol of CuSO<sub>4</sub> would give −66 kJ/mol, but most of that CuSO<sub>4</sub> never reacted.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-26" data-topic="coffee cup · find the error: mass of solution" data-src="new"><div class="pq"><p>For the LiCl experiment in this section's cold attempt (4.00 g of LiCl in 100.0 g of water, 21.50 → 29.52 °C), a student writes:</p>
+        <div class="eq">q = (4.00 g)(4.184 J/g·°C)(8.02 °C) = 134 J &nbsp; and &nbsp; ΔH = 0.134 kJ ÷ 0.09436 mol = 1.42 kJ/mol</div>
+        <p>Find every error. Then say how the size of the answer alone should have warned the student.</p></div>
+      <div class="sol"><p><b>Error 1, the mass.</b> The student used the mass of the solute, 4.00 g. The thing that changed temperature is the whole solution, 100.0 + 4.00 = 104.0 g. The correct q<sub>soln</sub> is (104.0)(4.184)(8.02) = 3490 J, 26 times larger.</p>
+        <p><b>Error 2, the sign.</b> The student never wrote q<sub>rxn</sub> = −q<sub>soln</sub>. The solution warmed, so the dissolving released heat and the molar enthalpy is negative: −37.0 kJ/mol.</p>
+        <p><b>The warning.</b> 134 J is the heat needed to warm 4 g of water by 8 °C. But about 104 g of liquid warmed by 8 °C in the cup, which obviously takes far more. Also, enthalpies of dissolving are typically tens of kJ/mol. An answer of 1.4 kJ/mol is suspiciously small.</p>
+        <span class="ans">Correct: m<sub>soln</sub> = 104.0 g, q<sub>rxn</sub> = −3490 J, ΔH = −37.0 kJ/mol.</span></div></div>
+<div class="card" data-k="q" data-id="9b-27" data-topic="coffee cup · explain the sign in words" data-src="new"><div class="pq"><p>An instant cold pack contains solid NH<sub>4</sub>NO<sub>3</sub> and a bag of water. When the bag breaks, the pack gets cold. A friend says: "If the reaction absorbs heat, the pack should get hot, because it now has more heat in it." Write a short correction (three or four sentences) using system, surroundings and the sign of q.</p></div>
+      <div class="sol"><p>A full-credit answer says: (1) The system is the dissolving NH<sub>4</sub>NO<sub>3</sub>. The surroundings are the water in the pack, and then your skin. (2) Dissolving is endothermic, q<sub>rxn</sub> &gt; 0: energy goes into separating the ions of the crystal. (3) That energy is taken from the thermal motion of the surrounding water molecules, so q<sub>soln</sub> &lt; 0 and the water's temperature falls. What you feel is the surroundings, which have lost energy. (4) The absorbed energy is not stored as "heat" that could feel hot. It is stored as potential energy of the separated ions. The temperature measures only the kinetic energy of the molecules, and that went down.</p><span class="ans">Key points: endothermic means the system gains and the surroundings lose; you feel the surroundings; the absorbed energy becomes potential energy, not a higher temperature.</span></div></div>
+<div class="card" data-k="q" data-id="9b-28" data-ans="-44.5" data-unit="kJ/mol" data-tol="2" data-topic="coffee cup · solution mass already given as a total" data-src="new"><div class="pq"><p>A student dissolves 10.0 g of NaOH in enough water to make 250.0 g of solution in a coffee-cup calorimeter. The temperature rises from 21.00 °C to 31.64 °C. Calculate the enthalpy of dissolution of NaOH in kJ/mol.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NaOH = 40.00 g/mol; c(solution) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Read the mass carefully. Is 250.0 g the water, or the solution?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = 250.0 g.<span class="y">"Enough water to make 250.0 g of solution" means 250.0 g is already the total. Adding the 10.0 g again would count the NaOH twice.</span></li>
+        <li>ΔT = 31.64 − 21.00 = +10.64 °C. q<sub>soln</sub> = (250.0 g)(4.184 J/g·°C)(10.64 °C) = +11 129 J.</li>
+        <li>q<sub>rxn</sub> = −11 129 J = −11.129 kJ.</li>
+        <li>Moles of NaOH = 10.0 g ÷ 40.00 g/mol = 0.250 mol.</li>
+        <li>ΔH = (−11.129 kJ) / (0.250 mol) = −44.52 → −44.5 kJ/mol.<span class="y">3 sig figs, limited by 10.0 g.</span></li></ol>
+        <span class="ans">Answer: −44.5 kJ/mol</span><span class="chk">Check: it agrees with the worked NaOH example (−44.4 kJ/mol), as it should: a molar enthalpy does not depend on how much you dissolve. If you used 260.0 g you got −46.3.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-29" data-ans="16" data-unit="kJ/mol" data-tol="4" data-topic="coffee cup · water in mL, ΔT with 2 sig figs" data-src="new"><div class="pq"><p>When 7.45 g of KCl dissolves in 150. mL of water (density 1.00 g/mL) in a coffee-cup calorimeter, the temperature drops from 22.6 °C to 20.2 °C. Calculate the enthalpy of dissolution of KCl in kJ/mol, with its sign, to the correct number of significant figures.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass KCl = 74.55 g/mol; c(solution) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>How many sig figs does 20.2 − 22.6 have?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>water</sub> = 150. mL × 1.00 g/mL = 150. g. m<sub>soln</sub> = 150. g + 7.45 g = 157.45 g.<span class="y">mL of water → g, then add the solute.</span></li>
+        <li>ΔT = 20.2 − 22.6 = −2.4 °C.<span class="y">One decimal place, so only 2 sig figs. The final answer can have no more than 2.</span></li>
+        <li>q<sub>soln</sub> = (157.45 g)(4.184 J/g·°C)(−2.4 °C) = −1581.0 J, so q<sub>rxn</sub> = +1581.0 J = +1.5810 kJ.</li>
+        <li>Moles of KCl = 7.45 g ÷ 74.55 g/mol = 0.09993 mol.</li>
+        <li>ΔH = (+1.5810 kJ) / (0.09993 mol) = +15.8 → +16 kJ/mol.</li></ol>
+        <span class="ans">Answer: +16 kJ/mol (2 sig figs)</span><span class="chk">Check: temperature fell → endothermic → positive. Reporting +15.8 claims a precision the thermometer did not give you: a 2.4 °C change read to ±0.1 °C is only good to about 4%.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Before you read: one cold attempt">
+<div class="card" data-k="q" data-id="9b-30" data-ans="-56.0" data-unit="kJ/mol" data-tol="2" data-topic="neutralization · limiting reactant, kJ per mol water" data-src="new"><div class="pq"><p>25.0 mL of 2.00 M HNO<sub>3</sub> is mixed with 50.0 mL of 1.50 M KOH in a coffee-cup calorimeter. Both solutions start at 22.50 °C and the mixture reaches 31.42 °C. Treat the mixture as water (density 1.00 g/mL, c = 4.184 J/g·°C) and assume no heat loss. Calculate ΔH in kJ per mole of water formed.</p>
+        <div class="eq">HNO<sub>3</sub>(aq) + KOH(aq) → KNO<sub>3</sub>(aq) + H<sub>2</sub>O(l)</div></div>
+      <details class="hint"><summary>Hint 1</summary><div>The whole mixture warmed, so m comes from the total volume, 75.0 mL.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>Moles of each reactant = M × L. They react 1 : 1. Which one runs out?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = (25.0 mL + 50.0 mL)(1.00 g/mL) = 75.0 g.<span class="y">Both solutions end up in one cup and all of it warms.</span></li>
+        <li>ΔT = 31.42 − 22.50 = +8.92 °C. q<sub>soln</sub> = (75.0 g)(4.184 J/g·°C)(8.92 °C) = +2799.1 J, so q<sub>rxn</sub> = −2799.1 J = −2.7991 kJ.</li>
+        <li>Moles HNO<sub>3</sub> = (0.0250 L)(2.00 mol/L) = 0.0500 mol. Moles KOH = (0.0500 L)(1.50 mol/L) = 0.0750 mol.<span class="y">mL must become L before multiplying by molarity.</span></li>
+        <li>1 : 1 ratio, so HNO<sub>3</sub> is limiting. Water formed = 0.0500 mol.<span class="y">Each H<sub>2</sub>O needs one H<sup>+</sup> and one OH<sup>−</sup>. Once the 0.0500 mol of acid is used up, the extra 0.0250 mol of KOH has nothing to react with.</span></li>
+        <li>ΔH = (−2.7991 kJ) / (0.0500 mol) = −55.98 → −56.0 kJ/mol.</li></ol>
+        <span class="ans">Answer: −56.0 kJ per mole of water formed</span><span class="chk">Check: negative because the mixture warmed. Strong acid plus strong base always comes out near −56 kJ per mole of water. Dividing by 0.0750 or by 0.125 mol gives −37 or −22, both wrong.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Now you: mixing two solutions">
+<div class="card" data-k="q" data-id="9b-31" data-ans="-2.80" data-unit="kJ" data-tol="2" data-topic="neutralization · heat of reaction in kJ" data-src="new"><div class="pq"><p>100.0 mL of 0.500 M HBr and 100.0 mL of 0.500 M KOH, both at 21.35 °C, are mixed in a coffee-cup calorimeter. The final temperature is 24.70 °C. Treat the mixture as water (density 1.00 g/mL, c = 4.184 J/g·°C). Calculate the heat of the reaction in kJ, with its sign.</p></div>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = (200.0 mL)(1.00 g/mL) = 200.0 g.</li>
+        <li>ΔT = 24.70 − 21.35 = +3.35 °C.</li>
+        <li>q<sub>soln</sub> = (200.0 g)(4.184 J/g·°C)(3.35 °C) = +2803.3 J.</li>
+        <li>q<sub>rxn</sub> = −2803.3 J → −2.80 kJ.</li></ol>
+        <span class="ans">Answer: q<sub>rxn</sub> = −2.80 kJ</span><span class="chk">Check: warmed → exothermic → negative. 3 sig figs from ΔT = 3.35.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-32" data-ans="-56.1" data-unit="kJ/mol" data-tol="2" data-topic="neutralization · kJ per mole of water" data-src="new"><div class="pq"><p>For the HBr + KOH experiment above (100.0 mL of 0.500 M HBr + 100.0 mL of 0.500 M KOH, q<sub>rxn</sub> = −2803.3 J before rounding), calculate ΔH in kJ per mole of water formed. HBr(aq) + KOH(aq) → KBr(aq) + H<sub>2</sub>O(l).</p></div>
+      <div class="sol">
+        <ol class="wk"><li>Moles HBr = (0.1000 L)(0.500 M) = 0.0500 mol. Moles KOH = 0.0500 mol.</li>
+        <li>1 : 1, neither in excess: 0.0500 mol of water forms.<span class="y">Not 0.100. The two reactants combine to make one set of products.</span></li>
+        <li>ΔH = (−2.8033 kJ) / (0.0500 mol) = −56.07 → −56.1 kJ/mol.</li></ol>
+        <span class="ans">Answer: −56.1 kJ per mole of water</span><span class="chk">Check: near −56. If you got −28.0 you added the moles of acid and base.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-33" data-ans="-56.0" data-unit="kJ/mol" data-tol="2" data-topic="neutralization · limiting reactant with different molarities" data-src="new"><div class="pq"><p>40.0 mL of 1.50 M HCl is mixed with 60.0 mL of 0.800 M NaOH in a coffee-cup calorimeter. Both start at 22.00 °C and the mixture reaches 28.42 °C. Density 1.00 g/mL, c = 4.184 J/g·°C. Find ΔH in kJ per mole of water formed.</p></div>
+      <details class="hint"><summary>Hint</summary><div>The larger volume is not automatically the one in excess. Compute M × L for each.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = (100.0 mL)(1.00 g/mL) = 100.0 g. ΔT = 28.42 − 22.00 = +6.42 °C.</li>
+        <li>q<sub>soln</sub> = (100.0)(4.184)(6.42) = +2686.1 J, so q<sub>rxn</sub> = −2.6861 kJ.</li>
+        <li>Moles HCl = (0.0400 L)(1.50 M) = 0.0600 mol. Moles NaOH = (0.0600 L)(0.800 M) = 0.0480 mol.</li>
+        <li>NaOH is limiting: 0.0480 mol of water forms.<span class="y">60.0 mL of the weaker solution holds fewer moles than 40.0 mL of the stronger one.</span></li>
+        <li>ΔH = (−2.6861 kJ) / (0.0480 mol) = −55.96 → −56.0 kJ/mol.</li></ol>
+        <span class="ans">Answer: −56.0 kJ per mole of water</span><span class="chk">Check: near −56. Dividing by 0.0600 (the acid) gives −44.8, which is the sign that you picked the reactant in excess.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-34" data-ans="22.8" data-unit="°C" data-tol="1" data-topic="neutralization · final temperature, limiting reactant" data-src="new"><div class="pq"><p>The enthalpy of neutralization is −56.0 kJ per mole of water formed. 150.0 mL of 0.400 M HNO<sub>3</sub> and 50.0 mL of 1.00 M NaOH, both at 19.5 °C, are mixed in a coffee-cup calorimeter. Density 1.00 g/mL, c = 4.184 J/g·°C. What is the final temperature?</p></div>
+      <details class="hint"><summary>Hint</summary><div>Moles of water from the limiting reactant → q<sub>rxn</sub> → q<sub>soln</sub> → ΔT using the total 200.0 g.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Moles HNO<sub>3</sub> = (0.1500 L)(0.400 M) = 0.0600 mol. Moles NaOH = (0.0500 L)(1.00 M) = 0.0500 mol. NaOH is limiting: 0.0500 mol of water.</li>
+        <li>q<sub>rxn</sub> = (0.0500 mol)(−56.0 kJ/mol) = −2.80 kJ = −2800 J, so q<sub>soln</sub> = +2800 J.</li>
+        <li>m<sub>soln</sub> = (200.0 mL)(1.00 g/mL) = 200.0 g.</li>
+        <li>ΔT = (2800 J) / [(200.0 g)(4.184 J/g·°C)] = +3.346 °C.</li>
+        <li>T<sub>f</sub> = 19.5 + 3.346 = 22.85 °C → 22.8 °C.<span class="y">One decimal place, set by 19.5. The unrounded sum is 22.846, which rounds to 22.8.</span></li></ol>
+        <span class="ans">Answer: 22.8 °C</span><span class="chk">Check: a rise of a few degrees. Using 0.0600 mol (the reactant in excess) gives 23.5 °C.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-35" data-ans="-112" data-unit="kJ/mol" data-tol="2" data-topic="neutralization · coefficient of 2, per mole of base" data-src="new"><div class="pq"><p>50.0 mL of 0.500 M Ba(OH)<sub>2</sub> and 50.0 mL of 1.00 M HCl, both at 20.50 °C, are mixed in a coffee-cup calorimeter. The temperature rises to 27.19 °C. Density 1.00 g/mL, c = 4.184 J/g·°C. Calculate ΔH in kJ per mole of Ba(OH)<sub>2</sub>.</p>
+        <div class="eq">Ba(OH)<sub>2</sub>(aq) + 2 HCl(aq) → BaCl<sub>2</sub>(aq) + 2 H<sub>2</sub>O(l)</div></div>
+      <details class="hint"><summary>Hint</summary><div>Check the limiting reactant with moles ÷ coefficient. Then divide the heat by the moles of the substance the question names.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = 100.0 g. ΔT = 27.19 − 20.50 = +6.69 °C. q<sub>soln</sub> = (100.0)(4.184)(6.69) = +2799.1 J, so q<sub>rxn</sub> = −2.7991 kJ.</li>
+        <li>Moles Ba(OH)<sub>2</sub> = (0.0500 L)(0.500 M) = 0.0250 mol. Moles HCl = (0.0500 L)(1.00 M) = 0.0500 mol.</li>
+        <li>Moles ÷ coefficient: 0.0250 ÷ 1 = 0.0250 and 0.0500 ÷ 2 = 0.0250. Both are used up. 0.0250 mol of Ba(OH)<sub>2</sub> reacted.</li>
+        <li>ΔH = (−2.7991 kJ) / (0.0250 mol) = −111.96 → −112 kJ/mol Ba(OH)<sub>2</sub>.</li></ol>
+        <span class="ans">Answer: −112 kJ per mole of Ba(OH)<sub>2</sub></span><span class="chk">Check: each Ba(OH)<sub>2</sub> gives two OH<sup>−</sup> and makes two waters, so the answer is twice −56. Per mole of water it is −2.7991 kJ ÷ 0.0500 mol = −56.0 kJ/mol.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-36" data-topic="neutralization · find the error: moles of reaction" data-src="new"><div class="pq"><p>A student finishes the HBr + KOH problem (q<sub>rxn</sub> = −2.80 kJ from 0.0500 mol HBr and 0.0500 mol KOH) with this line:</p>
+        <div class="eq">ΔH = −2.80 kJ ÷ (0.0500 mol + 0.0500 mol) = −28.0 kJ/mol</div>
+        <p>Explain what is wrong, give the correct line, and describe a rule that gets "moles of reaction" right for any balanced equation.</p></div>
+      <div class="sol"><p><b>What is wrong.</b> The student added the moles of the two reactants. But one HBr and one KOH react together to make one H<sub>2</sub>O. 0.0500 mol of HBr and 0.0500 mol of KOH are not 0.100 mol of reaction. They are the two halves of 0.0500 mol of reaction.</p>
+        <p><b>Correct line.</b> ΔH = −2.80 kJ ÷ 0.0500 mol = −56.1 kJ per mole of water (using the unrounded −2.8033 kJ).</p>
+        <p><b>Rule.</b> Divide each reactant's moles by its coefficient in the balanced equation. The smallest result is the moles of reaction (the number of times the equation runs). Multiply by a product's coefficient to get moles of that product.</p>
+        <span class="ans">Key points: reactants are consumed together, not separately; moles of reaction = smallest (moles ÷ coefficient); −56.1, not −28.0.</span></div></div>
+<div class="card" data-k="q" data-id="9b-37" data-ans="C" data-topic="neutralization · scaling the amounts" data-src="new"><div class="pq"><p>Her experiment (50.0 mL of 1.0 M HCl + 50.0 mL of 1.0 M NaOH, ΔT = 6.9 °C) is repeated with 100.0 mL of each solution at the same concentrations. Compared with the original, the new experiment has</p>
+        <ol class="choices" type="A"><li>twice the heat released and twice the temperature rise</li><li>the same heat released and half the temperature rise</li><li>twice the heat released and the same temperature rise</li><li>the same heat released and the same temperature rise</li></ol></div>
+      <div class="sol"><p>Twice the volume at the same molarity holds twice the moles, so twice as much water forms and twice the heat is released (−5.8 kJ instead of −2.9 kJ). But that heat now warms twice the mass of solution. ΔT = q/(mc): doubling q and doubling m leaves ΔT unchanged at 6.9 °C. The kJ per mole of water is also unchanged, because it is a property of the reaction, not of the amount.</p><span class="ans">Answer: C</span></div></div>
+<div class="card" data-k="q" data-id="9b-38" data-ans="-67" data-unit="kJ/mol" data-tol="4" data-topic="mixing two solutions · precipitation (Ch 7 link)" data-src="new"><div class="pq"><p>The same method works for any reaction between two solutions. 50.0 mL of 0.100 M AgNO<sub>3</sub> and 50.0 mL of 0.100 M NaCl, both at 22.60 °C, are mixed in a coffee-cup calorimeter. Solid AgCl forms and the temperature rises to 23.40 °C. Treat the mixture as water (density 1.00 g/mL, c = 4.184 J/g·°C). Calculate ΔH in kJ per mole of AgCl formed, to the correct number of significant figures.</p>
+        <div class="eq">AgNO<sub>3</sub>(aq) + NaCl(aq) → AgCl(s) + NaNO<sub>3</sub>(aq)</div></div>
+      <details class="hint"><summary>Hint</summary><div>How many sig figs does 23.40 − 22.60 have? Careful: the answer is 0.80, not 0.8.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = (100.0 mL)(1.00 g/mL) = 100.0 g.</li>
+        <li>ΔT = 23.40 − 22.60 = +0.80 °C.<span class="y">Two decimal places survive, but the leading zero is not significant: 2 sig figs.</span></li>
+        <li>q<sub>soln</sub> = (100.0 g)(4.184 J/g·°C)(0.80 °C) = +334.7 J, so q<sub>rxn</sub> = −0.3347 kJ.</li>
+        <li>Moles AgNO<sub>3</sub> = (0.0500 L)(0.100 M) = 0.00500 mol. Moles NaCl = 0.00500 mol. 1 : 1, so 0.00500 mol of AgCl forms.</li>
+        <li>ΔH = (−0.3347 kJ) / (0.00500 mol) = −66.9 → −67 kJ/mol AgCl.</li></ol>
+        <span class="ans">Answer: −67 kJ per mole of AgCl (2 sig figs)</span><span class="chk">Check: the mixture warmed, so precipitation of AgCl is exothermic. A small ΔT gives few sig figs: this is why real experiments use more concentrated solutions.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Before you read: one cold attempt">
+<div class="card" data-k="q" data-id="9b-39" data-topic="KE chain · endothermic dissolving, four parts" data-src="new"><div class="pq"><p>Solid KNO<sub>3</sub> is dissolved in water at 23.1 °C in a coffee-cup calorimeter. The final temperature of the solution is 18.4 °C. Consider the water. What happened (increase, decrease, no change) to (a) its temperature, (b) the average kinetic energy of its molecules, (c) the average speed of its molecules? (d) Was the dissolving endothermic or exothermic? (e) Where did the energy go?</p></div>
+      <div class="sol"><p>(a) <b>Decreased</b>, from 23.1 to 18.4 °C (ΔT = −4.7 °C).</p>
+        <p>(b) <b>Decreased.</b> Temperature is a measure of the average kinetic energy of the molecules, so a lower temperature means a lower average kinetic energy.</p>
+        <p>(c) <b>Decreased.</b> KE = ½mv<sup>2</sup> and the mass of a water molecule does not change, so lower average kinetic energy means lower average speed.</p>
+        <p>(d) <b>Endothermic.</b> The water (surroundings) lost heat, q<sub>soln</sub> &lt; 0. In an insulated cup that heat went into the dissolving process, so q<sub>rxn</sub> &gt; 0.</p>
+        <p>(e) Into the system: it was used to pull the K<sup>+</sup> and NO<sub>3</sub><sup>−</sup> ions out of the crystal. It is now stored as potential energy of the separated ions. The total energy inside the cup has not changed.</p>
+        <span class="ans">Answer: (a) decrease, (b) decrease, (c) decrease, (d) endothermic, (e) kinetic energy of the water became potential energy of the dissolved ions.</span></div></div>
+</section>
+<section class="sec" data-title="Now you: temperature, KE, speed, endo or exo">
+<div class="card" data-k="q" data-id="9b-40" data-ans="B" data-topic="KE chain · average speed after endothermic dissolving" data-src="new"><div class="pq"><p>A salt dissolves endothermically in water inside an insulated cup. Compared with before, the average speed of the water molecules afterward has</p>
+        <ol class="choices" type="A"><li>increased</li><li>decreased</li><li>not changed</li><li>changed in a way that depends on the mass of water</li></ol></div>
+      <div class="sol"><p>Endothermic means the dissolving absorbed heat from the water. The water's temperature fell, so its average kinetic energy fell, and since KE = ½mv<sup>2</sup> with m fixed, the average speed fell. The mass of water changes how far the temperature falls, not the direction.</p><span class="ans">Answer: B</span></div></div>
+<div class="card" data-k="q" data-id="9b-41" data-ans="C" data-topic="KE chain · read endo or exo from the thermometer" data-src="new"><div class="pq"><p>A reaction takes place in solution in a coffee-cup calorimeter and the solution's temperature rises from 20.0 °C to 28.0 °C. Which statement is correct?</p>
+        <ol class="choices" type="A"><li>q<sub>soln</sub> is negative.</li><li>The reaction absorbed heat from the solution.</li><li>q<sub>rxn</sub> is negative and the reaction is exothermic.</li><li>The average kinetic energy of the water molecules decreased.</li></ol></div>
+      <div class="sol"><p>The solution warmed, so q<sub>soln</sub> &gt; 0 (A is wrong) and the average kinetic energy of its molecules increased (D is wrong). The heat came from the reaction, which therefore released it: q<sub>rxn</sub> &lt; 0, exothermic (C). B describes an endothermic reaction, which would have cooled the solution.</p><span class="ans">Answer: C</span></div></div>
+<div class="card" data-k="q" data-id="9b-42" data-topic="KE chain · explain temperature to speed" data-src="new"><div class="pq"><p>In two sentences, explain why an increase in the temperature of water means the average speed of its molecules increased. Use an equation.</p></div>
+      <div class="sol"><p>A full-credit answer says: (1) Temperature is a measure of the average kinetic energy of the molecules, so a higher temperature means a higher average kinetic energy. (2) Kinetic energy is KE = ½mv<sup>2</sup>, and the mass of a water molecule is constant, so the kinetic energy can only increase if the speed v increases.</p><span class="ans">Key words to have: average kinetic energy, KE = ½mv<sup>2</sup>, mass constant, so speed increases.</span></div></div>
+<div class="card" data-k="q" data-id="9b-43" data-topic="KE chain · five parts with signs, exothermic" data-src="new"><div class="pq"><p>8.00 g of NaOH is dissolved in 100.0 g of water at 21.00 °C in a coffee-cup calorimeter and the final temperature of the solution is 40.70 °C. Consider the water. State what happened (increase, decrease, no change) to (a) the temperature, (b) the average kinetic energy, (c) the average speed of the molecules. Then give (d) the sign of q<sub>soln</sub>, (e) the sign of q<sub>rxn</sub>, and (f) whether the dissolving is endothermic or exothermic. One reason for each.</p></div>
+      <div class="sol"><p>(a) Increase: 21.00 → 40.70 °C, ΔT = +19.70 °C.</p>
+        <p>(b) Increase: temperature measures the average kinetic energy of the molecules.</p>
+        <p>(c) Increase: KE = ½mv<sup>2</sup> and the molecular mass is fixed, so more KE means more speed.</p>
+        <p>(d) q<sub>soln</sub> is positive: the solution warmed, so it gained heat.</p>
+        <p>(e) q<sub>rxn</sub> is negative: q<sub>rxn</sub> = −q<sub>soln</sub> in an insulated cup. The dissolving released the heat the solution gained.</p>
+        <p>(f) Exothermic: the system released heat to its surroundings.</p>
+        <span class="ans">Answer: increase, increase, increase, q<sub>soln</sub> &gt; 0, q<sub>rxn</sub> &lt; 0, exothermic.</span></div></div>
+<div class="card" data-k="q" data-id="9b-44" data-ans="-44.5" data-unit="kJ/mol" data-tol="2" data-topic="KE chain · the numbers behind the conceptual problem" data-src="new"><div class="pq"><p>Use the data of the NaOH problem above (8.00 g of NaOH in 100.0 g of water, 21.00 °C → 40.70 °C) to calculate the enthalpy of dissolution of NaOH in kJ/mol, with its sign.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NaOH = 40.00 g/mol; c(solution) = 4.184 J/g·°C.</div>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = 100.0 g + 8.00 g = 108.0 g. ΔT = 40.70 − 21.00 = +19.70 °C.</li>
+        <li>q<sub>soln</sub> = (108.0 g)(4.184 J/g·°C)(19.70 °C) = +8901.9 J, so q<sub>rxn</sub> = −8.9019 kJ.</li>
+        <li>Moles of NaOH = 8.00 g ÷ 40.00 g/mol = 0.200 mol.</li>
+        <li>ΔH = (−8.9019 kJ) / (0.200 mol) = −44.51 → −44.5 kJ/mol.</li></ol>
+        <span class="ans">Answer: −44.5 kJ/mol</span><span class="chk">Check: negative, matching "exothermic" in the conceptual parts. Same value as the other NaOH problems on this page, although the amount of NaOH is four times larger here: the molar enthalpy does not depend on the amount.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-45" data-ans="D" data-topic="KE chain · average KE against total energy" data-src="new"><div class="pq"><p>Cup A holds 50 g of water at 30 °C. Cup B holds 200 g of water at 30 °C. Which statement is correct?</p>
+        <ol class="choices" type="A"><li>The molecules in B have a higher average kinetic energy, because there is more water.</li><li>The molecules in A have a higher average speed, because there are fewer of them.</li><li>A and B have the same average kinetic energy and would release the same heat on cooling to 20 °C.</li><li>A and B have the same average kinetic energy, but B would release four times as much heat on cooling to 20 °C.</li></ol></div>
+      <div class="sol"><p>Same temperature means the same average kinetic energy and the same average speed, whatever the amount (A and B are wrong). But heat released on cooling is q = mcΔT, which depends on mass: B has four times the mass, so four times the heat for the same ΔT. Temperature is not a measure of total thermal energy. This is "heat ≠ temperature" from 9A in particle language.</p><span class="ans">Answer: D</span></div></div>
+<div class="card" data-k="q" data-id="9b-46" data-topic="KE chain · correct a wrong explanation" data-src="new"><div class="pq"><p>A classmate writes: "When NH<sub>4</sub>NO<sub>3</sub> dissolves the solution gets cold. Getting cold means it is losing heat, and a reaction that loses heat is exothermic. So dissolving NH<sub>4</sub>NO<sub>3</sub> is exothermic." Find the exact sentence where the reasoning goes wrong and rewrite the argument correctly.</p></div>
+      <div class="sol"><p>The first two statements are true: the solution gets cold, and the solution is losing heat. The error is in the third: "a reaction that loses heat". The thing that lost heat is the solution, which is the surroundings. The reaction (the system) is what the solution lost its heat <b>to</b>.</p>
+        <p>Correct argument: the solution's temperature falls, so the solution loses heat (q<sub>soln</sub> &lt; 0). The calorimeter is insulated, so that heat is absorbed by the dissolving process (q<sub>rxn</sub> = −q<sub>soln</sub> &gt; 0). A process that absorbs heat is endothermic.</p>
+        <span class="ans">Key points: the thermometer is in the surroundings; surroundings lose → system gains → endothermic.</span></div></div>
+</section>
+<section class="sec" data-title="Before you read: one cold attempt">
+<div class="card" data-k="q" data-id="9b-47" data-ans="-33.7" data-unit="kJ" data-tol="2" data-topic="bomb · q_rxn from water plus bomb" data-src="new"><div class="pq"><p>A 1.50 g sample of a fuel is burned in a bomb calorimeter. The bomb has a heat capacity of 915 J/°C and is surrounded by 1.200 kg of water. The temperature of the calorimeter rises from 22.15 °C to 27.83 °C. What is q<sub>rxn</sub> for the combustion of this sample, in kJ, with its sign?</p></div>
+      <div class="given"><b>Look-up data:</b> c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>The water warmed and the steel bomb warmed. Each took heat from the reaction. q<sub>rxn</sub> = −(q<sub>W</sub> + q<sub>B</sub>).</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The bomb's heat capacity is in J/°C, so q<sub>B</sub> = C<sub>B</sub>ΔT with no mass. Water: kg → g first.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT = 27.83 − 22.15 = +5.68 °C, for the water and for the bomb.<span class="y">They sit in contact and end at the same temperature, so one ΔT serves both.</span></li>
+        <li>q<sub>W</sub> = (1200. g)(4.184 J/g·°C)(5.68 °C) = +28 518 J.<span class="y">1.200 kg = 1200. g, because c is per gram.</span></li>
+        <li>q<sub>B</sub> = (915 J/°C)(5.68 °C) = +5197 J.<span class="y">Heat capacity × ΔT. No mass, because J/°C already describes the whole bomb.</span></li>
+        <li>q<sub>rxn</sub> = −(28 518 J + 5197 J) = −33 715 J → −33.7 kJ.<span class="y">The reaction supplied both amounts. 3 sig figs from ΔT.</span></li></ol>
+        <div class="eq">q<sub>rxn</sub> = −(m<sub>W</sub>c<sub>W</sub>ΔT + C<sub>B</sub>ΔT) = −[(1200. g)(4.184 J/g·°C) + 915 J/°C](5.68 °C) = −33.7 kJ</div>
+        <span class="ans">Answer: q<sub>rxn</sub> = −33.7 kJ</span><span class="chk">Check: combustion always releases heat, so negative. If you got −28.5 kJ you left out the bomb, which absorbed 15% of the heat here.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Now you: bomb calorimeters and calorimeter constants">
+<div class="card" data-k="q" data-id="9b-48" data-ans="-46.9" data-unit="kJ" data-tol="2" data-topic="bomb · C_B in kJ/°C, water in kg" data-src="new"><div class="pq"><p>A bomb calorimeter has a bomb with a heat capacity of 1.28 kJ/°C and contains 2.00 kg of water. A reaction inside raises the temperature from 25.00 °C to 29.86 °C. Calculate q<sub>rxn</sub> in kJ, with its sign.</p></div>
+      <div class="given"><b>Look-up data:</b> c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Two unit conversions before any multiplication: kg → g for the water, and decide whether the sum will be in J or kJ.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT = 29.86 − 25.00 = +4.86 °C.</li>
+        <li>q<sub>W</sub> = (2000 g)(4.184 J/g·°C)(4.86 °C) = +40 668 J = +40.668 kJ.<span class="y">2.00 kg = 2.00 × 10<sup>3</sup> g. Then J → kJ so it can be added to the bomb's term.</span></li>
+        <li>q<sub>B</sub> = (1.28 kJ/°C)(4.86 °C) = +6.221 kJ.</li>
+        <li>q<sub>rxn</sub> = −(40.668 kJ + 6.221 kJ) = −46.889 kJ → −46.9 kJ.</li></ol>
+        <span class="ans">Answer: q<sub>rxn</sub> = −46.9 kJ</span><span class="chk">Check: both the water and the bomb warmed, so the reaction released heat: negative. 3 sig figs.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-49" data-ans="-5150" data-unit="kJ/mol" data-tol="2" data-topic="bomb · heat of combustion per mole" data-src="new"><div class="pq"><p>A 0.950 g sample of naphthalene, C<sub>10</sub>H<sub>8</sub>, is burned in a bomb calorimeter. The bomb has a heat capacity of 1750 J/°C and is surrounded by 1500. g of water. The temperature rises from 20.85 °C to 25.61 °C. Calculate the heat of combustion of naphthalene in kJ/mol, with its sign.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>10</sub>H<sub>8</sub> = 128.16 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <div class="sol">
+        <ol class="wk"><li>ΔT = 25.61 − 20.85 = +4.76 °C.</li>
+        <li>q<sub>W</sub> = (1500. g)(4.184 J/g·°C)(4.76 °C) = +29 874 J. q<sub>B</sub> = (1750 J/°C)(4.76 °C) = +8330 J.</li>
+        <li>q<sub>rxn</sub> = −(29 874 + 8330) J = −38 204 J = −38.204 kJ.</li>
+        <li>Moles = 0.950 g ÷ 128.16 g/mol = 0.0074126 mol.</li>
+        <li>Heat of combustion = (−38.204 kJ) / (0.0074126 mol) = −5154 → −5.15 × 10<sup>3</sup> kJ/mol.</li></ol>
+        <span class="ans">Answer: −5.15 × 10<sup>3</sup> kJ/mol (enter −5150)</span><span class="chk">Check: thousands of kJ per mole is normal for burning a hydrocarbon. Without the bomb's term you would get −4.03 × 10<sup>3</sup>, 22% too small.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-50" data-ans="38.1" data-unit="°C" data-tol="1" data-topic="bomb · backwards, predict the final temperature" data-src="new"><div class="pq"><p>The heat of combustion of ethanol, C<sub>2</sub>H<sub>6</sub>O, is −1367 kJ/mol. A 1.00 g sample of ethanol is burned in her bomb calorimeter (bomb heat capacity 783 J/°C, containing 254 g of water) starting at 22.00 °C. What final temperature is reached?</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass C<sub>2</sub>H<sub>6</sub>O = 46.07 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Find q<sub>rxn</sub> in J from the moles. Then use the factored form: q<sub>rxn</sub> = −(m<sub>W</sub>c<sub>W</sub> + C<sub>B</sub>)ΔT and solve for ΔT.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Moles of ethanol = 1.00 g ÷ 46.07 g/mol = 0.021706 mol.</li>
+        <li>q<sub>rxn</sub> = (0.021706 mol)(−1367 kJ/mol) = −29.672 kJ = −29 672 J.</li>
+        <li>The water and bomb together gain +29 672 J. Their total heat capacity = (254 g)(4.184 J/g·°C) + 783 J/°C = 1062.7 + 783 = 1845.7 J/°C.<span class="y">One shared ΔT, so add the two heat capacities.</span></li>
+        <li>ΔT = (29 672 J) / (1845.7 J/°C) = +16.08 °C.</li>
+        <li>T<sub>f</sub> = 22.00 + 16.08 = 38.08 °C → 38.1 °C.<span class="y">ΔT has 3 sig figs (16.1, good to tenths), so T<sub>f</sub> is good to tenths.</span></li></ol>
+        <span class="ans">Answer: 38.1 °C</span><span class="chk">Check: combustion heats the calorimeter, so T<sub>f</sub> is above 22.00 °C. Forgetting the bomb would predict a rise of 27.9 °C, far too large, because less heat capacity means a bigger ΔT for the same heat.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-51" data-ans="6.25" data-unit="kJ/°C" data-tol="2" data-topic="bomb · calibrate a total heat capacity" data-src="new"><div class="pq"><p>A bomb calorimeter is calibrated by burning 0.550 g of benzoic acid, which releases 26.38 kJ per gram. The temperature of the calorimeter rises from 23.10 °C to 25.42 °C. Calculate the total heat capacity of the calorimeter (bomb and water together) in kJ/°C.</p></div>
+      <div class="sol">
+        <ol class="wk"><li>Heat released by the benzoic acid = (0.550 g)(26.38 kJ/g) = 14.509 kJ, so q<sub>rxn</sub> = −14.509 kJ.</li>
+        <li>q<sub>cal</sub> = −q<sub>rxn</sub> = +14.509 kJ.<span class="y">The calorimeter absorbs all of it.</span></li>
+        <li>ΔT = 25.42 − 23.10 = +2.32 °C.</li>
+        <li>C<sub>total</sub> = q<sub>cal</sub> / ΔT = (14.509 kJ) / (2.32 °C) = 6.254 → 6.25 kJ/°C.<span class="y">q = CΔT rearranged for C.</span></li></ol>
+        <span class="ans">Answer: C<sub>total</sub> = 6.25 kJ/°C</span><span class="chk">Check: a heat capacity is always positive. It means this calorimeter needs 6.25 kJ for every degree it warms.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-52" data-ans="-21.4" data-unit="kJ/g" data-tol="2" data-topic="bomb · use a calibrated constant, heat per gram" data-src="new"><div class="pq"><p>In the calorimeter you just calibrated (C<sub>total</sub> = 6.254 kJ/°C before rounding), burning a 0.725 g sample of a snack food raises the temperature by 2.48 °C. What is the heat of combustion of the food in kJ per gram, with its sign?</p></div>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>cal</sub> = C<sub>total</sub>ΔT = (6.254 kJ/°C)(2.48 °C) = +15.51 kJ.<span class="y">"Total" means the water is included: one term.</span></li>
+        <li>q<sub>rxn</sub> = −15.51 kJ.</li>
+        <li>Per gram: (−15.51 kJ) / (0.725 g) = −21.39 → −21.4 kJ/g.</li></ol>
+        <span class="ans">Answer: −21.4 kJ/g</span><span class="chk">Check: negative for a combustion. This is how the energy content on food labels is measured.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-53" data-ans="14.8" data-unit="kJ/mol" data-tol="2" data-topic="coffee cup with calorimeter constant · endothermic" data-src="new"><div class="pq"><p>When 4.25 g of NH<sub>4</sub>Cl(s) is dissolved in 95.00 g of water in a coffee-cup calorimeter, the temperature of the solution falls from 24.80 °C to 22.05 °C. The heat capacity of the calorimeter is 12.5 J/°C. Calculate the enthalpy of dissolution of NH<sub>4</sub>Cl in kJ/mol, with its sign. Assume the specific heat of the solution equals that of water.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass NH<sub>4</sub>Cl = 53.49 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>Her 118.30 g CaCl<sub>2</sub> problem with the temperature going the other way. Both the solution and the calorimeter cooled, so both q terms are negative.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>m<sub>soln</sub> = 95.00 g + 4.25 g = 99.25 g.</li>
+        <li>ΔT = 22.05 − 24.80 = −2.75 °C, for the solution and the calorimeter.</li>
+        <li>q<sub>soln</sub> = (99.25 g)(4.184 J/g·°C)(−2.75 °C) = −1142.0 J. q<sub>cal</sub> = (12.5 J/°C)(−2.75 °C) = −34.4 J.<span class="y">Both lost heat, because both got colder.</span></li>
+        <li>q<sub>rxn</sub> = −(q<sub>soln</sub> + q<sub>cal</sub>) = −(−1142.0 J − 34.4 J) = +1176.3 J = +1.1763 kJ.</li>
+        <li>Moles of NH<sub>4</sub>Cl = 4.25 g ÷ 53.49 g/mol = 0.079454 mol.</li>
+        <li>ΔH = (+1.1763 kJ) / (0.079454 mol) = +14.81 → +14.8 kJ/mol.</li></ol>
+        <span class="ans">Answer: +14.8 kJ/mol</span><span class="chk">Check: temperature fell → endothermic → positive. It matches the +14.8 kJ/mol found for NH<sub>4</sub>Cl in section 3 from a different experiment.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-54" data-ans="14|14.5" data-unit="J/°C" data-tol="3"data-topic="coffee cup · calibrate the calorimeter constant with warm and cool water" data-src="new"><div class="pq"><p>A coffee-cup calorimeter holds 50.0 g of water, and the cup and water are both at 21.30 °C. A student pours in 50.0 g of water at 60.20 °C. The final temperature is 40.10 °C. Calculate the heat capacity of the calorimeter, C<sub>cal</sub>, in J/°C.</p></div>
+      <div class="given"><b>Look-up data:</b> c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint 1</summary><div>Three things inside: warm water (loses), cool water (gains), cup (gains). Their q values add to zero.</div></details>
+      <details class="hint"><summary>Hint 2</summary><div>The cup starts at 21.30 °C with the cool water, so its ΔT is the cool water's ΔT.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>q<sub>warm</sub> + q<sub>cool</sub> + q<sub>cal</sub> = 0.<span class="y">Section 1's principle with three parts. If the cup absorbed nothing, the warm water's loss would equal the cool water's gain exactly.</span></li>
+        <li>q<sub>warm</sub> = (50.0 g)(4.184 J/g·°C)(40.10 − 60.20 °C) = (50.0)(4.184)(−20.10) = −4204.9 J.</li>
+        <li>q<sub>cool</sub> = (50.0 g)(4.184 J/g·°C)(40.10 − 21.30 °C) = (50.0)(4.184)(+18.80) = +3933.0 J.</li>
+        <li>q<sub>cal</sub> = −(q<sub>warm</sub> + q<sub>cool</sub>) = −(−4204.92 + 3932.96) = +272.0 J.<span class="y">The warm water lost 272 J more than the cool water gained. The cup took the difference.</span></li>
+        <li>C<sub>cal</sub> = q<sub>cal</sub> / ΔT<sub>cal</sub> = (272.0 J) / (18.80 °C) = 14.5 J/°C → 14 J/°C to 2 sig figs.<span class="y">Sig figs: each q is good to 3 figures, which is the tens place (4200 and 3930), so their difference, 270, is good only to the tens place: 2 sig figs. A small difference of two large numbers always loses figures.</span></li></ol>
+        <span class="ans">Answer: C<sub>cal</sub> ≈ 14 J/°C (14.5 before rounding to 2 sig figs)</span><span class="chk">Check: positive, and small compared with the water's own heat capacity (100.0 g × 4.184 = 418 J/°C). Also notice the final temperature, 40.10 °C, is below the plain average of 40.75 °C: the cup is the reason.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="9b-55" data-topic="bomb · explain C_B and calibration" data-src="new"><div class="pq"><p>Answer in a few sentences each. (a) In q<sub>rxn</sub> = −(m<sub>W</sub>c<sub>W</sub>ΔT<sub>W</sub> + C<sub>B</sub>ΔT<sub>B</sub>), why does the water's term contain a mass while the bomb's term does not? (b) Why must the bomb's term be included? (c) Why does C<sub>B</sub> have to be found by calibration instead of being looked up?</p></div>
+      <div class="sol"><p>(a) The water is one pure substance, so its heat is its mass times its specific heat (energy per gram per degree) times ΔT. The bomb is an assembly of several materials, so it is described by a single heat capacity C<sub>B</sub> in J/°C, the energy needed to warm the whole object by one degree. The mass is already built into C<sub>B</sub>, so q<sub>B</sub> = C<sub>B</sub>ΔT.</p>
+        <p>(b) The reaction happens inside the bomb, and the bomb's temperature rises by the same ΔT as the water's. Warming the steel takes energy, and that energy came from the reaction. Leaving it out counts only part of the heat released, so the calculated heat is too small in size.</p>
+        <p>(c) C<sub>B</sub> depends on the particular instrument: how much steel, which fittings. It is not a property of a substance, so no table lists it. It is measured by running a reaction whose heat is known exactly, reading ΔT, and solving the calorimeter equation for C<sub>B</sub>. Her slide says this must be done every time the instrument is used.</p>
+        <span class="ans">Key points: specific heat (per gram) against heat capacity (whole object); the bomb warms too, so it absorbs heat; C<sub>B</sub> belongs to the instrument, so it is measured with a known reaction.</span></div></div>
+<div class="card" data-k="q" data-id="9b-56" data-ans="A" data-topic="bomb vs coffee cup · what is held constant" data-src="new"><div class="pq"><p>Which pairing is correct?</p>
+        <ol class="choices" type="A"><li>Coffee cup: constant pressure. Bomb: constant volume.</li><li>Coffee cup: constant volume. Bomb: constant pressure.</li><li>Both operate at constant pressure.</li><li>Both operate at constant volume.</li></ol></div>
+      <div class="sol"><p>A coffee cup has a loose cover and is open to the atmosphere, so the pressure on the reaction stays at atmospheric pressure. A bomb is a sealed, rigid steel container, so its volume cannot change (its pressure can). This is why her slide writes "ΔH = q" for the coffee cup and "ΔH ≠ q" for the bomb: heat at constant pressure is ΔH, and heat at constant volume is ΔE. Page 9C builds on this.</p><span class="ans">Answer: A</span></div></div>
+<div class="card" data-k="q" data-id="9b-57" data-ans="-601" data-unit="kJ/mol" data-tol="2" data-topic="bomb · precision thermometer, per mole of metal burned" data-src="new"><div class="pq"><p>A 0.2500 g ribbon of magnesium is burned in oxygen in a bomb calorimeter: 2 Mg(s) + O<sub>2</sub>(g) → 2 MgO(s). The bomb's heat capacity is 1769 J/°C and it is surrounded by 500. g of water. The precision thermometer goes from 21.300 °C to 22.902 °C. Calculate the heat released per mole of Mg burned, as a signed value in kJ/mol.</p></div>
+      <div class="given"><b>Look-up data:</b> molar mass Mg = 24.31 g/mol; c(water) = 4.184 J/g·°C.</div>
+      <details class="hint"><summary>Hint</summary><div>The question asks per mole of Mg, so divide by the moles of Mg in the ribbon. The coefficient 2 in the equation does not enter.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>ΔT = 22.902 − 21.300 = +1.602 °C.</li>
+        <li>q<sub>W</sub> = (500. g)(4.184 J/g·°C)(1.602 °C) = +3351.4 J. q<sub>B</sub> = (1769 J/°C)(1.602 °C) = +2833.9 J.</li>
+        <li>q<sub>rxn</sub> = −(3351.4 + 2833.9) J = −6185.3 J = −6.1853 kJ.</li>
+        <li>Moles of Mg = 0.2500 g ÷ 24.31 g/mol = 0.010284 mol.</li>
+        <li>Per mole of Mg: (−6.1853 kJ) / (0.010284 mol) = −601.5 → −601 kJ/mol.<span class="y">3 sig figs, limited by the 500. g of water. The unrounded value is −601.46.</span></li></ol>
+        <span class="ans">Answer: −601 kJ per mole of Mg</span><span class="chk">Check: the textbook's table of combustion enthalpies lists −601.6 kJ/mol for Mg(s) + ½ O<sub>2</sub>(g) → MgO(s), so the experiment lands on the accepted value. The coefficient 2 in the equation did not matter, because the question asked per mole of Mg.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="All six on one table">
+<div class="card" data-k="flash"><div class="fq">Is every ΔT final minus initial for its own object?</div><div class="fa"><div><span>Warmed → positive ΔT. Cooled → negative ΔT. Never a bare thermometer reading, never one object's start minus another's.</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">Is the mass in each mcΔT the mass of the thing that changed temperature?</div><div class="fa"><div><span>Metal's mass with the metal's ΔT. The whole solution (water + solute, or total mL × density) with the solution's ΔT. No mass at all with a heat capacity in J/°C.</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">Does the sign of q<sub>rxn</sub> match the thermometer?</div><div class="fa"><div><span>Temperature up → the reaction released heat → q<sub>rxn</sub> and ΔH negative. Temperature down → positive.</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">If the answer is per mole, per mole of what?</div><div class="fa"><div><span>Moles of the substance named, or moles of reaction from the limiting reactant (moles ÷ coefficient, smallest). Never the sum of the reactants' moles, and never the moles of water that merely carried the heat.</span></div></div></div>
+<div class="card" data-k="flash"><div class="fq">How many sig figs did the temperature subtraction leave?</div><div class="fa"><div><span>Count decimal places in the subtraction first, then count sig figs for the multiplication. A ΔT like 4.6 °C limits the answer to 2 sig figs.</span></div></div></div>
+</section>
+</main>
+<script src="pages.js"></script><script src="decks.js"></script><script src="deck.js"></script></body></html>

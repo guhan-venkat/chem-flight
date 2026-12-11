@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Full lessons · long form</title>
+<link rel="stylesheet" href="base.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-page="index">
+<div class="wrap"><main class="sheet">
+  <span class="eyebrow">General Chemistry I · cumulative final · Friday Dec 18</span>
+  <h1>Full lessons, long form</h1>
+  <p class="lede">These are the original long lessons: every explanation, every worked example, every practice problem. Use them to go deeper on something a short deck did not settle. For studying on the phone, use the <a href="index.html">short decks on the home screen</a>.</p>
+
+  <h2 id="scope">What is and is not on the exam</h2>
+  <ul class="tight">
+    <li>Chapters 1 to 9 of her slides. Mostly free response. Chapter 9 is 20 to 40% of the grade.</li>
+    <li>You are handed a periodic table, a formula and constants sheet, solubility rules, an ion list, and enthalpy and bond-energy data.</li>
+    <li>Skipped, so not in this book: gravimetric analysis (Chapter 7) and everything after the KMT postulates in Chapter 8 (molecular speeds, non-ideal gases).</li>
+  </ul>
+
+  <h2 id="all">Everything</h2>
+  <div class="cards" id="allcards"></div>
+</main></div>
+<script src="pages.js"></script><script>
+document.getElementById("allcards").innerHTML = window.PAGES.filter(p => p[0] !== "index.html").map(p => '<a href="' + p[0] + '" data-pg="' + p[0].replace(".html", "") + '" class="' + (/^9/.test(p[0]) ? "w9" : "") + '"><b>' + p[1] + '</b></a>').join("");
+var nr = window.NOTREADY || [];
+if (nr.length) { var names = window.PAGES.filter(function (p) { return nr.indexOf(p[0]) >= 0; }).map(function (p) { return p[1]; });
+  document.getElementById("notready").innerHTML = '<div class="trap"><b>This copy is not the full book yet.</b> ' + (window.PAGES.length - 1 - nr.length) + ' of ' + (window.PAGES.length - 1) + ' pages are in. Still being written and checked: ' + names.join(", ") + '. Open this app again on Wi-Fi before you board. When this red box is gone and the yellow box above says Safe to fly, you have everything.</div>'; }
+</script><script src="app.js"></script>
+</body></html>
