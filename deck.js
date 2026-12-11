@@ -288,7 +288,7 @@
     menu = h("div", "sheet on"); const inn = h("div", "in"); menu.appendChild(inn);
     inn.appendChild(h("h4", "", "Tools"));
     const tool = (t, f, em) => { const b = h("button", "li", esc(t) + (em ? "<em>" + em + "</em>" : "")); b.type = "button"; b.onclick = () => { closeSheets(); f(); }; inn.appendChild(b); };
-    tool("Calculator", openCalc); tool("Periodic table", openPT, "masses, electronegativity"); tool("Data sheet", openData, "constants, ΔH°f, bond energies");
+    tool("Calculator", openCalc); tool("Periodic table", openPT, "masses, electronegativity"); tool("Data sheet", openData, "constants, ions, solubility, ΔH°f");
     inn.appendChild(h("h4", "", "Sections"));
     secs.forEach((s, si) => { const first = cards.findIndex(c => c._s === si), qs = probs.filter(c => c._s === si), dn = qs.filter(c => { const x = peek(c.dataset.id); return x && x.done; }).length;
       const b = h("button", "li" + (cards[cur]._s === si ? " cur" : ""), esc(s.dataset.title) + "<em>" + (qs.length ? dn + " / " + qs.length : "") + "</em>"); b.type = "button"; b.onclick = () => { closeSheets(); show(first); }; inn.appendChild(b); });
