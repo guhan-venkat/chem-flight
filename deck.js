@@ -176,7 +176,7 @@
   function paintHead() {
     const c = cards[cur]; $(".bar i", head).style.width = Math.round(100 * cur / (cards.length - 1)) + "%";
     const st = c.dataset.k === "done" ? "Finished" : (secs[c._s] ? secs[c._s].dataset.title : "");
-    $(".where", head).innerHTML = "<b>" + esc(TITLE.split(" · ")[0]) + "</b> · " + esc(st) + " · " + (cur + 1) + "/" + cards.length;
+    $(".where", head).innerHTML = '<span class="wt"><b>' + esc(TITLE.split(" · ")[0]) + "</b> · " + esc(st) + '</span><span class="wn">' + (cur + 1) + "/" + cards.length + "</span>";
   }
 
   function paintQ(c) {

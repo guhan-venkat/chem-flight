@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>8A · Gas laws</title><link rel="stylesheet" href="deck.css"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chem final"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#17212D"></head><body data-deck="8a" data-page="8a" data-title="8A · Gas laws" data-min="25">
+<main class="deck">
+<section class="sec" data-title="Pressure and manometers">
+<div class="card" data-k="gate" data-id="8a-01" data-ans="110" data-unit="kPa" data-tol="2" data-topic="open-end manometer · answer in kPa" data-src="new"><div class="pq"><p>A flask of gas is connected to an open-end mercury manometer. The mercury in the arm that is open to the air stands 86 mm <b>higher</b> than the mercury in the arm connected to the gas. The air pressure in the room is 0.975 atm. What is the pressure of the gas, in kPa?</p></div>
+      <div class="given"><b>Formula sheet:</b> 1 atm = 760 mmHg = 760 torr = 101,325 Pa = 101.325 kPa.</div>
+      <details class="hint"><summary>Hint</summary><div>Which is pushing harder on the mercury, the gas or the room air? The mercury moves away from whichever pushes harder. Put everything in mmHg before you combine.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Room air in mmHg: 0.975 atm × (760 mmHg / 1 atm) = 741 mmHg.<span class="y">The height difference is in mm of mercury, so the air pressure has to be in the same unit before the two can be added.</span></li>
+        <li>The mercury was pushed down on the gas side and up on the open side, so the gas pushes harder than the air. P<sub>gas</sub> = P<sub>atm</sub> + h = 741 + 86 = 827 mmHg.<span class="y">The gas holds up the air and an extra 86 mm column of mercury.</span></li>
+        <li>Convert: 827 mmHg × (101.325 kPa / 760 mmHg) = 110.26 kPa → 110. kPa.<span class="y">827 has three sig figs. 760 and 101.325 are definitions, so they do not limit the answer.</span></li></ol>
+        <div class="eq">P<sub>gas</sub> = (741 + 86) mmHg × <span class="fr"><span>101.325&nbsp;kPa</span><span>760&nbsp;mmHg</span></span> = 110. kPa</div>
+        <span class="ans">Answer: 110. kPa (1.10 × 10² kPa, which is 827 mmHg or 1.09 atm)</span><span class="chk">Check: the gas won the pushing contest, so its pressure must come out above room pressure (0.975 atm = 98.8 kPa). It does.</span>
+      </div></div>
+<div class="card" data-k="idea"><h3>The low mercury side pushes harder</h3><p>Pressure is molecules hitting a wall: P = F/A. A mercury column weighs that push, so its height in mm is a pressure. In a manometer the mercury moves away from the stronger push.</p></div>
+<div class="card" data-k="steps"><ol><li>Everything to mmHg: cm × 10, atm × 760.</li><li>Closed end (vacuum): P<sub>gas</sub> = h.</li><li>Open end: gas side lower, P<sub>gas</sub> = P<sub>atm</sub> + h. Gas side higher, P<sub>atm</sub> − h.</li><li>Other liquid: h × density stays the same. Water: 760 mm × 13.6 = 10.3 m. Her figure's 10,744 mm is a typo.</li></ol></div>
+<div class="card" data-k="ex"><h3>Open end, air wins</h3><p class="q">Mercury on the gas side stands 12.6 cm higher than in the open arm. Room pressure: 1.02 atm. Find the gas pressure in torr and atm.</p><ol class="wk"><li>h = 12.6 cm = 126 mm</li><li>P<sub>atm</sub> = 1.02 atm × 760 torr/atm = 775.2 torr</li><li>Open side is lower: the air pushes harder.</li><li>P<sub>gas</sub> = 775.2 − 126 = 649.2 torr</li><li>649.2 torr ÷ 760 torr/atm = 0.8542 atm</li></ol><p class="ans">649 torr = 0.854 atm</p></div>
+<div class="card" data-k="trap"><p class="bad">"Higher on the gas side, so P<sub>gas</sub> = P<sub>atm</sub> + h."</p><p class="ok">The air pushed it there: P<sub>atm</sub> − h.</p><p class="bad">775.2 torr − 12.6 cm</p><p class="ok">Same unit first: 775.2 − 126.</p></div>
+<div class="card" data-k="q" data-id="8a-08" data-ans="11.6" data-unit="m" data-tol="1" data-topic="barometer · different liquid" data-src="new"><div class="pq"><p>On a day when a mercury barometer reads 745 mm, a barometer is built using an oil with a density of 0.875 g/cm³ instead of mercury. How tall is the column of oil, in metres?</p></div>
+      <div class="given"><b>Data:</b> density of mercury = 13.6 g/cm³.</div>
+      <details class="hint"><summary>Hint</summary><div>Both columns balance the same air pressure, so h × ρ is the same for both.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>h<sub>oil</sub> ρ<sub>oil</sub> = h<sub>Hg</sub> ρ<sub>Hg</sub>, so h<sub>oil</sub> = 745 mm × (13.6 / 0.875) = 11,579 mm.<span class="y">Same pressure, so the lighter liquid needs the taller column: the bigger density goes on top.</span></li>
+        <li>11,579 mm × (1 m / 1000 mm) = 11.579 → 11.6 m.</li></ol>
+        <span class="ans">Answer: 11.6 m</span><span class="chk">Check: the oil is lighter than water, so its column must be even taller than the roughly 10 m a water barometer needs.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="One thing changes: the four laws">
+<div class="card" data-k="gate" data-id="8a-11" data-ans="135" data-unit="°C" data-tol="2" data-topic="rigid tank · find the temperature" data-src="new"><div class="pq"><p>A sealed, rigid steel tank of nitrogen has a pressure of 2.85 atm at 18 °C. Its safety valve opens when the pressure reaches 4.00 atm. At what temperature, in °C, does the valve open?</p></div>
+      <div class="given"><b>Formula sheet:</b> K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint</summary><div>Rigid and sealed tells you which two variables cannot change. The other two are directly proportional, but only if the temperature is on a scale that starts at a true zero.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>List the two states. P<sub>1</sub> = 2.85 atm, T<sub>1</sub> = 18 °C. P<sub>2</sub> = 4.00 atm, T<sub>2</sub> = ?. Rigid: V constant. Sealed: n constant.<span class="y">With V and n fixed, only P and T change, which is Gay-Lussac's law.</span></li>
+        <li>T<sub>1</sub> = 18 + 273.15 = 291.15 K.<span class="y">P is proportional to the kelvin temperature, not the Celsius one.</span></li>
+        <li>P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub>, so T<sub>2</sub> = T<sub>1</sub> × (P<sub>2</sub>/P<sub>1</sub>) = 291.15 K × (4.00/2.85) = 408.63 K.<span class="y">The pressure went up, so the temperature must go up: the ratio has the bigger pressure on top.</span></li>
+        <li>Back to Celsius: 408.63 − 273.15 = 135.48 → 135 °C.<span class="y">Three sig figs in 409 K, which is good to the ones place, so the Celsius answer is too.</span></li></ol>
+        <div class="eq">T<sub>2</sub> = 291.15&nbsp;K × <span class="fr"><span>4.00&nbsp;atm</span><span>2.85&nbsp;atm</span></span> = 409&nbsp;K = 135&nbsp;°C</div>
+        <span class="ans">Answer: 135 °C (409 K)</span><span class="chk">Check: if you got 25 °C you used 18 °C in the ratio. A 40% rise in pressure needs a 40% rise in <i>kelvin</i> temperature: 291 K × 1.4 ≈ 409 K.</span>
+      </div></div>
+<div class="card" data-k="idea"><h3>Hold two fixed, the other two are locked</h3><p>T in kelvin, always: a ratio needs a scale with a true zero.</p><ul><li>Squeeze: P up. Boyle, P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub></li><li>Cool a balloon: V down. Charles, V<sub>1</sub>/T<sub>1</sub> = V<sub>2</sub>/T<sub>2</sub></li><li>Heat a closed can: P up. Gay-Lussac (Amontons), P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub></li><li>Blow more in: V up. Avogadro, V<sub>1</sub>/n<sub>1</sub> = V<sub>2</sub>/n<sub>2</sub></li></ul></div>
+<div class="card" data-k="steps"><ol><li>Before and after list, with units.</li><li>Name the constant. Rigid, tank, can: V. Balloon, free piston: P. Its number is a distractor.</li><li>Every T to kelvin (°C + 273.15). Pressures in one unit, volumes in one unit.</li><li>Unknown = old value × ratio. Predict first: up needs a ratio above 1.</li><li>°C asked: subtract 273.15 last.</li></ol></div>
+<div class="card" data-k="ex"><h3>Her slide</h3><p class="q">A spray can holds propellant gas at 1344 torr and 23 °C. Thrown into a fire (475 °C), what is its pressure?</p><ol class="wk"><li>Rigid, sealed: P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub></li><li>T<sub>1</sub> = 23 + 273.15 = 296.15 K</li><li>T<sub>2</sub> = 475 + 273.15 = 748.15 K</li><li>P<sub>2</sub> = 1344 torr × <span class="fr"><span>748.15 K</span><span>296.15 K</span></span> = 3395.3 torr</li></ol><p class="ans">3.40 × 10<sup>3</sup> torr. Three sig figs, from 296 K and 748 K.</p></div>
+<div class="card" data-k="trap"><p class="bad">1344 × 475/23 ≈ 27,800 torr</p><p class="ok">Celsius in a ratio: eight times too big.</p><p class="bad">"20 °C to 40 °C: T doubled, so P doubles."</p><p class="ok">293.15 K to 313.15 K: a 7% rise.</p></div>
+<div class="card" data-k="q" data-id="8a-12" data-ans="677" data-unit="K" data-tol="1" data-topic="constant pressure · find T" data-src="slide"><div class="pq"><p>A sample of xenon gas at a pressure of 0.537 atm and a temperature of 238 °C occupies a volume of 419 mL. If the gas is heated at constant pressure until its volume is 555 mL, calculate the temperature of the gas sample. Give the answer in kelvin.</p></div>
+      <div class="given"><b>Formula sheet:</b> K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint</summary><div>One of the three numbers in the first sentence never enters the calculation. Which variable is constant?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>List: V₁ = 419 mL, T₁ = 238 °C, V₂ = 555 mL, T₂ = ?. P is constant at 0.537 atm, n is constant.<span class="y">The pressure is a distractor: it is the same before and after, so it cancels. V and T change: Charles's law.</span></li>
+        <li>T₁ = 238 + 273.15 = 511.15 K.</li>
+        <li>Predict: the volume went up at constant pressure, so the temperature went <b>up</b>.</li>
+        <li>V₁/T₁ = V₂/T₂, so T₂ = T₁ × (V₂/V₁) = 511.15 K × (555 mL / 419 mL) = 677.06 → 677 K.<span class="y">The volumes can stay in mL because both are in mL and the unit cancels.</span></li></ol>
+        <div class="eq">T₂ = 511.15&nbsp;K × <span class="fr"><span>555&nbsp;<span class="x">mL</span></span><span>419&nbsp;<span class="x">mL</span></span></span> = 677&nbsp;K</div>
+        <span class="ans">Answer: 677 K (which is 677.06 − 273.15 = 404 °C)</span><span class="chk">Check: the volume grew by a factor of 555/419 = 1.32, and 511 K × 1.32 = 677 K. If you used 238 °C in the ratio you got 315, which is neither the kelvin nor the Celsius answer.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="8a-14" data-ans="1.10e3|1104" data-unit="mmHg" data-tol="1" data-topic="constant temperature · unit twist" data-src="new"><div class="pq"><p>A gas occupies 485 mL at a pressure of 98.6 kPa. What pressure, in mmHg, is needed to compress it to 325 mL at constant temperature?</p></div>
+      <div class="given"><b>Formula sheet:</b> 1 atm = 760 mmHg = 101.325 kPa.</div>
+      <details class="hint"><summary>Hint</summary><div>Find P₂ in kPa first (the unit you were given), then convert that one number to mmHg.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>List: P₁ = 98.6 kPa, V₁ = 485 mL, P₂ = ?, V₂ = 325 mL. T and n constant: Boyle.</li>
+        <li>Predict: compressed, so pressure goes <b>up</b>.</li>
+        <li>P₂ = P₁ × (V₁/V₂) = 98.6 kPa × (485 mL / 325 mL) = 147.14 kPa.</li>
+        <li>Convert: 147.14 kPa × (760 mmHg / 101.325 kPa) = 1103.7 → 1.10 × 10³ mmHg.<span class="y">Three sig figs. Converting P₁ to mmHg first and then using Boyle's law gives the same number.</span></li></ol>
+        <span class="ans">Answer: 1.10 × 10³ mmHg</span><span class="chk">Check: 98.6 kPa is about 740 mmHg, and the volume shrank by a factor of about 1.5, so about 740 × 1.5 = 1100 mmHg.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Two changes at once, and amounts">
+<div class="card" data-k="gate" data-id="8a-25" data-ans="4.45" data-unit="L" data-tol="1" data-topic="P and T both change · find V" data-src="new"><div class="pq"><p>A sample of gas occupies 4.25 L at 27 °C and 1.15 atm. What volume does the same sample occupy at 0 °C and 1.00 atm?</p></div>
+      <div class="given"><b>Formula sheet:</b> K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint</summary><div>Handle one change at a time. What does the drop in pressure do to the volume? What does the cooling do? Each is a ratio.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>List: P₁ = 1.15 atm, V₁ = 4.25 L, T₁ = 27 °C = 300.15 K. P₂ = 1.00 atm, V₂ = ?, T₂ = 0 °C = 273.15 K. Same sample, so n is constant.</li>
+        <li>P₁V₁/T₁ = P₂V₂/T₂, so V₂ = V₁ × (P₁/P₂) × (T₂/T₁).<span class="y">Pressure and temperature both change, so no single simple law applies. The combined law handles both at once.</span></li>
+        <li>Reason each ratio: the pressure falls, which makes the volume grow, so the pressure ratio is bigger than 1 (1.15/1.00). The gas cools, which makes the volume shrink, so the temperature ratio is smaller than 1 (273.15/300.15).</li>
+        <li>V₂ = 4.25 L × (1.15 atm / 1.00 atm) × (273.15 K / 300.15 K) = 4.4478 → 4.45 L.</li></ol>
+        <div class="eq">V₂ = 4.25&nbsp;L × <span class="fr"><span>1.15&nbsp;<span class="x">atm</span></span><span>1.00&nbsp;<span class="x">atm</span></span></span> × <span class="fr"><span>273.15&nbsp;<span class="x">K</span></span><span>300.15&nbsp;<span class="x">K</span></span></span> = 4.45&nbsp;L</div>
+        <span class="ans">Answer: 4.45 L</span><span class="chk">Check: the two changes pull in opposite directions (+15% from the pressure, −9% from the cooling), so the answer should be a little above 4.25 L.</span>
+      </div></div>
+<div class="card" data-k="idea"><h3>PV/T never changes for one sample</h3><p>Same gas, two states: PV/T keeps one value. Constants cancel. No R, so units only need to match in pairs. T always in kelvin. Gas added or lost: n goes beside T. Samples at the same T and P: most moles, largest volume.</p><div class="eq">P<sub>1</sub>V<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>/T<sub>2</sub><br>V<sub>2</sub> = V<sub>1</sub> × (P<sub>1</sub>/P<sub>2</sub>) × (T<sub>2</sub>/T<sub>1</sub>)</div></div>
+<div class="card" data-k="ex"><h3>Her slide</h3><p class="q">A helium balloon has a volume of 1.00 × 10<sup>6</sup> L at 22.5 °C and 754 mmHg. What will its volume be at 76.0 mmHg and 240 K?</p><ol class="wk"><li>T<sub>1</sub> = 22.5 + 273.15 = 295.65 K. T<sub>2</sub> is already 240 K.</li><li>Pressure drops, volume up: 754/76.0. Cooling, volume down: 240/295.65.</li><li>V<sub>2</sub> = 1.00 × 10<sup>6</sup> L × <span class="fr"><span>754</span><span>76.0</span></span> × <span class="fr"><span>240</span><span>295.65</span></span><br>= 8.0536 × 10<sup>6</sup> L</li></ol><p class="ans">8.05 × 10<sup>6</sup> L. Her K = °C + 273 gives 8.06 × 10<sup>6</sup>: also correct.</p></div>
+<div class="card" data-k="trap"><p class="bad">× (76.0/754), the order the numbers appeared: 8.2 × 10<sup>4</sup> L.</p><p class="ok">Lower pressure, bigger balloon: ratio above 1.</p><p class="bad">240 K + 273.15</p><p class="ok">Already kelvin. Add nothing.</p></div>
+<div class="card" data-k="q" data-id="8a-20" data-text="CO2|carbon dioxide" data-topic="same T and P · compare samples" data-src="new"><div class="pq"><p>Four gas samples are at the same temperature and pressure: 12.0 g of He; 3.01 × 10²⁴ molecules of N₂; 96.0 g of O₂; 88.0 g of CO₂. Which sample has the <b>smallest</b> volume? Type the formula, like CO2 or He.</p></div>
+      <div class="given"><b>Look-up data:</b> molar masses He 4.003, O₂ 32.00, CO₂ 44.01 g/mol; N<sub>A</sub> = 6.022 × 10²³ per mol.</div>
+      <div class="sol">
+        <ol class="wk"><li>Same T and P: volume is proportional to moles. Convert each sample to moles.</li>
+        <li>He: 12.0 g ÷ 4.003 g/mol = 3.00 mol.</li>
+        <li>N₂: 3.01 × 10²⁴ ÷ 6.022 × 10²³ per mol = 5.00 mol.</li>
+        <li>O₂: 96.0 g ÷ 32.00 g/mol = 3.00 mol.</li>
+        <li>CO₂: 88.0 g ÷ 44.01 g/mol = 2.00 mol.</li>
+        <li>Fewest moles: CO₂. Largest volume: N₂. He and O₂ tie.</li></ol>
+        <span class="ans">Answer: CO₂ (2.00 mol)</span><span class="chk">Check: 12.0 g of helium and 96.0 g of oxygen fill the same volume, although one sample is eight times heavier. Only the count of molecules matters.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="One state: PV = nRT">
+<div class="card" data-k="gate" data-id="8a-46" data-ans="6.44" data-unit="L" data-tol="2" data-topic="volume of a known mass of gas" data-src="new"><div class="pq"><p>What volume does 8.00 g of O₂ occupy at 25 °C and 0.950 atm?</p></div>
+      <div class="given"><b>Formula sheet:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15; at STP (0 °C, 1 atm) 1 mol of gas = 22.4 L. Molar mass O₂ = 32.00 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Before you reach for 22.4 L/mol, check the two conditions it requires against the two conditions in the question.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>n = 8.00 g × (1 mol / 32.00 g) = 0.250 mol.</li>
+        <li>Is this STP? No: 25 °C is not 0 °C and 0.950 atm is not 1 atm. So 22.4 L/mol does not apply.<span class="y">22.4 L is the volume of a mole at exactly 0 °C and 1 atm. A warmer gas at lower pressure takes more room.</span></li>
+        <li>One state, so PV = nRT. T = 25 + 273.15 = 298.15 K.</li>
+        <li>V = nRT/P = (0.250 mol)(0.08206 L·atm/mol·K)(298.15 K) / (0.950 atm) = 6.4385 → 6.44 L.</li></ol>
+        <span class="ans">Answer: 6.44 L</span><span class="chk">Check: the shortcut would give 0.250 × 22.4 = 5.60 L, which is 13% too small. If you got 5.60 L, this section is for you.</span>
+      </div></div>
+<div class="card" data-k="idea"><h3>One snapshot, and R sets the units</h3><p>One P, V, T and amount: know three, get the fourth. R = 0.08206 L·atm/mol·K forces atm, L, mol and K. Which gas it is does not matter. STP is 0 °C and 1 atm: 1 mol of any gas is 22.4 L there.</p><div class="eq">PV = nRT</div></div>
+<div class="card" data-k="steps"><ol><li>One set of conditions: PV = nRT. A before and after: combined law.</li><li>Convert first: torr ÷ 760, mL ÷ 1000, °C + 273.15, grams ÷ molar mass.</li><li>Solve in symbols, plug in with units. Only the unknown's unit survives.</li><li>Finish: mol × molar mass = grams. K − 273.15 = °C.</li></ol></div>
+<div class="card" data-k="ex"><h3>Her slide</h3><p class="q">A 939 mL bag is filled with nitrogen at 0.640 atm and 300 K. How many grams of N<sub>2</sub> are needed? N<sub>2</sub> = 28.02 g/mol.</p><ol class="wk"><li>V = 0.939 L. T is already 300 K.</li><li>n = PV/RT<br>= <span class="fr"><span>0.640 atm × 0.939 L</span><span>0.08206 L·atm/mol·K × 300 K</span></span><br>= 0.024411 mol</li><li>0.024411 mol × 28.02 g/mol = 0.68401 g</li></ol><p class="ans">0.684 g of N<sub>2</sub> (0.7 g if 300 K counts as one sig fig).</p></div>
+<div class="card" data-k="trap"><p class="bad">V = (2.00)(0.08206)(25)/(745) = 0.0055 L</p><p class="ok">298.15 K and 745/760 atm: 49.9 L.</p><p class="bad">14.01 g/mol for nitrogen gas.</p><p class="ok">N<sub>2</sub> is 28.02.</p></div>
+<div class="card" data-k="q" data-id="8a-35" data-ans="38.1" data-unit="L" data-tol="1" data-topic="find volume · xenon" data-src="slide"><div class="pq"><p>What volume is occupied by a 1.70 mol sample of xenon gas at a temperature of 0 °C and a pressure of 1 atm?</p></div>
+      <div class="given"><b>Formula sheet:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15; at STP (0 °C, 1 atm) 1 mol of gas = 22.4 L.</div>
+      <details class="hint"><summary>Hint</summary><div>Do those two conditions have a name? If so there are two routes, and they must agree.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>0 °C and 1 atm is STP. Route 1, PV = nRT: V = nRT/P = (1.70 mol)(0.08206 L·atm/mol·K)(273.15 K) / (1 atm) = 38.105 → 38.1 L.</li>
+        <li>Route 2, molar volume: 1.70 mol × (22.4 L / 1 mol) = 38.08 → 38.1 L.<span class="y">22.4 L/mol is RT/P already worked out for exactly these conditions, so it is allowed here.</span></li></ol>
+        <span class="ans">Answer: 38.1 L</span><span class="chk">Check: both routes agree. The "0 °C" and "1 atm" are the defined STP conditions, so they do not limit the sig figs. The answer has the three sig figs of 1.70 mol. The gas being xenon made no difference.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Molar mass and density">
+<div class="card" data-k="gate" data-id="8a-54" data-ans="1.80" data-unit="g/L" data-tol="1" data-topic="density of a known gas" data-src="new"><div class="pq"><p>What is the density of CO₂ gas, in g/L, at 25 °C and 1.00 atm?</p></div>
+      <div class="given"><b>Formula sheet:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15. Molar mass CO₂ = 44.01 g/mol.</div>
+      <details class="hint"><summary>Hint</summary><div>Density is grams per litre. Imagine exactly 1 L of the gas. How many moles are in it? How many grams is that?</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Take exactly 1 L of the gas. Moles in it: n = PV/(RT) = (1.00 atm × 1 L) / (0.08206 L·atm/mol·K × 298.15 K) = 0.040873 mol.<span class="y">Density is mass per litre, so find what one litre holds.</span></li>
+        <li>Mass of that litre: 0.040873 mol × 44.01 g/mol = 1.7988 g.</li>
+        <li>Density = 1.7988 g per 1 L → 1.80 g/L.</li></ol>
+        <div class="eq">d = <span class="fr"><span>PM</span><span>RT</span></span> = <span class="fr"><span>(1.00&nbsp;atm)&#8203;(44.01&nbsp;g/mol)</span><span>(0.08206&nbsp;L·atm/mol·K)&#8203;(298.15&nbsp;K)</span></span> = 1.80&nbsp;g/L</div>
+        <span class="ans">Answer: 1.80 g/L</span><span class="chk">Check: steps 1 to 3 in one line are P × M ÷ (RT), which is the formula this section derives. Gas densities are a few grams per litre, about a thousand times smaller than liquids (water is 1000 g/L).</span>
+      </div></div>
+<div class="card" data-k="idea"><h3>Put grams into the gas law</h3><p>n = m/M. The gas law counts the moles, a balance gives the grams: M = grams ÷ moles. Density is grams per litre. It rises with P and M and falls as T rises.</p><div class="eq">M = mRT/PV<br>d = PM/RT<br>M = dRT/P</div></div>
+<div class="card" data-k="steps"><ol><li>Mass and volume given: n = PV/RT, then M = grams ÷ moles.</li><li>Density, formula forgotten: take 1 L. n = P(1 L)/RT, then grams = n × M.</li><li>Molecular formula: M ÷ empirical-formula mass is a whole number. Multiply the subscripts by it.</li></ol></div>
+<div class="card" data-k="ex"><h3>Her slide</h3><p class="q">A 15.5 g sample of an unknown gas occupies 5.75 L at 25 °C and 1.08 atm. Calculate its molar mass.</p><ol class="wk"><li>T = 25 + 273.15 = 298.15 K</li><li>n = PV/RT<br>= <span class="fr"><span>1.08 atm × 5.75 L</span><span>0.08206 L·atm/mol·K × 298.15 K</span></span><br>= 0.25382 mol</li><li>M = 15.5 g ÷ 0.25382 mol = 61.07 g/mol</li></ol><p class="ans">61.1 g/mol. Her K = °C + 273 gives 61.0: also correct.</p></div>
+<div class="card" data-k="trap"><p class="bad">15.5 g ÷ 5.75 L = 2.70, "the molar mass".</p><p class="ok">That is the density in g/L. Molar mass needs the moles.</p><p class="bad">M = d × 22.4 away from STP.</p><p class="ok">Only at 0 °C and 1 atm. Otherwise M = dRT/P.</p></div>
+<div class="card" data-k="q" data-id="8a-55" data-ans="59.6" data-unit="g/mol" data-tol="1" data-topic="molar mass from density" data-src="slide"><div class="pq"><p>A sample of an unknown gas is found to have a density of 1.62 g/L at a pressure of 0.716 atm and a temperature of 48 °C. Calculate the molar mass of this gas.</p></div>
+      <div class="given"><b>Formula sheet:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15.</div>
+      <details class="hint"><summary>Hint</summary><div>If no formula comes to mind, imagine exactly 1 L of the gas. You know its mass. Find its moles.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>List: d = 1.62 g/L, P = 0.716 atm, T = 48 + 273.15 = 321.15 K, M = ?.</li>
+        <li>M = dRT/P = (1.62 g/L)(0.08206 L·atm/mol·K)(321.15 K) / (0.716 atm) = 59.63 → 59.6 g/mol.</li>
+        <li>Two-step route: 1 L has a mass of 1.62 g and holds n = (0.716 atm × 1 L)/(0.08206 L·atm/mol·K × 321.15 K) = 0.027169 mol. M = 1.62 g ÷ 0.027169 mol = 59.6 g/mol.<span class="y">Same numbers in the same places. The formula is the two steps written as one.</span></li></ol>
+        <div class="eq">M = <span class="fr"><span>(1.62&nbsp;g/<span class="x">L</span>)&#8203;(0.08206&nbsp;<span class="x">L·atm</span>/mol·<span class="x">K</span>)&#8203;(321.15&nbsp;<span class="x">K</span>)</span><span>0.716&nbsp;<span class="x">atm</span></span></span> = 59.6&nbsp;g/mol</div>
+        <span class="ans">Answer: 59.6 g/mol</span><span class="chk">Check: the units cancel to g/mol. The tempting d × 22.4 = 36.3 g/mol is wrong because 48 °C and 0.716 atm is not STP: the gas is warm and at low pressure, so each litre holds few moles, and those few moles must be heavy to weigh 1.62 g.</span>
+      </div></div>
+<div class="card" data-k="q" data-id="8a-61" data-text="C2H2" data-topic="molecular formula from gas data" data-src="new"><div class="pq"><p>A gaseous compound is 92.26% C and 7.74% H by mass. A 1.10 g sample occupies 1.02 L at 20 °C and 0.995 atm. What is its molecular formula? Type it like C3H6.</p></div>
+      <div class="given"><b>Formula sheet:</b> R = 0.08206 L·atm/mol·K; K = °C + 273.15. Atomic masses: C 12.01, H 1.008.</div>
+      <details class="hint"><summary>Hint</summary><div>Two separate jobs: the empirical formula from the percentages, and the molar mass from the gas data. Then divide.</div></details>
+      <div class="sol">
+        <ol class="wk"><li>Empirical formula. In 100 g: 92.26 g C ÷ 12.01 g/mol = 7.682 mol C. 7.74 g H ÷ 1.008 g/mol = 7.68 mol H. Ratio 1 : 1, so CH, mass 12.01 + 1.008 = 13.02 g/mol.</li>
+        <li>Moles of the sample: T = 293.15 K. n = PV/(RT) = (0.995 atm × 1.02 L) / (0.08206 L·atm/mol·K × 293.15 K) = 0.042189 mol.</li>
+        <li>Molar mass: 1.10 g ÷ 0.042189 mol = 26.07 → 26.1 g/mol.</li>
+        <li>Units per molecule: 26.1 ÷ 13.02 = 2.00. Molecular formula (CH)₂ = C₂H₂.</li></ol>
+        <span class="ans">Answer: C₂H₂ (acetylene, 26.04 g/mol)</span><span class="chk">Check: 2(12.01) + 2(1.008) = 26.04 g/mol, matching the measured 26.1. Benzene, C₆H₆, has the same empirical formula, CH. Only the molar mass tells them apart.</span>
+      </div></div>
+</section>
+<section class="sec" data-title="Recap">
+<div class="card" data-k="recap"><h3>Carry into the exam</h3><ul><li>1 atm = 760 mmHg = 760 torr = 101,325 Pa = 101.325 kPa. 1 bar = 10<sup>5</sup> Pa. All exact.</li><li>Manometer: low side pushes harder. Closed: P = h. Open: P<sub>atm</sub> ± h.</li><li>Boyle P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub> (n, T fixed). Charles V<sub>1</sub>/T<sub>1</sub> = V<sub>2</sub>/T<sub>2</sub> (n, P fixed). Gay-Lussac P<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>/T<sub>2</sub> (n, V fixed). Avogadro V<sub>1</sub>/n<sub>1</sub> = V<sub>2</sub>/n<sub>2</sub> (P, T fixed).</li><li>Two states: P<sub>1</sub>V<sub>1</sub>/T<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>/T<sub>2</sub>. Cross out constants. Units match in pairs.</li><li>K = °C + 273.15, always.</li><li>One state: PV = nRT, R = 0.08206 L·atm/mol·K. Atm, L, mol, K.</li><li>STP: 0 °C, 1 atm, 22.4 L/mol. Nowhere else.</li><li>M = mRT/PV. d = PM/RT. M = dRT/P.</li><li>Same T, P: d follows M.</li></ul></div>
+</section>
+</main>
+<script src="pages.js"></script><script src="decks.js"></script><script src="deck.js"></script></body></html>

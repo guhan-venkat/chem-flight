@@ -32,7 +32,9 @@ img,svg{max-width:100%;height:auto}
 .dh .mid{flex:1;min-width:0}
 .dh .bar{height:6px;border-radius:3px;background:var(--soft);overflow:hidden}
 .dh .bar i{display:block;height:100%;width:0;background:var(--teal);border-radius:3px;transition:width .2s}
-.dh .where{font-size:12.5px;color:var(--muted);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dh .where{font-size:12.5px;color:var(--muted);margin-top:5px;display:flex;gap:8px;white-space:nowrap}
+.dh .where .wt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.dh .where .wn{flex:none;font-variant-numeric:tabular-nums}
 .dh .where b{color:var(--ink);font-weight:600}
 
 /* ---------- card area ---------- */
@@ -41,7 +43,7 @@ main.deck{position:relative;flex:1;min-height:0;overflow-y:auto;-webkit-overflow
 .card{display:none;max-width:680px;margin:0 auto;padding:18px max(18px,env(safe-area-inset-right)) 28px max(18px,env(safe-area-inset-left))}
 .card.on{display:block}
 .card>*+*{margin-top:12px}
-.kind{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--muted)}
+.kind{display:inline-block;justify-self:start;align-self:start;width:max-content;max-width:100%;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--muted)}
 .kind.gate{background:var(--amber-soft);color:var(--amber)} .kind.q{background:var(--blue-soft);color:var(--blue)}
 .kind.ex{background:var(--teal-soft);color:var(--teal)} .kind.trap{background:var(--red-soft);color:var(--red)}
 .kind.recap{background:var(--hl);color:var(--ink)}
@@ -196,3 +198,20 @@ body.printing .card{display:block;padding:10px 4px;border-bottom:1px solid #ccd;
 body.printing .sol{display:block;font-size:14.5px} body.printing .fa{display:block}
 body.printing .sechead{font-size:20px;font-weight:800;margin:14px 4px 0;break-after:avoid}
 @page{size:6in 10.5in;margin:0.35in 0.32in}
+
+.card:not([data-k=q]):not([data-k=gate]) img{max-height:24vh;width:auto;max-width:100%;display:block;margin:6px auto}
+/* ---------- drawings copied from the lessons (same tokens as base.css) ---------- */
+.fig,figure{--card:#FFFFFF;--red:#C2352F;--ink:#141C26;--muted:#5E6A7A;--blue:#2457D6;--teal:#0B8574;--amber:#A86308;--grid:#DFE5EC;--blue-soft:rgba(36,87,214,.14);--teal-soft:rgba(11,133,116,.16);--amber-soft:rgba(178,107,18,.16)}
+.fig svg{display:block;width:100%;height:auto;margin:0 auto}
+svg text{fill:var(--ink);font-family:var(--mono);font-size:13px}
+.g-grid{stroke:var(--rule);stroke-width:1} .g-axis{stroke:var(--muted);stroke-width:1.2}
+.s-ink{stroke:var(--ink);fill:none;stroke-width:2}
+.s-blue{stroke:var(--blue);fill:none;stroke-width:3} .s-teal{stroke:var(--teal);fill:none;stroke-width:3} .s-amber{stroke:var(--amber);fill:none;stroke-width:3}
+.f-blue{fill:var(--blue-soft)} .f-teal{fill:var(--teal-soft)} .f-amber{fill:var(--amber-soft)}
+.dot{fill:var(--ink)} .dot-blue{fill:var(--blue)}
+.t-blue{fill:var(--blue)!important} .t-teal{fill:var(--teal)!important} .t-amber{fill:var(--amber)!important} .t-muted{fill:var(--muted)!important}
+.t-b{font-weight:600}
+.kind.steps{display:inline-block;padding:3px 9px;counter-reset:none}
+ol.choices{grid-template-columns:minmax(0,1fr)}
+ol.choices li{min-width:0;overflow-wrap:anywhere}
+ol.choices li *{white-space:normal!important}
