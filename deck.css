@@ -47,6 +47,7 @@ main.deck{position:relative;flex:1;min-height:0;overflow-y:auto;-webkit-overflow
 .kind.gate{background:var(--amber-soft);color:var(--amber)} .kind.q{background:var(--blue-soft);color:var(--blue)}
 .kind.ex{background:var(--teal-soft);color:var(--teal)} .kind.trap{background:var(--red-soft);color:var(--red)}
 .kind.recap{background:var(--hl);color:var(--ink)}
+.kind.pk{background:var(--ink);color:var(--card)}
 .card h3{font-size:22px;line-height:1.2;font-weight:750;letter-spacing:-.01em}
 .card p{overflow-wrap:anywhere}
 .card ul,.card ol{padding-left:22px;display:grid;gap:8px}

@@ -14,11 +14,17 @@
   const COARSE = matchMedia("(pointer:coarse)").matches || /[?&]touch=1/.test(location.search);
   const pgOf = id => id.replace(/-[^-]*$/, "");
   const pageTitle = p => { const r = PAGES.find(x => x[0] === p + ".html"); return r ? r[1] : p; };
+  // The teacher's review packet is the scope (12-13). TRACK is the packet in her order; MORE is the older, wider material.
   const TRACK = [
-    ["Chapter 9 · thermochemistry", "20 to 40% of the exam. Do these first.", ["9a", "9b", "9c", "9d", "9mix"]],
-    ["Chapters 1, 2, 6, 7, 8 · calculations and naming", "", ["1", "2", "6a", "6b", "7a", "7b", "8a", "8b", "mix1"]],
-    ["Chapters 3, 4, 5 · atoms, bonding, shapes", "", ["3a", "3b", "4a", "4b", "5", "mix2"]],
-    ["Exam rehearsal", "Flash cards for the flight, mock finals on paper at home.", ["cheat", "restart", "mock1", "mock2"]]
+    ["Part 1 · Chapter 9 · 40% of the exam", "Her 19 review problems, in her order.", ["p1a", "p1b", "p1c", "p1d", "r1"]],
+    ["Part 2 · Chapters 1 to 8 · 60% of the exam", "Her seven worksheets, plus the topics on her list that have no worksheet problem.", ["w1", "w2", "w3", "w3b", "w4", "w5", "w7", "w12", "r2", "r3"]],
+    ["Last look", "", ["cheat"]]
+  ];
+  const MORE = [
+    ["Chapter 9", "", ["9a", "9b", "9c", "9d", "9mix"]],
+    ["Chapters 1, 2, 6, 7, 8", "", ["1", "2", "6a", "6b", "7a", "7b", "8a", "8b", "mix1"]],
+    ["Chapters 3, 4, 5", "", ["3a", "3b", "4a", "4b", "5", "mix2"]],
+    ["Older mixed sets and mock finals", "", ["restart", "mock1", "mock2"]]
   ];
   const ORDER = [].concat(...TRACK.map(g => g[2]));
 
@@ -35,7 +41,9 @@
       const normNum = t => String(t).trim().toLowerCase().replace(/[−–]/g, "-").replace(/[\s,]/g, "").replace(/[x×*]10\^?\(?(-?\d+)\)?/, "e$1").replace(/e\+/, "e").replace(/^\+/, "");
       const keys = d.text.split("|");
       const ok = keys.some(t => numLike(t) ? normNum(t) === normNum(raw) : norm(t) === norm(raw));
-      const isFormula = t => /^(\d*[A-Z][a-z]?\d*|[()\[\]·.^+\-−\s]|\d)+(\((aq|s|l|g)\))?$/.test(t) && /[A-Z]/.test(t) && !/^[A-Z][a-z]+$/.test(t);
+      const ELS = new Set("H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U".split(" "));
+      const isFormula = t => /^(\d*[A-Z][a-z]?\d*|[()\[\]·.^+\-−\s]|\d)+(\((aq|s|l|g)\))?$/.test(t) && /[A-Z]/.test(t) && !/^[A-Z][a-z]+$/.test(t)
+        && !(/\s/.test(t) && !/[\d()]/.test(t)) && (t.match(/[A-Z][a-z]?/g) || []).every(e => ELS.has(e));  // letter codes like "E C HO" or "BD" are not formulas
       const strip = t => String(t).replace(/[−–]/g, "-").replace(/[\s_·.]/g, "");
       let caps = "";
       if (ok) { const hit = keys.filter(t => !numLike(t) && norm(t) === norm(raw)); if (hit.length && hit.every(isFormula) && !hit.some(t => strip(t) === strip(raw))) caps = hit[0]; }
@@ -98,27 +106,27 @@
       const p = deckProgress(pick), d = DECKS[pick];
       box.innerHTML = '<a class="cont" href="d-' + pick + '.html"><small>' + (last && last.deck === pick ? "Continue" : "Start here") + '</small><b>' + esc(d.title) + '</b><span>' + (last && last.deck === pick ? "card " + (last.pos + 1) + " of " + last.n + " · " : "") + p.done + " of " + p.total + ' problems done</span></a>';
     }
-    const tr = $("#track");
-    if (tr) TRACK.forEach(g => {
+    const tracks = (tr, T) => { if (tr) T.forEach(g => {
       tr.appendChild(h("div", "grp", esc(g[0]) + (g[1] ? "<small>" + esc(g[1]) + "</small>" : "")));
       const rows = h("div", "rows");
       g[2].forEach(n => {
         const d = DECKS[n];
         if (d) {
           const p = deckProgress(n), pct = p.total ? Math.round(100 * p.done / p.total) : 0, fin = p.total && p.done >= p.total;
-          const a = h("a", "rowi" + (fin ? " done" : ""), "<b>" + esc(d.title) + "</b><span>" + (d.kind === "sprint" ? "about " + d.min + " min · " : "") + (p.total ? p.total + (d.flash && !(d.probs || []).length ? " cards" : " problems") : "one page") + "</span><em>" + (fin ? "done ✓" : p.done ? p.done + " / " + p.total : "") + "</em>" + (p.total ? '<div class="pb"><i style="width:' + pct + '%"></i></div>' : ""));
+          const a = h("a", "rowi" + (fin ? " done" : ""), "<b>" + esc(d.title) + "</b><span>" + (d.kind === "sprint" || d.kind === "packet" ? "about " + d.min + " min · " : "") + (p.total ? p.total + (d.flash && !(d.probs || []).length ? " cards" : " problems") : "one page") + "</span><em>" + (fin ? "done ✓" : p.done ? p.done + " / " + p.total : "") + "</em>" + (p.total ? '<div class="pb"><i style="width:' + pct + '%"></i></div>' : ""));
           a.href = "d-" + n + ".html"; rows.appendChild(a);
         } else if (PAGES.some(x => x[0] === n + ".html")) {
           const a = h("a", "rowi", "<b>" + esc(pageTitle(n)) + "</b><span>long form only for now</span><em></em>"); a.href = n + ".html"; rows.appendChild(a);
         }
       });
       tr.appendChild(rows);
-    });
+    }); };
+    tracks($("#track"), TRACK); tracks($("#more"), MORE);
     return;
   }
 
   /* ================= DECK ================= */
-  const NAME = B.dataset.deck, PAGE = B.dataset.page, AUTO = !!B.dataset.auto, TITLE = B.dataset.title || NAME;
+  const NAME = B.dataset.deck, PAGE = B.dataset.page, AUTO = !!B.dataset.auto, TITLE = B.dataset.title || NAME, PACKETDECK = B.dataset.kind === "packet";
   const main = $("main.deck"), secs = $$("section.sec", main), cards = [];
   secs.forEach((s, si) => $$(".card", s).forEach(c => { if (c.parentNode === s) { c._s = si; cards.push(c); } }));
   const isQ = c => c.dataset.k === "q" || c.dataset.k === "gate";
@@ -146,7 +154,9 @@
     const k = c.dataset.k; if (k === "done") return;
     const lab = h("span", "kind " + k, LABEL[k] || k);
     if (isQ(c)) {
-      lab.textContent = (k === "gate" ? "Try it cold" : "Practice") + " · " + (probs.indexOf(c) + 1) + " of " + probs.length;
+      const src = c.dataset.src, pk = c.dataset.pk;
+      lab.textContent = (src === "packet" ? "Her packet" + (pk ? " · " + pk : "") : src === "twin" && PACKETDECK ? (pk === "On her list" ? "On her list" : "Twin · new numbers") : src === "mock" ? "Rehearsal" : k === "gate" ? "Try it cold" : "Practice") + " · " + (probs.indexOf(c) + 1) + " of " + probs.length;
+      if (src === "packet") lab.classList.add("pk");
       const sol = $(".sol", c), v = h("div", "verdict"), tp = h("div", "topic");
       if (sol) { c.insertBefore(v, sol); c.insertBefore(tp, sol); const more = h("button", "more", "See the full working"); more.type = "button"; more.onclick = () => { sol.classList.remove("fold"); }; sol.appendChild(more); } else { c.appendChild(v); c.appendChild(tp); }
       $$("ol.choices li", c).forEach((li, i) => li.onclick = () => { if (S(c.dataset.id).done) return; $$("ol.choices li", c).forEach(x => x.classList.remove("sel")); li.classList.add("sel"); c._pick = "ABCDEF"[i]; paint(); });
@@ -221,6 +231,7 @@
       (probs.length ? '<div class="stat"><span class="g">' + r2 + " first try</span><span>" + r1 + ' partly</span><span class="r">' + r0 + " missed</span>" + (un ? "<span>" + un + " not done</span>" : "") + "</div>" : "") +
       (flashes.length ? '<div class="stat"><span class="g">' + fg + " from memory</span><span>" + fm + " to redo</span></div>" : "") +
       (redo.length ? "<p>Redo these before you move on. Tap one to go back to it.</p>" : (probs.length ? "<p>Clean sweep. Move on.</p>" : "")) + '<ul class="misslist"></ul>' +
+      (PACKETDECK && PAGES.some(x => x[0] === PAGE + ".html") ? '<p class="note">Her problems, the twins and the rehearsal set with full answers on one scrolling page: <a href="' + PAGE + '.html">answer key</a>.</p>' : "") +
       (DECKS[PAGE + "-more"] && !AUTO ? '<p class="note">Want more of this lesson? <a href="d-' + PAGE + '-more.html">All ' + DECKS[PAGE + "-more"].probs.length + ' practice problems</a> or the <a href="' + PAGE + '.html">full long-form lesson</a>.</p>' : "") + "</div>";
     const ul = $(".misslist", doneCard);
     redo.slice(0, 40).forEach(([c, i, why, fl]) => { const b = h("button", "", (fl ? "Card " : "Problem ") + (i + 1) + " · " + why + (c.dataset.topic ? " · " + esc(c.dataset.topic) : "")); b.type = "button"; b.onclick = () => { if (!fl) { const s = S(c.dataset.id); if (s.done) { const star = s.star; Object.keys(s).forEach(k => delete s[k]); if (star) s.star = star; saveS(c.dataset.id); } c._val = undefined; c._pick = undefined; } else delete D.flash[cards.indexOf(c)]; show(cards.indexOf(c)); }; ul.appendChild(h("li")).appendChild(b); });
@@ -293,7 +304,7 @@
     secs.forEach((s, si) => { const first = cards.findIndex(c => c._s === si), qs = probs.filter(c => c._s === si), dn = qs.filter(c => { const x = peek(c.dataset.id); return x && x.done; }).length;
       const b = h("button", "li" + (cards[cur]._s === si ? " cur" : ""), esc(s.dataset.title) + "<em>" + (qs.length ? dn + " / " + qs.length : "") + "</em>"); b.type = "button"; b.onclick = () => { closeSheets(); show(first); }; inn.appendChild(b); });
     inn.appendChild(h("h4", "", "Go to"));
-    if (!AUTO && PAGES.some(x => x[0] === PAGE + ".html")) { const a = h("a", "li", "Full lesson (long form)<em>all the detail</em>"); a.href = PAGE + ".html"; inn.appendChild(a); }
+    if (!AUTO && PAGES.some(x => x[0] === PAGE + ".html")) { const a = h("a", "li", PACKETDECK ? "Answer key on one page<em>her problems, twins, rehearsal</em>" : "Full lesson (long form)<em>all the detail</em>"); a.href = PAGE + ".html"; inn.appendChild(a); }
     if (AUTO && PAGES.some(x => x[0] === PAGE + ".html")) { const a = h("a", "li", "Same set as one long page"); a.href = PAGE + ".html"; inn.appendChild(a); }
     const hm = h("a", "li", "Home"); hm.href = "index.html"; inn.appendChild(hm);
     B.appendChild(menu); shade.classList.add("on");

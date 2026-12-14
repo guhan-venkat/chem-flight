@@ -1,6 +1,18 @@
 /* Reading order. [file, title] */
 window.PAGES = [
   ["index.html", "Start here"],
+  ["p1a.html", "Packet · Part 1 · #1 to 5 · Heat and q = mcΔT"],
+  ["p1b.html", "Packet · Part 1 · #6 to 12 · Calorimetry"],
+  ["p1c.html", "Packet · Part 1 · #13 to 15 · Internal energy, heat of reaction"],
+  ["p1d.html", "Packet · Part 1 · #16 to 19 · ΔH three ways"],
+  ["w1.html", "Packet · WS#1 · Introduction to chemistry"],
+  ["w2.html", "Packet · WS#2 · The atom"],
+  ["w3.html", "Packet · WS#3 · Electron configurations"],
+  ["w3b.html", "Packet · Chapter 3 list · no worksheet problem"],
+  ["w4.html", "Packet · WS#4 · Bonding"],
+  ["w5.html", "Packet · WS#5 · Names and formulas"],
+  ["w7.html", "Packet · WS#7 · Chemical reactions"],
+  ["w12.html", "Packet · WS#12 · Gas laws"],
   ["9a.html", "9A · Heat, temperature, q = mcΔT"],
   ["9b.html", "9B · Calorimetry"],
   ["9c.html", "9C · First law, work, enthalpy"],
