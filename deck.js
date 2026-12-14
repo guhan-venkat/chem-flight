@@ -101,7 +101,7 @@
     });
     const last = LS.get("cfd_last", null), box = $("#cont");
     const firstOpen = ORDER.find(n => { const p = deckProgress(n); return p && p.total && p.done < p.total; });
-    const pick = (last && DECKS[last.deck]) ? last.deck : firstOpen;
+    const pick = (last && DECKS[last.deck] && ORDER.includes(last.deck)) ? last.deck : firstOpen;  // an older chapter deck is not where to continue: the packet is
     if (box && pick) {
       const p = deckProgress(pick), d = DECKS[pick];
       box.innerHTML = '<a class="cont" href="d-' + pick + '.html"><small>' + (last && last.deck === pick ? "Continue" : "Start here") + '</small><b>' + esc(d.title) + '</b><span>' + (last && last.deck === pick ? "card " + (last.pos + 1) + " of " + last.n + " · " : "") + p.done + " of " + p.total + ' problems done</span></a>';
