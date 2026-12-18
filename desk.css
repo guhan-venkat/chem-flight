@@ -1,0 +1,107 @@
+/* Desk (MacBook) layout for the packet pages. Loads after base.css. Sidebar of units and sections, one wide reading column. */
+body.desk{font-size:16.5px}
+body.desk .offl{display:none}
+.dside{position:fixed;top:46px;bottom:0;left:0;width:272px;overflow-y:auto;background:var(--card);border-right:1px solid var(--rule);
+  padding:14px 12px 40px;display:grid;align-content:start;gap:10px;font-size:13.5px;z-index:4}
+.dside a{color:var(--ink);text-decoration:none}
+.dside .home{font-family:var(--f-display);font-weight:700;font-size:16px;padding:2px 6px}
+.dside .units{display:grid;gap:2px}
+.dside .ph2{font-family:var(--f-math);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 6px 4px}
+.dside a.u{padding:5px 8px;border-radius:5px;line-height:1.3}
+.dside a.u:hover{background:var(--paper)}
+.dside a.u.here{background:var(--ink);color:var(--card);font-weight:600}
+.dside nav.secs{display:grid;gap:1px;margin:4px 0 8px 8px;padding-left:8px;border-left:2px solid var(--rule)}
+.dside nav.secs a{display:grid;grid-template-columns:22px 1fr auto;gap:4px;padding:4px 6px;border-radius:4px;line-height:1.3;font-size:13px}
+.dside nav.secs a:hover{background:var(--paper)}
+.dside nav.secs a.on{background:var(--blue-soft);color:var(--ink);font-weight:600}
+.dside nav.secs .nn{font-family:var(--f-math);font-size:11px;color:var(--muted);padding-top:2px}
+.dside nav.secs em{font-style:normal;font-family:var(--f-math);font-size:10.5px;color:var(--muted);padding-top:2px;white-space:nowrap}
+.dside nav.secs em.all{color:var(--good)}
+.dside .keys{font-size:12px;color:var(--muted);border-top:1px solid var(--rule);padding:10px 6px 0;line-height:1.5}
+.dside .keys b{display:block;font-family:var(--f-math);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.dwrap{max-width:940px;margin-left:max(296px,calc(50vw - 470px + 136px));margin-right:auto;padding-top:22px}
+.dwrap.wide{margin-left:auto;max-width:1060px}
+body.desk .sheet{padding:30px 44px;gap:20px}
+body.desk .pset{margin-inline:0}
+body.desk p{max-width:76ch}
+.meta{font-size:14px;color:var(--muted)}
+.meta a{color:var(--blue)}
+/* sections */
+.dsec{display:grid;gap:18px;scroll-margin-top:60px;padding-top:8px}
+.dsec+.dsec{border-top:3px solid var(--ink);padding-top:26px;margin-top:10px}
+.dsec h2{border:0;padding:0;margin:0;font-size:28px}
+.dhead{display:grid;gap:6px}
+.bul{display:flex;flex-wrap:wrap;gap:6px}
+.bul span{font-family:var(--f-math);font-size:12px;border:1px solid var(--teal);color:var(--teal);background:var(--teal-soft);border-radius:999px;padding:2px 10px}
+.bul span::before{content:"her list: ";opacity:.75}
+.blk{display:grid;gap:10px}
+.bl{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:4px}
+.bl b{font-family:var(--f-math);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.bl span{font-size:13.5px;color:var(--muted)}
+.her .bl b{color:var(--red)} .method .bl b{color:var(--blue)} .traps .bl b{color:var(--red)} .und .bl b{color:var(--teal)}
+.twins .bl b,.forms .bl b{color:var(--amber)} .sayback .bl b{color:var(--ink)}
+.mcard{border:1px solid var(--rule);border-left:4px solid var(--blue);border-radius:0 6px 6px 0;padding:12px 16px;background:var(--card);display:grid;gap:8px}
+.mcard ol,.mcard ul{margin:0;padding-left:22px;display:grid;gap:5px}
+.mcard.idea{border-left-color:var(--teal)}
+.mcard.ex{border-left-color:var(--amber)}
+.traps .pair>div>div{display:block}
+.mnote{font-size:15px;color:var(--muted)}
+.understand{display:grid;gap:14px}
+.understand .idea{font-size:18px;font-weight:600}
+.understand .going p+p,.understand .why p+p{margin-top:8px}
+.understand .why b.lab{display:none}
+.understand .type>span{display:block}
+.understand .type .ex{margin-top:6px}
+.understand ol.wk{margin:0}
+.pending{border:1px dashed var(--amber);background:var(--amber-soft);border-radius:6px;padding:10px 14px;font-size:14.5px}
+.recap .rbox{border:2px solid var(--ink);border-radius:6px;padding:14px 18px}
+.recap .rbox h3{display:none}
+.recap .rbox ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.rehearse .lede{font-size:16px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.pager a{color:var(--blue);text-decoration:none;font-family:var(--f-math);font-size:14px}
+/* home */
+.dcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.dcard{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;display:grid;gap:4px;color:var(--ink);text-decoration:none;background:var(--card)}
+.dcard:hover{border-color:var(--blue)}
+.dcard b{font-family:var(--f-display);font-size:16px}
+.dcard span{font-size:13px;color:var(--muted)}
+.dcard span.rd{color:var(--amber)} .dcard span.rd.ok{color:var(--good)}
+.dcard em{font-style:normal;font-family:var(--f-math);font-size:12px;color:var(--ink)}
+table.blist{font-family:var(--f-body);font-size:14px;width:100%}
+table.blist td{text-align:left;vertical-align:top}
+table.blist a{color:var(--blue)}
+.muted{color:var(--muted)}
+body.desk h2#results{font-size:22px}
+@media (max-width:1100px){.dside{display:none}.dwrap{margin-left:auto;margin-right:auto}}
+@media (max-width:600px){body.desk .sheet{padding:20px 14px}}
+/* contrast pairs inside sections: plain text flow (base.css makes .pair>div a grid, which splits sub/sup onto lines) */
+.dsec .pair>div{display:block}
+.dsec .pair .lab{display:block;margin-bottom:4px}
+/* Phone and narrow screens (12-18): the sidebar becomes a drawer opened by the ☰ button in the top bar (desk.js). */
+.tch{display:none}
+.dscrim{display:none}
+.topbar button.dmenu{font-weight:700;font-size:15px;line-height:1;padding:3px 10px}
+@media (max-width:1100px){
+  body.sideon{overflow:hidden}
+  body.sideon .dside{display:grid;top:0;width:min(86vw,340px);z-index:40;padding-top:max(14px,env(safe-area-inset-top));padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));box-shadow:8px 0 30px rgba(0,0,0,.25);overscroll-behavior:contain}
+  body.sideon .dscrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:39}
+  .dside a.u,.dside nav.secs a{padding-top:8px;padding-bottom:8px}
+  .dside .dclose{justify-self:end;font:inherit;font-family:var(--f-math);font-size:13px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink);padding:4px 12px}
+}
+@media (min-width:1101px){.dside .dclose,.topbar button.dmenu{display:none}}
+@media (pointer:coarse),(max-width:600px){.kbd,.dside .keys{display:none}.tch{display:inline}}
+@media (max-width:600px){
+  body.desk{font-size:16px}
+  .dsec h2{font-size:22px}
+  .dsec+.dsec{padding-top:20px}
+  .understand .idea{font-size:17px}
+  .mcard{padding:10px 12px}
+  body.desk .sheet{padding:18px 12px;gap:16px}
+  .dwrap{padding-top:12px}
+  .pager{flex-direction:column}
+  .dcards{grid-template-columns:1fr}
+  body.desk .pset{margin-inline:-6px;padding:8px 6px}
+}
+/* offline status line: shown on the phone home only */
+body.dhome .offl{display:block}

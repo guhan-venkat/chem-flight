@@ -328,3 +328,5 @@ body.printing .sol{display:grid!important;border:0;padding:0;background:none}
 
 /* narrow phones: keep the page name readable in the top bar */
 @media (max-width:440px){.topbar{gap:4px;padding-left:max(6px,env(safe-area-inset-left));padding-right:max(6px,env(safe-area-inset-right))} .topbar a,.topbar button{padding:4px 8px;font-size:11.5px} .topbar .ttl{font-size:12.5px;padding-left:2px}}
+/* her answer key, where it differs from or confirms this solution (12-16) */
+.hk{display:block;border-left:4px solid var(--amber);background:var(--amber-soft);border-radius:0 6px 6px 0;padding:8px 12px;font-size:15px}

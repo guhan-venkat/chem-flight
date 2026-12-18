@@ -273,7 +273,7 @@
   const foot = h("div", "offl", location.protocol.startsWith("http") ? "Checking offline copy…" : "Opened from a file: works offline as is.");
   document.body.appendChild(foot);
   function showOff(n, total, v) {
-    const ok = n >= total; foot.className = "offl" + (ok ? " ok" : ""); foot.textContent = (ok ? "Saved for offline: " + n + " of " + total + " files. Safe to fly." : "Saving for offline: " + n + " of " + total + " files… keep this page open.") + (v ? " Version " + v + "." : "");
+    const ok = n >= total; foot.className = "offl" + (ok ? " ok" : ""); foot.textContent = (ok ? "Saved for offline: " + n + " of " + total + " files. Works offline." : "Saving for offline: " + n + " of " + total + " files… keep this page open.") + (v ? " Version " + v + "." : "");
     const big = $("#offlinestatus"); if (big) { big.className = ok ? "rule" : "trap"; big.textContent = foot.textContent; }
   }
   /* ---------- print mode (?print=1): used to build the PDF backup. Solutions move to the end of the page. ---------- */
@@ -297,7 +297,7 @@
     return;
   }
 
-  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http") && !document.body.dataset.nosw) {
     navigator.serviceWorker.addEventListener("message", e => { if (e.data && e.data.type === "cache") showOff(e.data.n, e.data.total, e.data.v); });
     const hadCtl = !!navigator.serviceWorker.controller; let reloaded = false;
     navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadCtl && !reloaded) { reloaded = true; location.reload(); } });
